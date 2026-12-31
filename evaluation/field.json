@@ -1,0 +1,11 @@
+{
+  "scope": "Single mixed-version historical deployment. Aggregates only. Human guidance and manual interventions occurred.",
+  "complete": [
+    {"planner": false, "turns": 87, "accepted": 1231, "refused": 0, "reopenedTurns": 0, "reconsiderations": 0},
+    {"planner": true, "turns": 265, "accepted": 3591, "refused": 15, "reopenedTurns": 47, "reconsiderations": 49}
+  ],
+  "excluded": [
+    {"reason": "interrupted", "turns": 13, "accepted": 102, "refused": 2},
+    {"reason": "terminal", "turns": 1, "accepted": 15, "refused": 0}
+  ]
+}

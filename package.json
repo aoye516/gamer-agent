@@ -1,0 +1,19 @@
+{
+  "name": "gamer-agent",
+  "version": "1.0.0-rc.1",
+  "private": true,
+  "description": "Two-speed sequential control with shared goals, receipts and explicit reconsideration.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./providers": "./src/providers/chat.mjs"
+  },
+  "scripts": {
+    "demo": "node examples/demo.mjs",
+    "demo:model": "node examples/model.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify": "node evaluation/verify.mjs",
+    "evaluate": "node evaluation/run.mjs"
+  }
+}
