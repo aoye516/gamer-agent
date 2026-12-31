@@ -73,3 +73,30 @@ const memories = notes.recall(['fulfillment']);
 ```
 
 The host decides which evidence to keep and which tags to retrieve. Entries can be mistaken or contradictory. Keep original sources available for review.
+
+## The two sandboxes
+
+`npm run demo` runs both. Neither needs a model.
+
+**Tidal Cargo.** A lighthouse needs five boxes. The first ship accepts an order for four and loads two. Subtracting the order leaves the delivery short. Subtracting the load completes it.
+
+![Two matched delivery attempts. One sends a single extra box and falls short. The other reads the actual load and sends three.](assets/compare.gif)
+
+**Signal Relay.** The regular destination is shown once. An alarm diverts traffic for a few slots. The planner can restore the original destination because it recorded what was paused and when to resume it.
+
+![The relay sends to B, temporarily diverts to E for slots 7 to 9 and returns to B at slot 10.](assets/relay.gif)
+
+Run this in a JavaScript module at the repository root to print each version of the plan and replay the run in a fresh sandbox.
+
+```js
+import { runEpisode, replay } from './src/index.mjs';
+import { relayCase, signalRelay } from './examples/signal-relay/index.mjs';
+
+const { trace, result } = await runEpisode(relayCase());
+console.log(result);  // { won: true, errors: 0, failedReturn: false }
+
+for (const event of trace.filter(e => e.type === 'plan')) {
+  console.log(event.plan.revision, event.plan.stage);
+}
+await replay(trace, signalRelay());  // checks every event in a fresh sandbox
+```

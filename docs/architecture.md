@@ -23,29 +23,7 @@ The host can check that a success criterion exists. Evaluating a natural-languag
 
 ## One episode
 
-```mermaid
-sequenceDiagram
-    participant P as System 2
-    participant R as Shared record
-    participant E as System 1
-    participant W as Environment
-    W->>R: Opening observation
-    R->>P: Mission and facts
-    P->>R: Revision 1 with objectives
-    loop Until the environment settles
-        R->>E: Observation, plan and last receipt
-        alt Authorized correction
-            E->>R: One proposed operation
-            R->>W: Validate and apply
-            W->>R: Receipt, then fresh observation
-        else New authority needed
-            E->>R: Reconsider with evidence
-            R->>P: Review the decision
-            P->>R: New revision
-        end
-    end
-    W->>R: Independent score
-```
+![One episode in order. The environment reports the opening observation and System 2 writes revision 1. While the plan holds, System 1 proposes one operation at a time, the runtime validates and applies it, and the receipt returns with a fresh observation. When the plan is in doubt, System 1 asks for a review and System 2 issues a new revision. The environment gives the final score.](../paper/figures/episode.svg)
 
 A plan can contain several goals. An objective may be active, paused, achieved, retired or failed. Pausing needs a resume condition. Previously seen IDs must appear in a new decision and a closed status cannot be reopened. Conditions are evidence for the next decision. They are not executable code. Schedule a review in the executor or delegate a conditional action in advance.
 
@@ -86,6 +64,10 @@ Operation IDs are unique within an episode. A crash after dispatch could leave a
 
 If a policy never makes progress the episode may continue indefinitely. The caller can supply an AbortSignal, including to both role callbacks. Cancellation cannot roll back a committed effect. Instrument expensive calls and choose the appropriate stopping policy for your application.
 
+## DeepSeek Harness
+
+The optional [game preset](dsh.md) connects the DSH conversation to the same `runEpisode` loop. A call to the planner returns control to the conversation. Each `game_plan` submission resumes that pending call exactly once. System 1 receives the current decision view through DSH’s model service. The [host tools](../integrations/dsh/plugin.mjs) return the latest batch of receipts and the next review or settlement. The [conversation card](../integrations/dsh/client.js) renders those records without executing any actions.
+
 ## Research scope
 
-This release extracts the common control protocol into a small standalone implementation. Earlier desktop integrations, game-specific knowledge, classifier routing, model-specific tuning, automatic skill evolution and full-history search are outside the release. The optional notebook performs explicit retrieval. There is no automatic learning claim.
+This release extracts the common control protocol into a small standalone implementation. The earlier private game bridge and streaming dashboard, game-specific knowledge, classifier routing, model-specific tuning, automatic skill evolution and full-history search are outside the release. The optional notebook performs explicit retrieval. There is no automatic learning claim.

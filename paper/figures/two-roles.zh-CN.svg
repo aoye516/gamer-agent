@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 0 458 366" width="916" height="732" role="img" font-family="'Noto Serif CJK SC', 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>单次运行与跨次改进</title>
+<rect x="-1" width="458" height="366" fill="#FFFFFF"/>
+<text x="0.00" y="8.40" font-size="9" fill="#1E252E" font-weight="700">(a)</text>
+<text x="17.00" y="8.40" font-size="9" fill="#1E252E">单次运行</text>
+<rect x="40.00" y="19.00" width="122.00" height="20.00" fill="#FFFFFF" stroke="#56606C" stroke-width="0.55"/>
+<text x="101.00" y="32.06" font-size="9" fill="#1E252E" text-anchor="middle">开局局面</text>
+<path d="M101.00 39.00L101.00 53.60" fill="none" stroke="#56606C" stroke-width="0.6" stroke-linejoin="miter"/>
+<polygon points="101.00,57.00 99.55,52.40 101.00,53.50 102.45,52.40" fill="#56606C"/>
+<text x="107.00" y="50.60" font-size="7.8" fill="#66707B">开局</text>
+<rect x="40.00" y="57.00" width="122.00" height="33.00" fill="#F8EFEA" stroke="#A34A28" stroke-width="0.55"/>
+<text x="101.00" y="71.70" font-size="9" fill="#1E252E" text-anchor="middle">系统二</text>
+<text x="101.00" y="82.30" font-size="7.9" fill="#66707B" text-anchor="middle">制定或修改计划</text>
+<path d="M101.00 90.00L101.00 104.60" fill="none" stroke="#56606C" stroke-width="0.6" stroke-linejoin="miter"/>
+<polygon points="101.00,108.00 99.55,103.40 101.00,104.50 102.45,103.40" fill="#56606C"/>
+<text x="107.00" y="101.60" font-size="7.8" fill="#66707B">计划</text>
+<rect x="40.00" y="108.00" width="122.00" height="33.00" fill="#FFFFFF" stroke="#56606C" stroke-width="0.55"/>
+<text x="101.00" y="122.70" font-size="9" fill="#1E252E" text-anchor="middle">共享记录</text>
+<text x="101.00" y="133.30" font-size="7.9" fill="#66707B" text-anchor="middle">计划第 v 版</text>
+<path d="M101.00 141.00L101.00 155.60" fill="none" stroke="#56606C" stroke-width="0.6" stroke-linejoin="miter"/>
+<polygon points="101.00,159.00 99.55,154.40 101.00,155.50 102.45,154.40" fill="#56606C"/>
+<text x="107.00" y="152.60" font-size="7.8" fill="#66707B">快照</text>
+<rect x="40.00" y="159.00" width="122.00" height="33.00" fill="#EDF2F8" stroke="#27507F" stroke-width="0.55"/>
+<text x="101.00" y="173.70" font-size="9" fill="#1E252E" text-anchor="middle">系统一</text>
+<text x="101.00" y="184.30" font-size="7.9" fill="#66707B" text-anchor="middle">选定下一步</text>
+<path d="M101.00 192.00L101.00 206.60" fill="none" stroke="#56606C" stroke-width="0.6" stroke-linejoin="miter"/>
+<polygon points="101.00,210.00 99.55,205.40 101.00,206.50 102.45,205.40" fill="#56606C"/>
+<text x="107.00" y="203.60" font-size="7.8" fill="#66707B">操作</text>
+<rect x="40.00" y="210.00" width="122.00" height="33.00" fill="#FFFFFF" stroke="#56606C" stroke-width="0.55"/>
+<text x="101.00" y="224.70" font-size="9" fill="#1E252E" text-anchor="middle">运行时</text>
+<text x="101.00" y="235.30" font-size="7.9" fill="#66707B" text-anchor="middle">核对操作</text>
+<path d="M101.00 243.00L101.00 257.60" fill="none" stroke="#56606C" stroke-width="0.6" stroke-linejoin="miter"/>
+<polygon points="101.00,261.00 99.55,256.40 101.00,257.50 102.45,256.40" fill="#56606C"/>
+<text x="107.00" y="254.60" font-size="7.8" fill="#66707B">下发</text>
+<rect x="40.00" y="261.00" width="122.00" height="33.00" fill="#FFFFFF" stroke="#56606C" stroke-width="0.55"/>
+<text x="101.00" y="275.70" font-size="9" fill="#1E252E" text-anchor="middle">工具适配器</text>
+<text x="101.00" y="286.30" font-size="7.9" fill="#66707B" text-anchor="middle">执行并回报</text>
+<path d="M40.00 277.50L9.00 277.50L9.00 124.50L36.60 124.50" fill="none" stroke="#27507F" stroke-width="0.8" stroke-linejoin="miter"/>
+<polygon points="40.00,124.50 35.40,125.95 36.50,124.50 35.40,123.05" fill="#27507F"/>
+<text x="17.00" y="200.34" font-size="8" fill="#27507F" text-anchor="middle">回</text>
+<text x="17.00" y="209.24" font-size="8" fill="#27507F" text-anchor="middle">执</text>
+<text x="17.00" y="218.14" font-size="8" fill="#27507F" text-anchor="middle">和</text>
+<text x="17.00" y="227.04" font-size="8" fill="#27507F" text-anchor="middle">新</text>
+<text x="17.00" y="235.94" font-size="8" fill="#27507F" text-anchor="middle">局</text>
+<text x="17.00" y="244.84" font-size="8" fill="#27507F" text-anchor="middle">面</text>
+<path d="M25.00 121.00L25.00 128.00" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="miter"/>
+<path d="M40.00 175.50L25.00 175.50L25.00 73.50L36.60 73.50" fill="none" stroke="#A34A28" stroke-width="0.8" stroke-linejoin="miter"/>
+<polygon points="40.00,73.50 35.40,74.95 36.50,73.50 35.40,72.05" fill="#A34A28"/>
+<text x="17.00" y="96.14" font-size="8" fill="#A34A28" text-anchor="middle">重</text>
+<text x="17.00" y="105.04" font-size="8" fill="#A34A28" text-anchor="middle">审</text>
+<text x="204.00" y="8.40" font-size="9" fill="#1E252E" font-weight="700">(b)</text>
+<text x="221.00" y="8.40" font-size="9" fill="#1E252E">两个系统读同一份记录</text>
+<path d="M162.00 108.00L204.00 19.00" fill="none" stroke="#A9B1BA" stroke-width="0.5" stroke-linejoin="miter" stroke-dasharray="2 1.8"/>
+<path d="M162.00 141.00L204.00 148.00" fill="none" stroke="#A9B1BA" stroke-width="0.5" stroke-linejoin="miter" stroke-dasharray="2 1.8"/>
+<rect x="204.00" y="19.00" width="252.00" height="129.00" fill="none" stroke="#A9B1BA" stroke-width="0.5" stroke-dasharray="2 1.8"/>
+<text x="216.00" y="33.50" font-size="8.8" fill="#1E252E">计划 v</text>
+<text x="274.00" y="33.50" font-size="8.4" fill="#66707B">目标、状态、关键结果</text>
+<path d="M216.00 39.10L444.00 39.10" fill="none" stroke="#E3E7EB" stroke-width="0.5" stroke-linejoin="miter"/>
+<text x="216.00" y="51.50" font-size="8.8" fill="#1E252E">局面</text>
+<text x="274.00" y="51.50" font-size="8.4" fill="#66707B">现在是什么情况</text>
+<path d="M216.00 57.10L444.00 57.10" fill="none" stroke="#E3E7EB" stroke-width="0.5" stroke-linejoin="miter"/>
+<text x="216.00" y="69.50" font-size="8.8" fill="#1E252E">上次回执</text>
+<text x="274.00" y="69.50" font-size="8.4" fill="#66707B">上一步办成了什么</text>
+<path d="M216.00 75.10L444.00 75.10" fill="none" stroke="#E3E7EB" stroke-width="0.5" stroke-linejoin="miter"/>
+<text x="216.00" y="87.50" font-size="8.8" fill="#1E252E">经验</text>
+<text x="274.00" y="87.50" font-size="8.4" fill="#66707B">为这次运行挑选的笔记</text>
+<path d="M216.00 93.10L444.00 93.10" fill="none" stroke="#E3E7EB" stroke-width="0.5" stroke-linejoin="miter"/>
+<text x="330.00" y="107.00" font-size="7.8" fill="#66707B" text-anchor="middle">各拿一份副本</text>
+<path d="M266.00 110.50L266.00 119.60" fill="none" stroke="#A34A28" stroke-width="0.6" stroke-linejoin="miter"/>
+<polygon points="266.00,123.00 264.55,118.40 266.00,119.50 267.45,118.40" fill="#A34A28"/>
+<rect x="216.00" y="123.00" width="100.00" height="17.00" fill="#F8EFEA" stroke="#A34A28" stroke-width="0.55"/>
+<text x="266.00" y="134.56" font-size="9" fill="#1E252E" text-anchor="middle">系统二</text>
+<path d="M394.00 110.50L394.00 119.60" fill="none" stroke="#27507F" stroke-width="0.6" stroke-linejoin="miter"/>
+<polygon points="394.00,123.00 392.55,118.40 394.00,119.50 395.45,118.40" fill="#27507F"/>
+<rect x="344.00" y="123.00" width="100.00" height="17.00" fill="#EDF2F8" stroke="#27507F" stroke-width="0.55"/>
+<text x="394.00" y="134.56" font-size="9" fill="#1E252E" text-anchor="middle">系统一</text>
+<text x="204.00" y="168.40" font-size="9" fill="#1E252E" font-weight="700">(c)</text>
+<text x="221.00" y="168.40" font-size="9" fill="#1E252E">一次只执行一个操作</text>
+<path d="M162.00 210.00L204.00 179.00" fill="none" stroke="#A9B1BA" stroke-width="0.5" stroke-linejoin="miter" stroke-dasharray="2 1.8"/>
+<path d="M162.00 243.00L204.00 294.00" fill="none" stroke="#A9B1BA" stroke-width="0.5" stroke-linejoin="miter" stroke-dasharray="2 1.8"/>
+<rect x="204.00" y="179.00" width="252.00" height="115.00" fill="none" stroke="#A9B1BA" stroke-width="0.5" stroke-dasharray="2 1.8"/>
+<rect x="216.00" y="187.00" width="228.00" height="18.00" fill="#FFFFFF" stroke="#56606C" stroke-width="0.55"/>
+<text x="330.00" y="198.86" font-size="8.4" fill="#1E252E" text-anchor="middle">当前计划版本  ·  进行中的目标  ·  没用过的编号</text>
+<path d="M330.00 205.00L330.00 212.60" fill="none" stroke="#56606C" stroke-width="0.6" stroke-linejoin="miter"/>
+<polygon points="330.00,216.00 328.55,211.40 330.00,212.50 331.45,211.40" fill="#56606C"/>
+<rect x="216.00" y="216.00" width="228.00" height="18.00" fill="#FFFFFF" stroke="#56606C" stroke-width="0.55"/>
+<text x="330.00" y="227.86" font-size="8.4" fill="#1E252E" text-anchor="middle">可以先预览，再调用一次工具</text>
+<path d="M330.00 234.00L330.00 240.00" fill="none" stroke="#56606C" stroke-width="0.6" stroke-linejoin="miter"/>
+<path d="M330.00 240.00L270.00 240.00L270.00 252.60" fill="none" stroke="#56606C" stroke-width="0.6" stroke-linejoin="miter"/>
+<polygon points="270.00,256.00 268.55,251.40 270.00,252.50 271.45,251.40" fill="#56606C"/>
+<text x="274.00" y="250.50" font-size="7.8" fill="#66707B">有回执</text>
+<rect x="216.00" y="256.00" width="108.00" height="30.00" fill="#FFFFFF" stroke="#56606C" stroke-width="0.55"/>
+<text x="270.00" y="269.20" font-size="8.8" fill="#1E252E" text-anchor="middle">更新记录</text>
+<text x="270.00" y="279.80" font-size="7.9" fill="#66707B" text-anchor="middle">受理或拒绝</text>
+<path d="M330.00 240.00L390.00 240.00L390.00 252.60" fill="none" stroke="#56606C" stroke-width="0.6" stroke-linejoin="miter"/>
+<polygon points="390.00,256.00 388.55,251.40 390.00,252.50 391.45,251.40" fill="#56606C"/>
+<text x="394.00" y="250.50" font-size="7.8" fill="#66707B">结果不明</text>
+<rect x="336.00" y="256.00" width="108.00" height="30.00" fill="#FFFFFF" stroke="#56606C" stroke-width="0.55"/>
+<text x="390.00" y="269.20" font-size="8.8" fill="#1E252E" text-anchor="middle">停下并记录</text>
+<text x="390.00" y="279.80" font-size="7.9" fill="#66707B" text-anchor="middle">不自动重试</text>
+<text x="204.00" y="312.00" font-size="9" fill="#1E252E" font-weight="700">(d)</text>
+<text x="221.00" y="312.00" font-size="9" fill="#1E252E">两次运行之间，开发者每次只改一处</text>
+<path d="M101.00 294.00L101.00 308.00L52.00 308.00L52.00 318.60" fill="none" stroke="#56606C" stroke-width="0.6" stroke-linejoin="miter"/>
+<polygon points="52.00,322.00 50.55,317.40 52.00,318.50 53.45,317.40" fill="#56606C"/>
+<text x="107.00" y="305.00" font-size="7.8" fill="#66707B">运行记录</text>
+<rect x="0.00" y="322.00" width="104.00" height="30.00" fill="#FFFFFF" stroke="#56606C" stroke-width="0.55"/>
+<text x="52.00" y="335.20" font-size="8.8" fill="#1E252E" text-anchor="middle">看运行记录</text>
+<text x="52.00" y="345.80" font-size="7.9" fill="#66707B" text-anchor="middle">哪一步没做好？</text>
+<rect x="117.33" y="322.00" width="104.00" height="30.00" fill="#FFFFFF" stroke="#56606C" stroke-width="0.55"/>
+<text x="169.33" y="335.20" font-size="8.8" fill="#1E252E" text-anchor="middle">找到缺口</text>
+<text x="169.33" y="345.80" font-size="7.9" fill="#66707B" text-anchor="middle">工具少说了什么？</text>
+<path d="M104.00 337.00L113.93 337.00" fill="none" stroke="#56606C" stroke-width="0.6" stroke-linejoin="miter"/>
+<polygon points="117.33,337.00 112.73,338.45 113.83,337.00 112.73,335.55" fill="#56606C"/>
+<rect x="234.66" y="322.00" width="104.00" height="30.00" fill="#FFFFFF" stroke="#56606C" stroke-width="0.55"/>
+<text x="286.66" y="335.20" font-size="8.8" fill="#1E252E" text-anchor="middle">只改一处</text>
+<text x="286.66" y="345.80" font-size="7.9" fill="#66707B" text-anchor="middle">事实、选项、原因或经验</text>
+<path d="M221.33 337.00L231.26 337.00" fill="none" stroke="#56606C" stroke-width="0.6" stroke-linejoin="miter"/>
+<polygon points="234.66,337.00 230.06,338.45 231.16,337.00 230.06,335.55" fill="#56606C"/>
+<rect x="351.99" y="322.00" width="104.00" height="30.00" fill="#FFFFFF" stroke="#56606C" stroke-width="0.55"/>
+<text x="403.99" y="335.20" font-size="8.8" fill="#1E252E" text-anchor="middle">复测</text>
+<text x="403.99" y="345.80" font-size="7.9" fill="#66707B" text-anchor="middle">同一目标，同一验收</text>
+<path d="M338.66 337.00L348.59 337.00" fill="none" stroke="#56606C" stroke-width="0.6" stroke-linejoin="miter"/>
+<polygon points="351.99,337.00 347.39,338.45 348.49,337.00 347.39,335.55" fill="#56606C"/>
+<path d="M404.00 352.00L404.00 362.00L52.00 362.00L52.00 355.40" fill="none" stroke="#56606C" stroke-width="0.6" stroke-linejoin="miter"/>
+<polygon points="52.00,352.00 53.45,356.60 52.00,355.50 50.55,356.60" fill="#56606C"/>
+<rect x="186.00" y="357.00" width="84.00" height="9.00" fill="#FFFFFF"/>
+<text x="228.00" y="364.60" font-size="7.8" fill="#66707B" text-anchor="middle">下次运行，新的记录</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmNzhjYzcxNi05NjQ5LTQ0NWEtYThlMS0yNzA4OWQwZmRhMGMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFxx5hC/tyyymgh0xjompA4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphZmJkYTc4OS03Mzg4LTRkMWEtOWMxMi00NmNmZGUxYzk3NGNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoD7mLBOyb+13eeifs2w5K7wAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg6CkFnZ9OkGZrX8SWqa2fP/IQUhgTJ1LmfkkX3J+XC4ekZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIsqUnPnMLRHNgTj+OBYgfkAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIG8c+0LmwzTAC9tcA8X8ePQZ9c59LHbBBqyB5ZrFj2r6ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTK8Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmY3OGNjNzE2LTk2NDktNDQ1YS1hOGUxLTI3MDg5ZDBmZGEwYy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM4MjllY2FiLTMwYmUtNDBiNi1hZjg5LWUwYjk5ZmVmMWMyNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDoKQWdn06QZmtfxJaprZ8/8hBSGBMnUuZ+SRfcn5cLh6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg+onYTU8t3oeCDAFVGUqvNj07Fm6fpfBhuQgsAXnKSJCiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggBG6JQlX4ITETlarU8cQ8N8htaTs9lnPp43eoX3TP03Z0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFRsXlndodSrjD1LLbqfC7QWhjJ32ApaT88PSy7vqXyXKtRquOWmx645AL7076vv84YFMVcFKUDXoI1Uliiv4a4=</c2pa:manifest></metadata></svg>

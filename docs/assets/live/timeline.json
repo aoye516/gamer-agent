@@ -1,0 +1,407 @@
+{
+  "unit": "ms",
+  "scope": "Edited field examples. Times are relative to logged orders, not to video frames or mouse clicks.",
+  "comparison": {
+    "duration": 24000,
+    "zero": "Training complete, morale 96. The training order at zero is excluded.",
+    "early": {
+      "side": "He Jin",
+      "cityAtZero": "Jinyang",
+      "additional": [
+        {
+          "ms": 23505,
+          "order": "farm",
+          "city": "Chang’an"
+        }
+      ]
+    },
+    "later": {
+      "side": "Liu Bei",
+      "orderAtZero": 10,
+      "additional": [
+        {
+          "ms": 3721,
+          "number": 11
+        },
+        {
+          "ms": 7067,
+          "number": 12
+        },
+        {
+          "ms": 10593,
+          "number": 13
+        },
+        {
+          "ms": 14027,
+          "number": 14
+        },
+        {
+          "ms": 17629,
+          "number": 15
+        },
+        {
+          "ms": 21959,
+          "number": 16
+        }
+      ]
+    }
+  },
+  "turn": {
+    "side": "Liu Bei",
+    "number": 242,
+    "inGame": "Early October 226",
+    "duration": 241847,
+    "planningModelCalls": 1,
+    "planningModelMs": 10948,
+    "executionModelCalls": 4,
+    "executionModelMs": 34521,
+    "eventModelCalls": 3,
+    "eventModelMs": 12935,
+    "refused": 0,
+    "accepted": [
+      {
+        "number": 1,
+        "msSinceFirst": 0,
+        "order": "reward",
+        "city": "Ye"
+      },
+      {
+        "number": 2,
+        "msSinceFirst": 7326,
+        "order": "transport",
+        "city": "Ye",
+        "to": "Ji",
+        "troops": 10000,
+        "arrivalTurn": 243
+      },
+      {
+        "number": 3,
+        "msSinceFirst": 14436,
+        "order": "transport",
+        "city": "Ye",
+        "to": "Pingyuan",
+        "troops": 10000,
+        "arrivalTurn": 243
+      },
+      {
+        "number": 4,
+        "msSinceFirst": 22013,
+        "order": "transport",
+        "city": "Jinyang",
+        "to": "Ji",
+        "troops": 30000,
+        "arrivalTurn": 243
+      },
+      {
+        "number": 5,
+        "msSinceFirst": 26357,
+        "order": "train",
+        "city": "Ji"
+      },
+      {
+        "number": 6,
+        "msSinceFirst": 30700,
+        "order": "patrol",
+        "city": "Ji"
+      },
+      {
+        "number": 7,
+        "msSinceFirst": 35291,
+        "order": "farm",
+        "city": "Ji"
+      },
+      {
+        "number": 8,
+        "msSinceFirst": 39476,
+        "order": "fortify",
+        "city": "Ji"
+      },
+      {
+        "number": 9,
+        "msSinceFirst": 44130,
+        "order": "train",
+        "city": "Pingyuan"
+      },
+      {
+        "number": 10,
+        "msSinceFirst": 48295,
+        "order": "train",
+        "city": "Nanpi"
+      },
+      {
+        "number": 11,
+        "msSinceFirst": 52016,
+        "order": "farm",
+        "city": "Nanpi"
+      },
+      {
+        "number": 12,
+        "msSinceFirst": 55362,
+        "order": "farm",
+        "city": "Jinyang"
+      },
+      {
+        "number": 13,
+        "msSinceFirst": 58888,
+        "order": "recruit",
+        "city": "Ye"
+      },
+      {
+        "number": 14,
+        "msSinceFirst": 62322,
+        "order": "train",
+        "city": "Chang’an"
+      },
+      {
+        "number": 15,
+        "msSinceFirst": 65924,
+        "order": "commerce",
+        "city": "Chenliu"
+      },
+      {
+        "number": 16,
+        "msSinceFirst": 70254,
+        "order": "commerce",
+        "city": "Xuchang"
+      },
+      {
+        "number": 17,
+        "msSinceFirst": 74405,
+        "order": "recruit",
+        "city": "Anding"
+      },
+      {
+        "number": 18,
+        "msSinceFirst": 78984,
+        "order": "train",
+        "city": "Anding"
+      },
+      {
+        "number": 19,
+        "msSinceFirst": 83689,
+        "order": "commerce",
+        "city": "Wan"
+      },
+      {
+        "number": 20,
+        "msSinceFirst": 87970,
+        "order": "recruit",
+        "city": "Xicheng"
+      }
+    ],
+    "rearGarrisons": {
+      "Ye": {
+        "troops": 191336,
+        "officers": 3,
+        "officersAfterDispatch": 1
+      },
+      "Jinyang": {
+        "troops": 66121,
+        "officers": 2,
+        "officersAfterDispatch": 1
+      }
+    }
+  },
+  "followUp": {
+    "orderTurn": 244,
+    "from": "Ji",
+    "to": "Beiping",
+    "priorGarrison": 131577,
+    "leader": "Zhang Fei",
+    "sent": 50000,
+    "remainingGarrison": 81577,
+    "observedInFieldTurn": 245,
+    "withOfficer": "Zhang Ren"
+  },
+  "previousTurn": {
+    "number": 241,
+    "acceptedOrders": [
+      "reward",
+      "search_region",
+      "recruit_officer",
+      "train",
+      "train",
+      "patrol",
+      "fortify",
+      "farm",
+      "train",
+      "farm",
+      "recruit",
+      "commerce",
+      "commerce",
+      "patrol",
+      "train",
+      "commerce",
+      "recruit"
+    ]
+  },
+  "trainingThenFarming": {
+    "definition": "Consecutive successful training and farming orders in that order within one turn. Failures break adjacency. Each pair has equal weight.",
+    "early": {
+      "turnsInWindow": 11,
+      "count": 13,
+      "medianMs": 22830,
+      "sortedMs": [
+        19146,
+        19918,
+        21774,
+        21935,
+        22168,
+        22591,
+        22830,
+        23450,
+        23505,
+        24160,
+        24302,
+        26450,
+        29578
+      ]
+    },
+    "later": {
+      "turnsInWindow": 352,
+      "count": 139,
+      "medianMs": 4181,
+      "sortedMs": [
+        3223,
+        3226,
+        3278,
+        3280,
+        3285,
+        3331,
+        3331,
+        3336,
+        3340,
+        3355,
+        3358,
+        3364,
+        3380,
+        3380,
+        3380,
+        3381,
+        3381,
+        3386,
+        3400,
+        3401,
+        3404,
+        3408,
+        3415,
+        3438,
+        3441,
+        3456,
+        3464,
+        3479,
+        3480,
+        3480,
+        3483,
+        3488,
+        3491,
+        3495,
+        3499,
+        3512,
+        3544,
+        3554,
+        3559,
+        3566,
+        3580,
+        3587,
+        3591,
+        3595,
+        3627,
+        3662,
+        3677,
+        3705,
+        3721,
+        3822,
+        3945,
+        4014,
+        4024,
+        4036,
+        4055,
+        4061,
+        4063,
+        4102,
+        4105,
+        4107,
+        4113,
+        4128,
+        4136,
+        4140,
+        4145,
+        4153,
+        4154,
+        4159,
+        4164,
+        4181,
+        4183,
+        4184,
+        4185,
+        4189,
+        4192,
+        4196,
+        4199,
+        4200,
+        4241,
+        4255,
+        4262,
+        4266,
+        4275,
+        4297,
+        4320,
+        4328,
+        4330,
+        4349,
+        4358,
+        4364,
+        4368,
+        4368,
+        4371,
+        4375,
+        4379,
+        4383,
+        4384,
+        4387,
+        4412,
+        4418,
+        4440,
+        4444,
+        4449,
+        4473,
+        4493,
+        4520,
+        4529,
+        4535,
+        4537,
+        4541,
+        4556,
+        4608,
+        4613,
+        4624,
+        4653,
+        4656,
+        4672,
+        4698,
+        4732,
+        4743,
+        4765,
+        4788,
+        4827,
+        4849,
+        4892,
+        4964,
+        4993,
+        5012,
+        5098,
+        5209,
+        5217,
+        5245,
+        5279,
+        5302,
+        5304,
+        5435,
+        5456,
+        5939,
+        15453
+      ]
+    }
+  }
+}

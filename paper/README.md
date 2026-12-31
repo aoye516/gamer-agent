@@ -1,18 +1,20 @@
 # Gamer Agent — Adapting the Task to the Model
 
-[English paper](Gamer-Agent.pdf) · [中文论文](Gamer-Agent.zh-CN.pdf) · [Manuscript](manuscript.md) · [中文原稿](manuscript.zh-CN.md) · [Methods and proposed upgrade study](method.md)
+[English paper](Gamer-Agent.pdf) · [中文论文](Gamer-Agent.zh-CN.pdf) · [Manuscript](manuscript.typ) · [中文原稿](manuscript.zh-CN.typ) · [Methods and scoring rules](method.md)
 
-Can a tool make a complex decision easier without lowering the standard for success? The main paper separates interface design, experience, planning frequency and field performance. Model upgrades are a hypothesis for a future paired test.
+When a task gets harder, we usually ask how much stronger the model has to be. The main paper asks whether the task can be made simple enough for today's models instead, and makes two points. Breaking a goal into small, well-posed decisions lets a model with reasoning off, and in part a judgment-only model, handle most steps. Separating System 1 from System 2 then keeps the large model out of the steps that do not need it.
 
 ## Evidence and scope
 
 | Main paper | Material | What can be checked here |
 |---|---|---|
-| §1 Controller | [Cargo and relay](protocol.md) | Replay the examples and recompute 2,900 runs |
-| §2 Interface | [Search across two tasks](../evaluation/interfaces.mjs) | Run 135,648 episodes against independent final predicates |
-| §3 Commands and notes | [Anonymous model scorecards](scorecards.json) | Recompute validity, reward counts, token use and paired intervals |
-| §4 Delivery speed | [Timing supplement](Timing-Report.pdf) | Compare three earlier single-agent sessions, a later deployment and paired simulations |
-| §5 Change of model or task | [Transfer cases](method.md) | Regroup logged outcomes by reader and effort. The four-cell upgrade study is proposed |
+| §2.3 Moving between tasks | [Shared controller](../src/index.mjs) | Run all four public tasks through one runtime |
+| §3.2 Receipts, §4.1 Review on change | [Cargo and relay](protocol.md) | Replay the examples and recompute 2,900 runs |
+| §3.2 Conflict position | [Search across two tasks](../evaluation/interfaces.mjs) | Run 135,648 episodes against independent final predicates |
+| §3.2 Option rows and experience | [Anonymous model scorecards](scorecards.json) | Recompute validity, reward counts, token use and paired intervals |
+| §3.3 Reasoning off and Jev, §3.4 Question size | [Anonymous decision scores](delegation.json) | Recompute validity, plan following, agreement and medians |
+| §4.2 Calls in live play | [Early turns and runs with Jev](delegation.json), [later campaign](timing.json) | Recompute calls per turn, shares and matched groups |
+| §4.3 When the split does not pay | [Paired simulations](timing.json) | Recompute time per turn and orders per minute |
 
 The historical sources predate the public release. No model requests were made to prepare this report. The published scorecards omit raw messages, personal data, recordings and private adapters. They support arithmetic checks. Only the deterministic mechanisms can be rerun end to end here.
 
@@ -31,9 +33,17 @@ python3 paper/check_timing.py
 
 The checks need no model access. The fast verifier enumerates all menus through the search protocol. The longer command uses the same proposer and checker through the public runtime. The [scorecard definitions](method.md) specify which costs, missing responses and repeated cases are included.
 
-To regenerate the English paper, timing report and vector figures, install [the rendering dependencies](requirements.txt) and run `python3 paper/build.py`. The typesetter uses Times New Roman in the system font directory or GA_FONTS if present. The portable fallback is ReportLab's Vera family. Figures are drawn by [adaptation.py](adaptation.py), [diagrams.py](diagrams.py) and [speed.py](speed.py). Run `node docs/traces.mjs` for Figure 2.
+To rebuild everything, install [the rendering dependencies](requirements.txt) and run `python3 paper/build.py`. The main paper is written in [Typst](https://typst.app), which arrives as a Python package and needs no LaTeX installation. [report.typ](report.typ) holds the shared layout, [references.bib](references.bib) the bibliography, and the two manuscripts hold the text. Tables 5, 7, 8 and 9 read the released JSON directly.
 
-To also render the Chinese edition, install `fonttools==4.61.1` and set GA_CJK to a local [Noto Serif SC variable TTF](https://github.com/google/fonts/tree/main/ofl/notoserifsc). Run the same build. The checked-in edition uses source font SHA-256 `050080d9255a86808f2945bffac582b31ef32bc36411ce29563b4961670c66f9`. The typesetter subsets the font and uses the [Chinese figure labels](labels.zh-CN.json). No build step downloads a font.
+| Text | Preferred font | Fallback on macOS |
+|---|---|---|
+| Latin | [TeX Gyre Pagella](https://www.gust.org.pl/projects/e-foundry/tex-gyre/pagella) | Palatino |
+| Chinese | [Noto Serif CJK SC](https://github.com/notofonts/noto-cjk) | Songti SC |
+| Figures | The same two faces as the text | The same |
+
+Installed fonts are found automatically. Set GA_FONTS to a directory to add others. The checked-in PDFs use the preferred fonts, so a build with the fallbacks can break lines and pages differently. No build step downloads a font.
+
+[adaptation.py](adaptation.py) draws all nine figures of the main paper in both languages. Each label is written there as an English and Chinese pair, and every plotted value comes from the released data. It also draws the episode diagram in [the architecture guide](../docs/architecture.md), in English only. The house style is hairlines, square corners and two hues. Rust stands for System 2, blue for System 1 or the revised tool, and everything else is ink or gray. [diagrams.py](diagrams.py) and [speed.py](speed.py) draw the timing supplement, which has its own small typesetter in [build.py](build.py). It uses Times New Roman from the system font directory or GA_FONTS, or ReportLab's Vera family. Editing an exported SVG has no lasting effect, because the next build overwrites it.
 
 ## Timing supplement
 

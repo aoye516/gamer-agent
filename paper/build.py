@@ -1,4 +1,8 @@
-"""Build the main paper, the timing supplement and their vector figures."""
+"""Build both editions of the main paper, the timing supplement and all figures.
+
+Typst sets the main paper from manuscript.typ and manuscript.zh-CN.typ. The timing
+supplement keeps its own small typesetter, defined in the rest of this file.
+"""
 
 import os
 import re
@@ -6,6 +10,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 import reportlab
+import typst
 from reportlab.lib.enums import TA_JUSTIFY
 from reportlab.lib.colors import HexColor as C
 from reportlab.lib.styles import ParagraphStyle
@@ -13,14 +18,15 @@ from reportlab.pdfbase import pdfmetrics as pm
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 from reportlab.platypus import Paragraph
+from adaptation import draw
 from speed import plots
-from adaptation import additions
 
 here = Path(__file__).resolve().parent
 vera = Path(reportlab.__file__).parent / "fonts"
 for name, file in [("UI", "Vera.ttf"), ("UIB", "VeraBd.ttf")]:
     pm.registerFont(TTFont(name, str(vera / file)))
-times = Path(os.getenv("GA_FONTS", "/System/Library/Fonts/Supplemental"))
+folders = [Path(d) for d in (os.getenv("GA_FONTS"), "/System/Library/Fonts/Supplemental") if d]
+times = next((d for d in folders if (d / "Times New Roman.ttf").exists()), folders[-1])
 for name, file, backup in [
     ("Body", "Times New Roman", "Vera"),
     ("Strong", "Times New Roman Bold", "VeraBd"),
@@ -33,13 +39,10 @@ pm.registerFontFamily("Body", normal="Body", bold="Strong", italic="It", boldIta
 W, H = 595, 842
 L, R = 77, 518
 width = R - L
-labels = None
-figs = {**plots(), **additions()}
+figs = plots()
 
 
 def text(x, top, t, size=11, font="Body", align="left"):
-    if labels and not t.isascii():
-        font = "HanB" if font == "Strong" else "Han"
     size = min(size, width / pm.stringWidth(t, font, 1))
     cv.setFillColor(C("#000000"))
     cv.setFont(font, size)
@@ -60,13 +63,11 @@ def paragraph(t, y, size, leading, draw, indent=0, justify=True):
     t = re.sub(
         r"arXiv:(\d{4}\.\d{5})", r'<link href="https://arxiv.org/abs/\1">arXiv:\1</link>', escape(t)
     )
-    han = bool(labels) and not t.startswith("[")
     st = ParagraphStyle(
         "body",
-        fontName="Han" if han else "Body",
-        wordWrap="CJK" if han else None,
+        fontName="Body",
         fontSize=size,
-        leading=leading * 1.13 if han else leading,
+        leading=leading,
         alignment=TA_JUSTIFY if justify else 0,
         splitLongWords=False,
     )
@@ -111,7 +112,7 @@ def render(blocks, page, scale=1, draw=False):
                 cv.saveState()
                 cv.translate(L, H - y)
                 cv.scale(factor, factor)
-                f.draw(cv, 0, 0, labels)
+                f.draw(cv, 0, 0)
                 cv.restoreState()
             y += f.h * factor + 10
         elif b.startswith("*"):
@@ -128,8 +129,6 @@ def render(blocks, page, scale=1, draw=False):
             for ri, values in enumerate(table):
                 size = 10.6 * scale if (times / "Times New Roman.ttf").exists() else 8.45
                 font = "Body" if ri else "Strong"
-                if labels:
-                    font = "Han" if ri else "HanB"
                 xlist = {
                     3: [L + 4, 375, 514],
                     4: [L + 4, 288, 405, 514],
@@ -192,13 +191,18 @@ def build(source, destination):
     cv.save()
 
 
+def main_paper(source, destination):
+    fonts = [os.environ["GA_FONTS"]] if os.getenv("GA_FONTS") else []
+    typst.compile(
+        str(here / source), output=str(here / destination), root=str(here.parent), font_paths=fonts
+    )
+    print(destination)
+
+
 if __name__ == "__main__":
+    draw()
+    main_paper("manuscript.typ", "Gamer-Agent.pdf")
+    main_paper("manuscript.zh-CN.typ", "Gamer-Agent.zh-CN.pdf")
     for figure in figs.values():
         figure.svg()
-    build("manuscript.md", "Gamer-Agent.pdf")
     build("timing-report.md", "Timing-Report.pdf")
-    if os.getenv("GA_CJK"):
-        from zh_fonts import register
-
-        labels = register(os.environ["GA_CJK"])
-        build("manuscript.zh-CN.md", "Gamer-Agent.zh-CN.pdf")

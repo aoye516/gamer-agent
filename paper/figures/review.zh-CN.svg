@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 0 458 176" width="916" height="352" role="img" font-family="'Noto Serif CJK SC', 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>什么时候重审计划？</title>
+<rect x="-1" width="458" height="176" fill="#FFFFFF"/>
+<text x="0.00" y="8.40" font-size="9" fill="#1E252E" font-weight="700">(a)</text>
+<text x="17.00" y="8.40" font-size="9" fill="#1E252E">一个例子，第 7 至 9 时段有警报</text>
+<rect x="120.05" y="18.00" width="27.30" height="124.00" fill="#F4F5F7"/>
+<text x="0.00" y="30.00" font-size="7.8" fill="#66707B">目的地</text>
+<text x="70.00" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="79.10" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="88.20" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="97.30" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="106.40" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="115.50" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="124.60" y="30.00" font-size="8" fill="#1E252E" text-anchor="middle">E</text>
+<text x="133.70" y="30.00" font-size="8" fill="#1E252E" text-anchor="middle">E</text>
+<text x="142.80" y="30.00" font-size="8" fill="#1E252E" text-anchor="middle">E</text>
+<text x="151.90" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="161.00" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="170.10" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="179.20" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="188.30" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="197.40" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="206.50" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="215.60" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="224.70" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="233.80" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="242.90" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="252.00" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="261.10" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="270.20" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="279.30" y="30.00" font-size="8" fill="#66707B" text-anchor="middle">B</text>
+<text x="303.40" y="30.00" font-size="7.8" fill="#66707B" text-anchor="end">次数</text>
+<text x="0.00" y="63.00" font-size="8.6" fill="#1E252E">每步重审</text>
+<path d="M66.00 62.00L284.40 62.00" fill="none" stroke="#A9B1BA" stroke-width="0.5" stroke-linejoin="miter"/>
+<path d="M70.00 62.00L70.00 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M70.00 48.00L70.00 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M79.10 62.00L79.10 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M79.10 48.00L79.10 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M88.20 62.00L88.20 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M88.20 48.00L88.20 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M97.30 62.00L97.30 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M97.30 48.00L97.30 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M106.40 62.00L106.40 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M106.40 48.00L106.40 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M115.50 62.00L115.50 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M115.50 48.00L115.50 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M124.60 62.00L124.60 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M124.60 48.00L124.60 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M133.70 62.00L133.70 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M133.70 48.00L133.70 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M142.80 62.00L142.80 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M142.80 48.00L142.80 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M151.90 62.00L151.90 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M151.90 48.00L151.90 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M161.00 62.00L161.00 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M161.00 48.00L161.00 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M170.10 62.00L170.10 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M170.10 48.00L170.10 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M179.20 62.00L179.20 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M179.20 48.00L179.20 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M188.30 62.00L188.30 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M188.30 48.00L188.30 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M197.40 62.00L197.40 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M197.40 48.00L197.40 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M206.50 62.00L206.50 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M206.50 48.00L206.50 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M215.60 62.00L215.60 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M215.60 48.00L215.60 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M224.70 62.00L224.70 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M224.70 48.00L224.70 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M233.80 62.00L233.80 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M233.80 48.00L233.80 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M242.90 62.00L242.90 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M242.90 48.00L242.90 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M252.00 62.00L252.00 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M252.00 48.00L252.00 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M261.10 62.00L261.10 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M261.10 48.00L261.10 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M270.20 62.00L270.20 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M270.20 48.00L270.20 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M279.30 62.00L279.30 69.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M279.30 48.00L279.30 62.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<text x="303.40" y="63.00" font-size="9.4" fill="#1E252E" text-anchor="end">24</text>
+<text x="0.00" y="99.00" font-size="8.6" fill="#1E252E">有变才审</text>
+<path d="M66.00 98.00L284.40 98.00" fill="none" stroke="#A9B1BA" stroke-width="0.5" stroke-linejoin="miter"/>
+<path d="M70.00 98.00L70.00 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M70.00 84.00L70.00 98.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M79.10 98.00L79.10 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M88.20 98.00L88.20 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M97.30 98.00L97.30 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M106.40 98.00L106.40 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M115.50 98.00L115.50 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M124.60 98.00L124.60 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M124.60 84.00L124.60 98.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M133.70 98.00L133.70 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M142.80 98.00L142.80 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M151.90 98.00L151.90 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M151.90 84.00L151.90 98.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M161.00 98.00L161.00 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M170.10 98.00L170.10 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M179.20 98.00L179.20 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M188.30 98.00L188.30 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M197.40 98.00L197.40 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M206.50 98.00L206.50 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M215.60 98.00L215.60 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M224.70 98.00L224.70 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M233.80 98.00L233.80 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M242.90 98.00L242.90 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M252.00 98.00L252.00 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M261.10 98.00L261.10 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M270.20 98.00L270.20 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M279.30 98.00L279.30 105.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<text x="303.40" y="99.00" font-size="9.4" fill="#1E252E" text-anchor="end">3</text>
+<text x="0.00" y="135.00" font-size="8.6" fill="#1E252E">事先授权</text>
+<path d="M66.00 134.00L284.40 134.00" fill="none" stroke="#A9B1BA" stroke-width="0.5" stroke-linejoin="miter"/>
+<path d="M70.00 134.00L70.00 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M70.00 120.00L70.00 134.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<path d="M79.10 134.00L79.10 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M88.20 134.00L88.20 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M97.30 134.00L97.30 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M106.40 134.00L106.40 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M115.50 134.00L115.50 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M124.60 134.00L124.60 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M133.70 134.00L133.70 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M142.80 134.00L142.80 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M151.90 134.00L151.90 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M161.00 134.00L161.00 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M170.10 134.00L170.10 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M179.20 134.00L179.20 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M188.30 134.00L188.30 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M197.40 134.00L197.40 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M206.50 134.00L206.50 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M215.60 134.00L215.60 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M224.70 134.00L224.70 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M233.80 134.00L233.80 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M242.90 134.00L242.90 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M252.00 134.00L252.00 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M261.10 134.00L261.10 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M270.20 134.00L270.20 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<path d="M279.30 134.00L279.30 141.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<text x="303.40" y="135.00" font-size="9.4" fill="#1E252E" text-anchor="end">1</text>
+<text x="70.00" y="153.00" font-size="7.4" fill="#66707B" text-anchor="middle">1</text>
+<text x="124.60" y="153.00" font-size="7.4" fill="#66707B" text-anchor="middle">7</text>
+<text x="151.90" y="153.00" font-size="7.4" fill="#66707B" text-anchor="middle">10</text>
+<text x="279.30" y="153.00" font-size="7.4" fill="#66707B" text-anchor="middle">24</text>
+<path d="M68.00 163.00L68.00 172.00" fill="none" stroke="#A34A28" stroke-width="1.9" stroke-linejoin="miter"/>
+<text x="74.00" y="170.60" font-size="7.8" fill="#66707B">系统二规划</text>
+<path d="M148.00 165.00L148.00 172.00" fill="none" stroke="#27507F" stroke-width="1.3" stroke-linejoin="miter"/>
+<text x="154.00" y="170.60" font-size="7.8" fill="#66707B">系统一发出一个包裹</text>
+<text x="332.00" y="8.40" font-size="9" fill="#1E252E" font-weight="700">(b)</text>
+<text x="349.00" y="8.40" font-size="9" fill="#1E252E">120 种局面中全程正确的</text>
+<path d="M353.00 142.00L454.00 142.00" fill="none" stroke="#56606C" stroke-width="0.5" stroke-linejoin="miter"/>
+<text x="349.00" y="144.60" font-size="7.4" fill="#66707B" text-anchor="end">0</text>
+<path d="M353.00 105.33L454.00 105.33" fill="none" stroke="#E3E7EB" stroke-width="0.5" stroke-linejoin="miter"/>
+<text x="349.00" y="107.93" font-size="7.4" fill="#66707B" text-anchor="end">40</text>
+<path d="M353.00 68.67L454.00 68.67" fill="none" stroke="#E3E7EB" stroke-width="0.5" stroke-linejoin="miter"/>
+<text x="349.00" y="71.27" font-size="7.4" fill="#66707B" text-anchor="end">80</text>
+<path d="M353.00 32.00L454.00 32.00" fill="none" stroke="#E3E7EB" stroke-width="0.5" stroke-linejoin="miter"/>
+<text x="349.00" y="34.60" font-size="7.4" fill="#66707B" text-anchor="end">120</text>
+<path d="M361.00 142.00L364.96 142.00L368.91 140.17L372.87 136.50L376.83 131.00L380.78 125.50L384.74 120.00L388.70 114.50L392.65 109.00L396.61 103.50L400.57 98.00L404.52 92.50L408.48 87.00L412.43 81.50L416.39 76.00L420.35 70.50L424.30 65.00L428.26 59.50L432.22 54.00L436.17 48.50L440.13 43.00L444.09 37.50L448.04 33.83L452.00 32.00" fill="none" stroke="#9AA3AD" stroke-width="1.1" stroke-linejoin="miter"/>
+<circle cx="361.00" cy="32.00" r="2.6" fill="#FFFFFF" stroke="#A34A28" stroke-width="0.9"/>
+<circle cx="368.91" cy="32.00" r="2.8" fill="#A34A28" stroke="none" stroke-width="0.6"/>
+<circle cx="368.91" cy="140.17" r="2.2" fill="#9AA3AD" stroke="none" stroke-width="0.6"/>
+<text x="358.00" y="25.50" font-size="7.8" fill="#1E252E">事先授权，1 次</text>
+<text x="373.91" y="42.00" font-size="7.8" fill="#1E252E">有变才审，3 次</text>
+<text x="380.78" y="138.33" font-size="7.8" fill="#66707B">3 次，2 种</text>
+<text x="410.06" y="108.08" font-size="7.8" fill="#66707B">最好的</text>
+<text x="410.06" y="117.25" font-size="7.8" fill="#66707B">固定日程</text>
+<path d="M361.00 142.00L361.00 144.60" fill="none" stroke="#56606C" stroke-width="0.5" stroke-linejoin="miter"/>
+<text x="361.00" y="153.00" font-size="7.4" fill="#66707B" text-anchor="middle">1</text>
+<path d="M380.78 142.00L380.78 144.60" fill="none" stroke="#56606C" stroke-width="0.5" stroke-linejoin="miter"/>
+<text x="380.78" y="153.00" font-size="7.4" fill="#66707B" text-anchor="middle">6</text>
+<path d="M404.52 142.00L404.52 144.60" fill="none" stroke="#56606C" stroke-width="0.5" stroke-linejoin="miter"/>
+<text x="404.52" y="153.00" font-size="7.4" fill="#66707B" text-anchor="middle">12</text>
+<path d="M428.26 142.00L428.26 144.60" fill="none" stroke="#56606C" stroke-width="0.5" stroke-linejoin="miter"/>
+<text x="428.26" y="153.00" font-size="7.4" fill="#66707B" text-anchor="middle">18</text>
+<path d="M452.00 142.00L452.00 144.60" fill="none" stroke="#56606C" stroke-width="0.5" stroke-linejoin="miter"/>
+<text x="452.00" y="153.00" font-size="7.4" fill="#66707B" text-anchor="middle">24</text>
+<text x="404.00" y="170.60" font-size="7.8" fill="#66707B" text-anchor="middle">每局规划次数</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTplOGFiNDhlYy0yMDM2LTQ1YzktYTZkNS0zYjU0MGVhMGZjMzIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIVNu9/CqQ8h6dFcmKikOvUAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5MmVjNmI2My1kYjhmLTQ0NjAtODZiOS0wYTk3Y2FiMWVhZDBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoP62tTNXOdWhJcjJ8L+ecDQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggPIlqdZlUnc/z5P6w7Ml7RaWAykTENVW6m2HQUmmEuhGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaGf+x/ZcxSFqWvrJq9PF9qsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIDwcT3OfFp2ASGjtiVB1eeaoc2GNFTLefdJToxQVdfdoZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GUkuZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmU4YWI0OGVjLTIwMzYtNDVjOS1hNmQ1LTNiNTQwZWEwZmMzMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmQ3MDMyN2FiLWI5YTgtNGQ3Mi05ZDNlLTJkNzliOWI3NzdkNHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCA8iWp1mVSdz/Pk/rDsyXtFpYDKRMQ1VbqbYdBSaYS6EaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggd7iMV4CIn6i32ZJnI2XJ8Q81qPylayfcOGYZcHS0pGGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggSGW7hq0OzX1uZSGugk6YK31a7Czz+vIDnTaYuZeL4+l0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCAiuKt1fBOvSgqY87dx6Ka99E+TNFjPB8WsSCZsct1H+aZHCm+YHKXACxxDHZ7Zo6rBoJxh2j63TGbNflXKsFA=</c2pa:manifest></metadata></svg>

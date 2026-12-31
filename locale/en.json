@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Gamer Agent",
+    "description": "Select 游戏模式 in a new chat and ask to play tidal-cargo or signal-relay. System 2 plans here. System 1 makes additional DSH model calls with the sandbox state and plan. Calls can incur charges. Runs stay in memory and end on reload.",
+    "detail": "docs/dsh.md"
+  }
+}

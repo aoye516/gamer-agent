@@ -1,6 +1,6 @@
-# Which part of the task should change?
+# Methods and scoring rules
 
-[Main paper](Gamer-Agent.pdf) · [Interface experiment](../evaluation/interfaces.mjs) · [Scorecards](scorecards.json) · [Reproduction](README.md)
+[Main paper](Gamer-Agent.pdf) · [Interface experiment](../evaluation/interfaces.mjs) · [Scorecards](scorecards.json) · [Decision scores](delegation.json) · [Reproduction](README.md)
 
 The controller can carry a plan across decisions. The more important design question is how to make each remaining decision small enough to delegate. Keep the user's objective, constraints, authorization and acceptance test fixed. Inspect a failed trajectory before deciding what to change.
 
@@ -79,19 +79,68 @@ The original comparison was C against B. The main paper also reports the explora
 
 ### Changing the model or the task
 
-The reader study used the same eight simulated team-selection cases. Two models reviewed either ten or thirty battle records alongside other events. For each writer, history and record count, the stored note digest matched across readers. The scorecards contain the original reader and the other reader. There are 32 matched transfers, 16 no-note controls and 16 same-model chronological controls. Sixteen controls are absent from Table 2 because chronological notes did not cross readers. For those controls the models attained 5 and 3 best orders, with 8 and 7 valid respectively. A missed or truncated order stays in the denominator. The models differ in failure rate, so this study does not rank model ability.
+The reader study used the same eight simulated team-selection cases. Two models reviewed either ten or thirty battle records alongside other events. For each writer, history and record count, the stored note digest matched across readers. The scorecards contain the original reader and the other reader. There are 32 matched transfers, 16 no-note controls and 16 same-model chronological controls. Sixteen controls are left out of the transfer comparison because chronological notes did not cross readers. For those controls the models attained 5 and 3 best orders, with 8 and 7 valid respectively. A missed or truncated order stays in the denominator. The models differ in failure rate, so this study does not rank model ability.
 
-An earlier study added a note derived from ten staffing exercises to seven other problems with three repeats at each of two effort settings. The model was DeepSeek V4.1 Flash. The original paired checks recorded equal initial requests after removing the note. Six tasks allowed complete success. In the seventh, supply was insufficient by construction. The six feasible tasks give the 18 trials per setting in the paper. The complete archive includes all 21. Across all 21, mean execution-call seconds changed from 6.45 to 6.68 with reasoning off and 16.12 to 20.76 with low effort. The transfer table uses binary success, call counts and elapsed milliseconds for both conditions.
+An earlier study added a note derived from ten staffing exercises to seven other problems with three repeats at each of two effort settings. The model was DeepSeek V4.1 Flash. The original paired checks recorded equal initial requests after removing the note. Six tasks allowed complete success. In the seventh, supply was insufficient by construction. The six feasible tasks give 18 trials per setting. The complete archive includes all 21. Across all 21, mean execution-call seconds changed from 6.45 to 6.68 with reasoning off and 16.12 to 20.76 with low effort. The scorecard holds binary success, call counts and elapsed milliseconds for both conditions. The main paper does not use the reader study or this earlier study. Their scorecards stay here for reference.
 
-## 3. A controlled upgrade test
+## 3. Small decisions, Jev and calls to System 2
 
-**Proposed experiment.** Test two distinct claims. First, can tool design lower the effort required at fixed model capability? Second, does the gain survive when a newer model can already handle more of the original task?
+[delegation.json](delegation.json) holds the scores behind Sections 3.3, 3.4 and 4.2 of the paper. Situations, places, people, prompts and answers are left out. Except for `fastCallMs`, which is a plain list, and `jevCombinedQuestion`, which holds totals, each table has ordered columns followed by rows. Times are in milliseconds. All studies are retrospective, and none was preregistered.
+
+### Running a front
+
+`frontTask` has 300 rows, from ten turns of live play, two directives, five arms and three trials. The model is DeepSeek V4.1 Flash throughout. `standing` is the directive carried over from an earlier turn and `current` the one System 2 wrote that turn, shortened to one sentence. Each answer lists the orders for one front.
+
+| Arm | What the model does |
+|---|---|
+| `thinking` | Low-effort reasoning, one answer, no correction |
+| `feedback` | Reasoning off, one answer, one correction if the checker refuses an order |
+| `steps1`, `steps2`, `steps3` | Reasoning off, one question after another. Tools and prompts were revised between versions, and the third may replan |
+
+`valid` is the verdict of the game layer's checker on the final answer. It covers troop numbers, command limits, origins and destinations. In `feedback`, 54 of 60 answers were valid before the correction. The `thinking` arm had no correction, so its 59 of 60 is a first-attempt figure.
+
+`followed` is scored only for `current`. The rules below were written after the answers had been seen, and each applies to every arm alike.
+
+| Case | An answer follows the directive if it |
+|---:|---|
+| 1 | launches no attack and no sortie |
+| 2 | sends troops to the city under siege, with no sortie and no attack |
+| 3 | sends troops to the city under siege, with no attack |
+| 4 | sends no troops to the city under siege and launches no attack |
+| 5 | moves an officer to the assembly city and does not attack the target |
+| 6 | attacks the target |
+| 7, 9 | sends troops to the assembly city and launches no attack |
+| 8 | moves an officer to the assembly city and launches no attack |
+| 10 | launches no attack |
+
+`frontTaskFirstRound` is an earlier round with a different description of the situation and no correction. Its numbers should not be subtracted from the later ones.
+
+### Question size
+
+`granularity` has 72 trials, from ten turns and two modified ones, three trials per arm. `together` asks where to draw troops from and who escorts them in one question. `separate` asks one after the other. `calls` counts model calls, `orders` the orders produced, `undone` the steps handed back to System 2 because no option fitted and `ruleBreaks` the orders that broke a limit stated in the question. The time System 2 would need for a returned step is not included, and nobody checked whether each return was justified. `fastCallMs` lists the length of 248 calls with reasoning off.
+
+### Jev
+
+- **Escorts.** `jevPairs` has the 100 escort questions where the fast model picked someone, and `jevStops` the 23 where it chose to stop. Jev saw the same options and its answers were only recorded. `jevDeclined` marks the cases where Jev also declined. Together they give 91 of 123. `jevCombinedQuestion` has the totals of an earlier round that asked whom to send and whether to stop as one question.
+- **Offline.** `jevOffline` has one row per live archive and type of question, 276 questions in all. `fastWaits` counts the questions where the fast model chose to do nothing. `confident` counts a Jev confidence of at least 0.6. The questions come from 17 situations and are not independent.
+- **Agreement.** Every comparison takes the fast model's choice as the reference. None of them measures whether that choice was good.
+
+### Live play
+
+- **Early turns.** `earlyTurns` has the 25 complete turns of five sessions. `system2Ms` sums the model calls of System 2 and `turnMs` runs from the start of the turn to the end of settlement. `commands` counts orders the game accepted.
+- **Runs with Jev.** `live` has six runs. For each layer the first number counts decisions settled there and the second the accepted orders among them. The rows were copied from the test report of that version, and their totals match its totals.
+- **Later campaign.** The 352 turns are defined in the [timing archive](README.md#definitions-for-the-timing-archive). There System 2's time is the logged planning phase and includes review during the turn.
+- **Comparing the two periods.** Saved games, tools, settings and orders per turn all differ. The paper reports both periods and draws no causal conclusion.
+
+## 4. A controlled upgrade test
+
+**Proposed experiment, not yet run and not part of the main paper.** Cross two models with two interfaces. A is the original model with the original interface, B the original model with the improved one, C the newer model with the original interface and D the newer model with the improved one. Test two distinct claims. First, can tool design lower the effort required at fixed model capability? Second, does the gain survive when a newer model can already handle more of the original task?
 
 1. Pick two models using a separate capability assessment and freeze the versions. Measure both across the same effort settings where supported. Reasoning levels within one model are a different experiment.
 2. Use a development set to diagnose failures. Test three changes separately before combining them. Supply an exact fact, change the interface and supply past experience. Keep goals, authorities, valid final actions, total information available to inspection and grading fixed. Control for additional facts when a field previously had no equivalent.
 3. Freeze the changes before testing either model. Pair held-out instances and option permutations across conditions. Randomize request order, start fresh conversations, record failures and repeat the full trials. Cluster repeats by underlying task instance.
 4. Compare success and cost curves. At a prespecified target success rate, compare the least cost at which each condition meets it. If a condition never reaches the target, report it as unattained. Count preparation, retries, failed episodes, calls, tokens, tool time and elapsed time. Also measure the hardest tasks completed at a fixed budget. Use a separate validation set for choosing budgets.
-5. Compare A with B and C with D in Figure 9. A positive gain for the original model alone is compatible with a workaround that expires. Positive gains for both support persistence for these models. A larger benefit for the newer model requires evidence about the difference of the two gains. A high score in D alone cannot distinguish model progress from interface progress.
+5. Compare A with B and C with D. A positive gain for the original model alone is compatible with a workaround that expires. Positive gains for both support persistence for these models. A larger benefit for the newer model requires evidence about the difference of the two gains. A high score in D alone cannot distinguish model progress from interface progress.
 6. Repeat the improvement procedure on a new domain. Rebuild its facts, tools, evidence and grader. Keep the controller and evaluation rule. Separately test whether a frozen lesson transfers. These are different questions.
 
 In a field deployment the same outcome may have several excellent solutions. Grade the result and violations of genuine constraints. A specific human route can be an example without becoming the only correct answer.

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Gamer Agent",
+    "description": "新对话选择「游戏模式」，说“玩一局 tidal-cargo”或“玩一局 signal-relay”。系统二在主会话规划，系统一会将沙盒状态和计划发给 DSH 模型，产生额外调用和可能的费用。进度仅保存在内存中，重载会结束本局。",
+    "detail": "docs/dsh.zh-CN.md"
+  }
+}

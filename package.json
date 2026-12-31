@@ -4,10 +4,45 @@
   "private": true,
   "description": "Two-speed sequential control with shared goals, receipts and explicit reconsideration.",
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": { "node": ">=22", "dsh": ">=0.4.0-rc.1 <0.5.0-0" },
+  "files": [
+    "src/index.mjs",
+    "src/core/agent.mjs",
+    "src/core/plan.mjs",
+    "src/core/replay.mjs",
+    "src/memory/notebook.mjs",
+    "src/providers/chat.mjs",
+    "examples/tidal-cargo/index.mjs",
+    "examples/signal-relay/index.mjs",
+    "integrations/dsh/plugin.mjs",
+    "integrations/dsh/cards.mjs",
+    "integrations/dsh/client.js",
+    "integrations/dsh/episode.mjs",
+    "integrations/dsh/executor.mjs",
+    "integrations/dsh/preset.yml",
+    "locale/*.json",
+    "docs/assets/mark.svg",
+    "docs/adapters.md",
+    "docs/dsh.md",
+    "docs/dsh.zh-CN.md"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./integrations/dsh/preset.yml" },
+    "client": {
+      "platform": "web",
+      "inject": ["@deepseek-ai/dsh-client-ui-tool"]
+    }
+  },
   "exports": {
     ".": "./src/index.mjs",
-    "./providers": "./src/providers/chat.mjs"
+    "./providers": "./src/providers/chat.mjs",
+    "./dsh": "./integrations/dsh/plugin.mjs",
+    "./client": "./integrations/dsh/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./docs/assets/mark.svg",
+    "./dsh/locale/*.json": "./locale/*.json",
+    "./dsh/icon": "./docs/assets/mark.svg",
+    "./package.json": "./package.json"
   },
   "scripts": {
     "demo": "node examples/demo.mjs",
