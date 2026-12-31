@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 170" width="1020" height="340" role="img" aria-label="overview">
+<rect width="100%" height="100%" fill="white"/>
+<text x="1" y="12" text-anchor="start" fill="#00786C" font-size="8.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">A    LOCAL CORRECTION</text>
+<text x="509" y="12" text-anchor="end" fill="#475F70" font-size="8.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Mandate stays valid</text>
+<rect x="0" y="22" width="90" height="46" rx="4" fill="#F5F8FA"/>
+<text x="45" y="39" text-anchor="middle" fill="#475F70" font-size="8.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Target</text>
+<text x="45" y="56" text-anchor="middle" fill="#11293D" font-size="10" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">5 due</text>
+<line x1="92" y1="45" x2="103" y2="45" stroke="#475F70" stroke-width="1"/>
+<line x1="103" y1="45" x2="99.48966975243852" y2="43.082297845583184" stroke="#475F70" stroke-width="1"/>
+<line x1="103" y1="45" x2="99.48966975243852" y2="46.917702154416816" stroke="#475F70" stroke-width="1"/>
+<rect x="105" y="22" width="90" height="46" rx="4" fill="#F5F8FA"/>
+<text x="150" y="39" text-anchor="middle" fill="#475F70" font-size="8.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Request</text>
+<text x="150" y="56" text-anchor="middle" fill="#11293D" font-size="10" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">4 boxes</text>
+<line x1="197" y1="45" x2="208" y2="45" stroke="#475F70" stroke-width="1"/>
+<line x1="208" y1="45" x2="204.48966975243852" y2="43.082297845583184" stroke="#475F70" stroke-width="1"/>
+<line x1="208" y1="45" x2="204.48966975243852" y2="46.917702154416816" stroke="#475F70" stroke-width="1"/>
+<rect x="210" y="22" width="90" height="46" rx="4" fill="#E4F4F0"/>
+<text x="255" y="39" text-anchor="middle" fill="#475F70" font-size="8.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Receipt</text>
+<text x="255" y="56" text-anchor="middle" fill="#00786C" font-size="10" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">2 loaded</text>
+<line x1="302" y1="45" x2="313" y2="45" stroke="#475F70" stroke-width="1"/>
+<line x1="313" y1="45" x2="309.4896697524385" y2="43.082297845583184" stroke="#475F70" stroke-width="1"/>
+<line x1="313" y1="45" x2="309.4896697524385" y2="46.917702154416816" stroke="#475F70" stroke-width="1"/>
+<rect x="315" y="22" width="90" height="46" rx="4" fill="#E4F4F0"/>
+<text x="360" y="39" text-anchor="middle" fill="#475F70" font-size="8.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Adjust</text>
+<text x="360" y="56" text-anchor="middle" fill="#00786C" font-size="10" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">5 − 2 = 3</text>
+<line x1="407" y1="45" x2="418" y2="45" stroke="#475F70" stroke-width="1"/>
+<line x1="418" y1="45" x2="414.4896697524385" y2="43.082297845583184" stroke="#475F70" stroke-width="1"/>
+<line x1="418" y1="45" x2="414.4896697524385" y2="46.917702154416816" stroke="#475F70" stroke-width="1"/>
+<rect x="420" y="22" width="90" height="46" rx="4" fill="#E4F4F0"/>
+<text x="465" y="39" text-anchor="middle" fill="#475F70" font-size="8.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Settle</text>
+<text x="465" y="56" text-anchor="middle" fill="#00786C" font-size="10" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">5 / 5</text>
+<line x1="0" y1="83" x2="510" y2="83" stroke="#CFDBE2" stroke-width="1"/>
+<text x="1" y="103" text-anchor="start" fill="#3154B4" font-size="8.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">B    PLAN REVISION</text>
+<text x="509" y="103" text-anchor="end" fill="#475F70" font-size="8.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Mandate changes twice</text>
+<rect x="0" y="114" width="159" height="49" rx="4" fill="#ECF0FC"/>
+<text x="12" y="132" text-anchor="start" fill="#3154B4" font-size="8.8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">01    Regular service</text>
+<text x="12" y="151" text-anchor="start" fill="#11293D" font-size="10" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Send to B</text>
+<rect x="175" y="114" width="160" height="49" rx="4" fill="#FBEEDC"/>
+<text x="187" y="132" text-anchor="start" fill="#AE5317" font-size="8.8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">07    Alarm raised</text>
+<text x="187" y="151" text-anchor="start" fill="#11293D" font-size="10" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Pause B, serve E</text>
+<rect x="351" y="114" width="159" height="49" rx="4" fill="#ECF0FC"/>
+<text x="363" y="132" text-anchor="start" fill="#3154B4" font-size="8.8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">10    Alarm cleared</text>
+<text x="363" y="151" text-anchor="start" fill="#11293D" font-size="10" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Resume B</text>
+<line x1="161" y1="139" x2="173" y2="139" stroke="#475F70" stroke-width="1"/>
+<line x1="173" y1="139" x2="169.48966975243852" y2="137.08229784558318" stroke="#475F70" stroke-width="1"/>
+<line x1="173" y1="139" x2="169.48966975243852" y2="140.91770215441682" stroke="#475F70" stroke-width="1"/>
+<line x1="337" y1="139" x2="349" y2="139" stroke="#475F70" stroke-width="1"/>
+<line x1="349" y1="139" x2="345.4896697524385" y2="137.08229784558318" stroke="#475F70" stroke-width="1"/>
+<line x1="349" y1="139" x2="345.4896697524385" y2="140.91770215441682" stroke="#475F70" stroke-width="1"/>
+</svg>

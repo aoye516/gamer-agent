@@ -1,12 +1,14 @@
 # Gamer Agent
+
 ## When should an executor call the planner back?
+
 ### A study of partial actions and interrupted goals in a shared-state agent
 
 Gamer Agent Project  ·  Systems research report  ·  Preprint
 
 ## Abstract
 
-A tool can accept a request without producing the intended effect. An urgent task can also displace a goal that remains valid. We study these two failures in a sequential agent whose planner and executor share a versioned decision record. We ask when an executor can repair a discrepancy locally and when it needs a new decision. Two small, exhaustively enumerated environments separate information quality from decision authority. In 140 delivery cases, controllers with exact fulfillment information meet all contracts, compared with 28 for a controller that substitutes requested quantities. An independently readable manifest performs equally well. In 120 interrupted routing cases, a controller that revisits a fixed instruction at both transitions matches per-slot planning with three planner invocations instead of 24. A conditional instruction does equally well with one. Delaying observations by one slot eliminates exact success for every evaluated routing policy. An aggregate audit of 352 complete turns from an earlier deployment motivates the protocol. All controlled results use deterministic policies. They characterize what information and authority enable, leaving learned policy quality and wall-clock speed open.
+A tool can accept a request without producing the intended effect. An urgent task can also displace a goal that remains valid. We study these two failures in a sequential agent whose planner and executor share a versioned decision record. We ask when an executor can repair a discrepancy locally and when it needs a new decision. Two small, exhaustively enumerated environments separate information quality from decision authority. In 140 delivery cases, controllers with exact fulfillment information meet all contracts, compared with 28 for a controller that substitutes requested quantities. An independently readable manifest performs equally well. In 120 interrupted routing cases, a controller that revisits a fixed instruction at both transitions matches per-slot planning with three planner invocations instead of 24. Even the best fixed three-call calendar covers just two cases. A conditional instruction achieves full coverage with one call. Delaying observations by one slot eliminates exact success for every evaluated routing policy. An aggregate audit of 352 complete turns from an earlier deployment motivates the protocol. All controlled results use deterministic policies. They characterize what information and authority enable, leaving learned policy quality and wall-clock speed open.
 
 ![Overview](figures/overview.svg)
 
@@ -35,6 +37,10 @@ Consider a contract requiring five boxes by the end of the turn. A ship accepts 
 ReAct [1] interleaves reasoning and environmental action. SwiftSage [2] combines a fast policy and deliberative reasoning for interactive tasks. AdaPlanner [3] uses feedback to adapt a plan. These precedents make a broad claim of priority for fast and slow control untenable. Our narrower question concerns the information and authorization boundary between these functions. We expose that boundary as a testable software interface.
 
 Voyager [4] accumulates reusable skills and Reflexion [5] uses verbal feedback across trials. A retrieved skill could influence either function in our design. Our experiments hold the policies fixed and disable cross-episode recall. They cannot establish learning from experience.
+
+## 1.3   Evaluation unit
+
+We intervene on an observation or a controller rule within the same case. The unit of comparison is the paired environment configuration. The analysis reports both exact completion and the magnitude of each failure. An error of one slot and an error of twenty slots have the same binary label.
 
 <!-- page -->
 
@@ -76,9 +82,13 @@ A contract specifies a final quantity T = c + g. First capacity c ranges from 2 
 
 We group k in adjacent bins of width b, starting at 1. Choosing the largest k in each bin avoids overdelivery and attains the bound. Width one reveals the load. Width eight makes the entire possible range one class. The request controller assumes k = c. The manifest controller instead reads an independent exact observation of pending freight. No controller uses a language model, retries an operation or reads the scoring state.
 
+## 3.3   An intervention check
+
+Before the second choice, the request-only controller sees identical histories across all k for the same c and g. Only the evaluator and the environment know k. Changing the feedback channel does not change the two ships, the target, the hidden draw or the number of decisions.
+
 <!-- page -->
 
-# 4   Results   /   A request is not a receipt
+# 4   Results   /   The value of measured effects
 
 Across capacities the exact-match ceiling for bins of width b is four times the sum of ceil(c / b), for c from 2 through 8. All observed counts match the predictions. The manifest control shows that a reliable fresh observation can substitute for a detailed receipt.
 
@@ -101,6 +111,8 @@ Across capacities the exact-match ceiling for bins of width b is four times the 
 ## 4.1   Interpretation
 
 In the 112 cases where the first ship carries less than requested, the request controller always falls short. In the remaining 28 it matches the receipt controller. The choice of the largest representative makes errors one-sided. A controller optimizing absolute error might prefer a median representative, although it still cannot exceed the exact-match bound. A tool acceptance counter is constant across these policies and therefore provides no evidence of contract fulfillment.
+
+**Design implication.** For an exact residual decision, log the quantity affected or expose a state read that identifies it. A generic success flag collapses outcomes requiring different actions. Multiple measurements of the same quantity provide no additional distinguishability in this grid.
 
 <!-- page -->
 
@@ -130,7 +142,7 @@ The delayed condition shifts both observed edges one slot later. The true servic
 
 ![Scheduling results](figures/scheduling.svg)
 
-*Figure 6. Timely observation. Each point represents 120 cases. The conditional plan is a useful negative control for the proposition that repeated deliberation is always necessary. Points sharing coordinates are labeled together.*
+*Figure 6. Timely observation. Each point represents 120 cases. The conditional plan is a useful negative control for the proposition that repeated deliberation is always necessary. Each count excludes executor calls.*
 
 | Policy | Plans | Exact | Errors | Return errors | Lagged errors |
 |---|---:|---:|---:|---:|---:|
@@ -147,7 +159,9 @@ The delayed condition shifts both observed edges one slot later. The true servic
 
 ## 6.1   Three calls can mean different things
 
-With timely alarms the event policy uses 87.5% fewer planning invocations than per-slot review for the same destination sequence. This is a count of decisions. Both issue 24 tool operations. Event handling also requires the executor to detect a transition and request review. The conditional policy handles both transitions with the opening mandate. At equal planner count, periodic review every eight slots misses exact service in all cases. Invocation count by itself cannot explain the results.
+With timely alarms the event policy uses 87.5% fewer planning invocations than per-slot review for the same destination sequence. This is a count of decisions. Both issue 24 tool operations. Event handling also requires the executor to detect a transition and request review. The conditional policy handles both transitions with the opening mandate. At equal planner count, periodic review every eight slots misses exact service in all cases. Appendix A gives the optimum over all fixed calendars.
+
+**Proposition 2.** When a plan can authorize only one constant destination, each contiguous run of a different required destination requires a distinct instruction. The initial route, diversion and return form three nonempty runs. Three calls are necessary. Timely event review attains this bound. Conditional authority changes the feasible instruction set and removes that lower bound.
 
 <!-- page -->
 
@@ -177,7 +191,7 @@ A one-slot delay moves every first rescue packet ahead of its warning. Our teste
 
 # 8   Field audit   /   Why preserve both paths?
 
-We examined an existing sequential game deployment that preceded this extraction. It spans multiple software revisions, restarts and human guidance. Its chronological log contains 366 turns. Thirteen interrupted records and one terminal record are excluded from decisions, leaving 352 complete turns. Each included turn joins to one decision record. We grouped tool rows by turn and checked their accepted and refused counts against turn summaries. No included turn disagreed.
+We examined an existing sequential game deployment that preceded this extraction. It spans multiple software revisions and restarts, and includes human guidance. Its chronological log contains 366 turns. Thirteen interrupted records and one terminal record are excluded from decisions, leaving 352 complete turns. Each included turn joins to one decision record. We grouped tool rows by turn and checked their accepted and refused counts against turn summaries. No included turn disagreed.
 
 ![Operational evidence](figures/field.svg)
 
@@ -232,3 +246,23 @@ An executable distinction separates two questions. What actually happened? What 
 [4] Wang et al. Voyager: An Open-Ended Embodied Agent with Large Language Models. arXiv:2305.16291, 2023.
 
 [5] Shinn et al. Reflexion: Language Agents with Verbal Reinforcement Learning. arXiv:2303.11366, 2023.
+
+<!-- page -->
+
+# A   Can a better fixed calendar close the gap?
+
+The period-eight policy in Table 2 uses the same number of calls as the event policy. A periodic baseline could be unusually weak. We therefore added a post-protocol analysis covering every fixed calendar, including unevenly spaced reviews. This analysis assumes timely observations, a single authorized destination at any time and exact service as the metric.
+
+![Calendar frontier](figures/calendar.svg)
+
+*Figure 9. Best possible fixed calendar for each decision budget, compared with transition-triggered review. With three calls, the best fixed calendar covers one of the 60 intervals, or two of 120 destination assignments. The event policy covers all of them. The conditional policy lies outside the single-destination assumption.*
+
+## A.1   Exact frontier
+
+**Proposition 3.** Let r be the number of additional reviews after slot 1. For r from 0 through 21, the maximum number of covered intervals is the sum of min(3, i) for i from 0 to r − 1. For r equal to 22 and 23 the maxima are 59 and 60. Each interval corresponds to two assignments.
+
+**Proof.** A fixed calendar can switch exactly at both true edges if and only if both are reviews. Represent each possible interval by an edge from its start to its end. Sort the selected review slots. Slot i, numbered from zero, completes at most i earlier pairs and at most three possible durations. Choosing consecutive slots starting at 2 attains the sum through r = 21 because the last selected endpoint is at most 22. With 22 slots at least one edge is missing since every slot from 2 through 24 belongs to some edge. Omitting slot 24 loses just the edge from 21 to 24. Selecting all slots covers every edge.
+
+## A.2   Independent certificate
+
+A dynamic program scans slots 2 through 24. The state stores the number of reviews used and three bits indicating recent selections. Including a slot adds one for every selected valid start in the last three slots. For each state retain the largest count and one witness calendar. The verifier compares all 24 optima with the formula, then plays each witness against all possible intervals. This computation compares access to interruption timing. It assigns no cost to observing an alarm or detecting a transition.

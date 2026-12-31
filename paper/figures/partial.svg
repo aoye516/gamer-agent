@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 131" width="1020" height="262" role="img" aria-label="partial">
+<rect width="100%" height="100%" fill="white"/>
+<text x="6" y="12" text-anchor="start" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Controller</text>
+<text x="156" y="12" text-anchor="middle" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">First request</text>
+<text x="250" y="12" text-anchor="middle" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">First load</text>
+<text x="350" y="12" text-anchor="middle" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Second load</text>
+<text x="455" y="12" text-anchor="middle" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Delivered</text>
+<line x1="0" y1="21" x2="510" y2="21" stroke="#CFDBE2" stroke-width="1"/>
+<text x="6" y="50" text-anchor="start" fill="#AE5317" font-size="9" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Request only</text>
+<rect x="127" y="41" width="10" height="12" rx="1" fill="#11293D"/>
+<rect x="139" y="41" width="10" height="12" rx="1" fill="#11293D"/>
+<rect x="151" y="41" width="10" height="12" rx="1" fill="#11293D"/>
+<rect x="163" y="41" width="10" height="12" rx="1" fill="#11293D"/>
+<rect x="175" y="41" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<line x1="193" y1="47" x2="203" y2="47" stroke="#475F70" stroke-width="1"/>
+<line x1="203" y1="47" x2="199.48966975243852" y2="45.082297845583184" stroke="#475F70" stroke-width="1"/>
+<line x1="203" y1="47" x2="199.48966975243852" y2="48.917702154416816" stroke="#475F70" stroke-width="1"/>
+<rect x="221" y="41" width="10" height="12" rx="1" fill="#11293D"/>
+<rect x="233" y="41" width="10" height="12" rx="1" fill="#11293D"/>
+<rect x="245" y="41" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<rect x="257" y="41" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<rect x="269" y="41" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<line x1="287" y1="47" x2="297" y2="47" stroke="#475F70" stroke-width="1"/>
+<line x1="297" y1="47" x2="293.4896697524385" y2="45.082297845583184" stroke="#475F70" stroke-width="1"/>
+<line x1="297" y1="47" x2="293.4896697524385" y2="48.917702154416816" stroke="#475F70" stroke-width="1"/>
+<rect x="321" y="41" width="10" height="12" rx="1" fill="#AE5317"/>
+<rect x="333" y="41" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<rect x="345" y="41" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<rect x="357" y="41" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<rect x="369" y="41" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<line x1="387" y1="47" x2="397" y2="47" stroke="#475F70" stroke-width="1"/>
+<line x1="397" y1="47" x2="393.4896697524385" y2="45.082297845583184" stroke="#475F70" stroke-width="1"/>
+<line x1="397" y1="47" x2="393.4896697524385" y2="48.917702154416816" stroke="#475F70" stroke-width="1"/>
+<rect x="426" y="41" width="10" height="12" rx="1" fill="#AE5317"/>
+<rect x="438" y="41" width="10" height="12" rx="1" fill="#AE5317"/>
+<rect x="450" y="41" width="10" height="12" rx="1" fill="#AE5317"/>
+<rect x="462" y="41" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<rect x="474" y="41" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<text x="507" y="50" text-anchor="end" fill="#AE5317" font-size="9" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">3</text>
+<text x="6" y="92" text-anchor="start" fill="#00786C" font-size="9" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Actual receipt</text>
+<rect x="127" y="83" width="10" height="12" rx="1" fill="#11293D"/>
+<rect x="139" y="83" width="10" height="12" rx="1" fill="#11293D"/>
+<rect x="151" y="83" width="10" height="12" rx="1" fill="#11293D"/>
+<rect x="163" y="83" width="10" height="12" rx="1" fill="#11293D"/>
+<rect x="175" y="83" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<line x1="193" y1="89" x2="203" y2="89" stroke="#475F70" stroke-width="1"/>
+<line x1="203" y1="89" x2="199.48966975243852" y2="87.08229784558318" stroke="#475F70" stroke-width="1"/>
+<line x1="203" y1="89" x2="199.48966975243852" y2="90.91770215441682" stroke="#475F70" stroke-width="1"/>
+<rect x="221" y="83" width="10" height="12" rx="1" fill="#11293D"/>
+<rect x="233" y="83" width="10" height="12" rx="1" fill="#11293D"/>
+<rect x="245" y="83" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<rect x="257" y="83" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<rect x="269" y="83" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<line x1="287" y1="89" x2="297" y2="89" stroke="#475F70" stroke-width="1"/>
+<line x1="297" y1="89" x2="293.4896697524385" y2="87.08229784558318" stroke="#475F70" stroke-width="1"/>
+<line x1="297" y1="89" x2="293.4896697524385" y2="90.91770215441682" stroke="#475F70" stroke-width="1"/>
+<rect x="321" y="83" width="10" height="12" rx="1" fill="#00786C"/>
+<rect x="333" y="83" width="10" height="12" rx="1" fill="#00786C"/>
+<rect x="345" y="83" width="10" height="12" rx="1" fill="#00786C"/>
+<rect x="357" y="83" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<rect x="369" y="83" width="10" height="12" rx="1" fill="#E3EAF0"/>
+<line x1="387" y1="89" x2="397" y2="89" stroke="#475F70" stroke-width="1"/>
+<line x1="397" y1="89" x2="393.4896697524385" y2="87.08229784558318" stroke="#475F70" stroke-width="1"/>
+<line x1="397" y1="89" x2="393.4896697524385" y2="90.91770215441682" stroke="#475F70" stroke-width="1"/>
+<rect x="426" y="83" width="10" height="12" rx="1" fill="#00786C"/>
+<rect x="438" y="83" width="10" height="12" rx="1" fill="#00786C"/>
+<rect x="450" y="83" width="10" height="12" rx="1" fill="#00786C"/>
+<rect x="462" y="83" width="10" height="12" rx="1" fill="#00786C"/>
+<rect x="474" y="83" width="10" height="12" rx="1" fill="#00786C"/>
+<text x="507" y="92" text-anchor="end" fill="#00786C" font-size="9" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">5</text>
+<line x1="0" y1="112" x2="510" y2="112" stroke="#CFDBE2" stroke-width="1"/>
+<text x="6" y="126" text-anchor="start" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">One square = one box.   Target = five.   The request-only controller cannot see the first load.</text>
+</svg>

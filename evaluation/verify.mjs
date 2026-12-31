@@ -36,3 +36,27 @@ const all=[...field.complete,...field.excluded];
 assert.deepEqual(['turns','accepted','refused'].map(k=>total(all,k)),[366,4939,17]);
 assert.deepEqual(['turns','accepted','refused','reopenedTurns','reconsiderations'].map(k=>total(field.complete,k)),[352,4822,15,47,49]);
 console.log('PASS   2,900 unique cases · 23 analytical comparisons · field arithmetic only');
+
+const { frontier }=await import('./calendar.mjs');
+const calendars=frontier();
+assert.deepEqual(calendars,JSON.parse(read('frontier.json')));
+for(const {calls,exact,witness} of calendars){
+  const r=calls-1;
+  const upper=r===23?60:r===22?59:Array.from({length:r},(_,i)=>Math.min(3,i)).reduce((a,b)=>a+b,0);
+  assert.equal(exact,2*upper);
+  const slots=new Set(witness);
+  assert.equal(slots.size,calls);
+  assert.ok(slots.has(1));
+  let completed=0;
+  for(let s=2;s<=21;s++) for(let d=1;d<=3;d++){
+    let alarm=false, correct=true;
+    for(let t=1;t<=24;t++){
+      const actual=t>=s && t<s+d;
+      if(slots.has(t)) alarm=actual;
+      if(alarm!==actual) correct=false;
+    }
+    completed+=2*Number(correct);
+  }
+  assert.equal(completed,exact);
+}
+console.log('PASS   fixed-calendar optima and witnesses for all 24 budgets');

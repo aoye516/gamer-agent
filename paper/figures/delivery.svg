@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 145" width="1020" height="290" role="img" aria-label="delivery">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="111.0" y1="20" x2="111.0" y2="139" stroke="#CFDBE2" stroke-width="1"/>
+<text x="111.0" y="12" text-anchor="middle" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">0</text>
+<line x1="197.25" y1="20" x2="197.25" y2="139" stroke="#CFDBE2" stroke-width="1"/>
+<text x="197.25" y="12" text-anchor="middle" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">35</text>
+<line x1="283.5" y1="20" x2="283.5" y2="139" stroke="#CFDBE2" stroke-width="1"/>
+<text x="283.5" y="12" text-anchor="middle" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">70</text>
+<line x1="369.75" y1="20" x2="369.75" y2="139" stroke="#CFDBE2" stroke-width="1"/>
+<text x="369.75" y="12" text-anchor="middle" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">105</text>
+<line x1="456.0" y1="20" x2="456.0" y2="139" stroke="#CFDBE2" stroke-width="1"/>
+<text x="456.0" y="12" text-anchor="middle" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">140</text>
+<text x="1" y="38" text-anchor="start" fill="#11293D" font-size="8.8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Request only</text>
+<rect x="111" y="30" width="69.0" height="10" rx="1" fill="#AE5317"/>
+<text x="188.0" y="38" text-anchor="start" fill="#11293D" font-size="9" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">28</text>
+<text x="1" y="62" text-anchor="start" fill="#11293D" font-size="8.8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Width 4</text>
+<rect x="111" y="54" width="108.42857142857143" height="10" rx="1" fill="#3154B4"/>
+<text x="227.42857142857144" y="62" text-anchor="start" fill="#11293D" font-size="9" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">44</text>
+<text x="1" y="86" text-anchor="start" fill="#11293D" font-size="8.8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Width 2</text>
+<rect x="111" y="78" width="187.28571428571428" height="10" rx="1" fill="#3154B4"/>
+<text x="306.2857142857143" y="86" text-anchor="start" fill="#11293D" font-size="9" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">76</text>
+<text x="1" y="110" text-anchor="start" fill="#11293D" font-size="8.8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Actual receipt</text>
+<rect x="111" y="102" width="345.0" height="10" rx="1" fill="#00786C"/>
+<text x="464.0" y="110" text-anchor="start" fill="#11293D" font-size="9" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">140</text>
+<text x="1" y="134" text-anchor="start" fill="#11293D" font-size="8.8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Exact manifest</text>
+<rect x="111" y="126" width="345.0" height="10" rx="1" fill="#00786C"/>
+<text x="464.0" y="134" text-anchor="start" fill="#11293D" font-size="9" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">140</text>
+</svg>

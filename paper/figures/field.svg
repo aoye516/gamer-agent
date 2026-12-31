@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 142" width="1020" height="284" role="img" aria-label="field">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="0" y="4" width="9" height="9" rx="0" fill="#00786C"/>
+<text x="15" y="12" text-anchor="start" fill="#00786C" font-size="8.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Without planner</text>
+<rect x="175" y="4" width="9" height="9" rx="0" fill="#3154B4"/>
+<text x="190" y="12" text-anchor="start" fill="#3154B4" font-size="8.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">With planner</text>
+<text x="0" y="46" text-anchor="start" fill="#11293D" font-size="8.7" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Complete turns</text>
+<rect x="110" y="30" width="96.14488636363636" height="25" rx="0" fill="#00786C"/>
+<rect x="206.14488636363637" y="30" width="292.8551136363636" height="25" rx="0" fill="#3154B4"/>
+<text x="158.0724431818182" y="46" text-anchor="middle" fill="#FFFFFF" font-size="8.2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">87   24.7%</text>
+<text x="352.5724431818182" y="46" text-anchor="middle" fill="#FFFFFF" font-size="8.2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">265   75.3%</text>
+<text x="0" y="89" text-anchor="start" fill="#11293D" font-size="8.7" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Accepted actions</text>
+<rect x="110" y="73" width="99.30713396930734" height="25" rx="0" fill="#00786C"/>
+<rect x="209.30713396930736" y="73" width="289.69286603069264" height="25" rx="0" fill="#3154B4"/>
+<text x="159.65356698465368" y="89" text-anchor="middle" fill="#FFFFFF" font-size="8.2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">1,231   25.5%</text>
+<text x="354.1535669846537" y="89" text-anchor="middle" fill="#FFFFFF" font-size="8.2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">3,591   74.5%</text>
+<line x1="0" y1="112" x2="510" y2="112" stroke="#CFDBE2" stroke-width="1"/>
+<text x="0" y="131" text-anchor="start" fill="#3154B4" font-size="9.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">49 reconsiderations</text>
+<text x="125" y="131" text-anchor="start" fill="#11293D" font-size="8.7" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">occurred during 47 of the 265 turns with planner involvement.</text>
+</svg>

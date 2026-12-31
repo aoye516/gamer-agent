@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 155" width="1020" height="310" role="img" aria-label="delay">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="285" y="5" width="6" height="6" rx="3" fill="#00786C"/>
+<text x="296" y="11" text-anchor="start" fill="#11293D" font-size="8.3" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">On time</text>
+<rect x="388" y="5" width="6" height="6" rx="3" fill="#AE5317"/>
+<text x="399" y="11" text-anchor="start" fill="#11293D" font-size="8.3" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">One slot late</text>
+<line x1="104.0" y1="25" x2="104.0" y2="133" stroke="#CFDBE2" stroke-width="1"/>
+<text x="104.0" y="148" text-anchor="middle" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">0</text>
+<line x1="188.8" y1="25" x2="188.8" y2="133" stroke="#CFDBE2" stroke-width="1"/>
+<text x="188.8" y="148" text-anchor="middle" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">200</text>
+<line x1="273.6" y1="25" x2="273.6" y2="133" stroke="#CFDBE2" stroke-width="1"/>
+<text x="273.6" y="148" text-anchor="middle" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">400</text>
+<line x1="358.4" y1="25" x2="358.4" y2="133" stroke="#CFDBE2" stroke-width="1"/>
+<text x="358.4" y="148" text-anchor="middle" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">600</text>
+<line x1="443.2" y1="25" x2="443.2" y2="133" stroke="#CFDBE2" stroke-width="1"/>
+<text x="443.2" y="148" text-anchor="middle" fill="#475F70" font-size="8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">800</text>
+<text x="0" y="36" text-anchor="start" fill="#11293D" font-size="8.7" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Event</text>
+<line x1="104.0" y1="33" x2="205.76" y2="33" stroke="#8FA2AF" stroke-width="1.5"/>
+<rect x="100.6" y="29.6" width="6.8" height="6.8" rx="3.4" fill="#00786C"/>
+<rect x="202.35999999999999" y="29.6" width="6.8" height="6.8" rx="3.4" fill="#AE5317"/>
+<text x="96.0" y="36" text-anchor="end" fill="#00786C" font-size="7.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">0</text>
+<text x="213.76" y="36" text-anchor="start" fill="#AE5317" font-size="7.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">240</text>
+<text x="0" y="59" text-anchor="start" fill="#11293D" font-size="8.7" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Every slot</text>
+<line x1="104.0" y1="56" x2="205.76" y2="56" stroke="#8FA2AF" stroke-width="1.5"/>
+<rect x="100.6" y="52.6" width="6.8" height="6.8" rx="3.4" fill="#00786C"/>
+<rect x="202.35999999999999" y="52.6" width="6.8" height="6.8" rx="3.4" fill="#AE5317"/>
+<text x="96.0" y="59" text-anchor="end" fill="#00786C" font-size="7.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">0</text>
+<text x="213.76" y="59" text-anchor="start" fill="#AE5317" font-size="7.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">240</text>
+<text x="0" y="82" text-anchor="start" fill="#11293D" font-size="8.7" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Every 2</text>
+<line x1="154.88" y1="79" x2="239.68" y2="79" stroke="#8FA2AF" stroke-width="1.5"/>
+<rect x="151.48" y="75.6" width="6.8" height="6.8" rx="3.4" fill="#00786C"/>
+<rect x="236.28" y="75.6" width="6.8" height="6.8" rx="3.4" fill="#AE5317"/>
+<text x="146.88" y="82" text-anchor="end" fill="#00786C" font-size="7.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">120</text>
+<text x="247.68" y="82" text-anchor="start" fill="#AE5317" font-size="7.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">320</text>
+<text x="0" y="105" text-anchor="start" fill="#11293D" font-size="8.7" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Every 8</text>
+<line x1="253.248" y1="102" x2="273.6" y2="102" stroke="#8FA2AF" stroke-width="1.5"/>
+<rect x="249.84799999999998" y="98.6" width="6.8" height="6.8" rx="3.4" fill="#00786C"/>
+<rect x="270.20000000000005" y="98.6" width="6.8" height="6.8" rx="3.4" fill="#AE5317"/>
+<text x="245.248" y="105" text-anchor="end" fill="#00786C" font-size="7.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">352</text>
+<text x="281.6" y="105" text-anchor="start" fill="#AE5317" font-size="7.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">400</text>
+<text x="0" y="128" text-anchor="start" fill="#11293D" font-size="8.7" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Event, erase</text>
+<line x1="396.56" y1="125" x2="472.88" y2="125" stroke="#8FA2AF" stroke-width="1.5"/>
+<rect x="393.16" y="121.6" width="6.8" height="6.8" rx="3.4" fill="#00786C"/>
+<rect x="469.48" y="121.6" width="6.8" height="6.8" rx="3.4" fill="#AE5317"/>
+<text x="388.56" y="128" text-anchor="end" fill="#00786C" font-size="7.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">690</text>
+<text x="480.88" y="128" text-anchor="start" fill="#AE5317" font-size="7.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">870</text>
+<text x="1" y="11" text-anchor="start" fill="#11293D" font-size="8.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Incorrect packets</text>
+</svg>
