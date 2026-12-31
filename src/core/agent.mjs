@@ -10,10 +10,17 @@ function checkObservation(observation) {
  * snapshot. Any unknown external outcome ends the run without automatic retry.
  */
 export async function runEpisode({
-  mission, environment, planner, executor, memories = [], onEvent, signal
+  mission,
+  environment,
+  planner,
+  executor,
+  memories = [],
+  onEvent,
+  signal,
 }) {
   requireText(mission, 'mission');
-  const trace = [], seen = new Set();
+  const trace = [],
+    seen = new Set();
   const record = async (type, details) => {
     const event = structuredClone({ seq: trace.length, type, ...details });
     trace.push(event);
@@ -22,11 +29,23 @@ export async function runEpisode({
   const check = () => signal?.throwIfAborted();
   check();
   let observation = checkObservation(await environment.reset());
-  let plan = null, lastReceipt = null, review = { reason: 'opening' };
-  const shared = { mission, memories: structuredClone(memories), tools: structuredClone(environment.tools ?? []) };
-  const snapshot = () => structuredClone({
-    ...shared, observation, plan, lastReceipt, review, actions: seen.size
-  });
+  let plan = null,
+    lastReceipt = null,
+    review = { reason: 'opening' };
+  const shared = {
+    mission,
+    memories: structuredClone(memories),
+    tools: structuredClone(environment.tools ?? []),
+  };
+  const snapshot = () =>
+    structuredClone({
+      ...shared,
+      observation,
+      plan,
+      lastReceipt,
+      review,
+      actions: seen.size,
+    });
   await record('start', { ...shared, observation });
 
   while (!observation.done) {
@@ -49,7 +68,8 @@ export async function runEpisode({
     authorize(plan, choice, seen);
     if (environment.preview) {
       const verdict = await environment.preview(structuredClone(choice));
-      if (verdict?.valid !== true) throw new Error('Invalid operation: ' + (verdict?.reason ?? choice.tool));
+      if (verdict?.valid !== true)
+        throw new Error('Invalid operation: ' + (verdict?.reason ?? choice.tool));
     }
     seen.add(choice.id);
     await record('proposed', { choice });

@@ -16,7 +16,8 @@ export function revise(previous, proposal) {
     requireText(goal.id, 'objective id');
     if (ids.has(goal.id)) throw new Error('Duplicate objective ' + goal.id);
     requireText(goal.goal, 'goal');
-    if (!Array.isArray(goal.keyResults) || !goal.keyResults.length) throw new Error('Missing key results');
+    if (!Array.isArray(goal.keyResults) || !goal.keyResults.length)
+      throw new Error('Missing key results');
     for (const kr of goal.keyResults) requireText(kr, 'key result');
     if (!states.has(goal.status)) throw new Error('Invalid status');
     if (goal.status === 'paused') requireText(goal.resumeWhen, 'resumeWhen');
@@ -24,9 +25,10 @@ export function revise(previous, proposal) {
   }
   for (const old of previous?.objectives ?? []) {
     if (!ids.has(old.id)) throw new Error('Missing disposition for ' + old.id);
-    if (closed.has(old.status) && ids.get(old.id) !== old.status) throw new Error('Closed goal ' + old.id);
+    if (closed.has(old.status) && ids.get(old.id) !== old.status)
+      throw new Error('Closed goal ' + old.id);
   }
-  if (!objectives.some(g => g.status === 'active')) throw new Error('No active objective');
+  if (!objectives.some((g) => g.status === 'active')) throw new Error('No active objective');
   return { revision: (previous?.revision ?? 0) + 1, stage, rationale, objectives };
 }
 
@@ -38,7 +40,7 @@ export function authorize(plan, proposal, seen) {
   if (!proposal.args || typeof proposal.args !== 'object' || Array.isArray(proposal.args)) {
     throw new TypeError('Expected an argument object');
   }
-  if (!plan.objectives.some(g => g.id === proposal.objective && g.status === 'active')) {
+  if (!plan.objectives.some((g) => g.id === proposal.objective && g.status === 'active')) {
     throw new Error('Action requires an active objective');
   }
 }
