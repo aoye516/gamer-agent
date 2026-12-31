@@ -1,0 +1,697 @@
+{
+  "field": [
+    {
+      "planner": false,
+      "turns": 87,
+      "accepted": 1231,
+      "refused": 0,
+      "elapsedMs": 15559555,
+      "turnMs": {
+        "p10": 114858.2,
+        "p25": 134181.5,
+        "p50": 163081.0,
+        "p75": 223798.5,
+        "p90": 255549.4,
+        "p95": 272349.4
+      },
+      "gapCount": 1144,
+      "gapMs": {
+        "p10": 3454.3,
+        "p25": 3954.75,
+        "p50": 4281.5,
+        "p75": 4719.0,
+        "p90": 6897.8,
+        "p95": 15027.2
+      },
+      "phaseTotalsMs": [
+        787,
+        10208301,
+        5350344
+      ],
+      "reconsiderations": 0,
+      "reopened": 0,
+      "indexed": 35,
+      "cdf": [
+        295,
+        918,
+        1013,
+        1059,
+        1062,
+        1070,
+        1086,
+        1109,
+        1117,
+        1138
+      ]
+    },
+    {
+      "planner": true,
+      "turns": 265,
+      "accepted": 3591,
+      "refused": 15,
+      "elapsedMs": 60774205,
+      "turnMs": {
+        "p10": 144503.0,
+        "p25": 175061.0,
+        "p50": 220845.0,
+        "p75": 272573.0,
+        "p90": 317101.2,
+        "p95": 356845.4
+      },
+      "gapCount": 3313,
+      "gapMs": {
+        "p10": 3461.0,
+        "p25": 4044.0,
+        "p50": 4286.0,
+        "p75": 5028.0,
+        "p90": 12755.2,
+        "p95": 19351.6
+      },
+      "phaseTotalsMs": [
+        5389730,
+        35617255,
+        19766749
+      ],
+      "reconsiderations": 49,
+      "reopened": 47,
+      "indexed": 58,
+      "cdf": [
+        767,
+        2474,
+        2710,
+        2855,
+        2923,
+        2955,
+        3052,
+        3155,
+        3183,
+        3262
+      ]
+    }
+  ],
+  "cutoffsSeconds": [
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20,
+    30,
+    60
+  ],
+  "matchedCountsAndTotalMs": [
+    [
+      [
+        1,
+        84953
+      ],
+      [
+        1,
+        393479
+      ]
+    ],
+    [
+      [
+        1,
+        95947
+      ],
+      [
+        2,
+        484269
+      ]
+    ],
+    [
+      [
+        1,
+        111820
+      ],
+      [
+        1,
+        121813
+      ]
+    ],
+    [
+      [
+        1,
+        113884
+      ],
+      [
+        1,
+        313358
+      ]
+    ],
+    [
+      [
+        1,
+        116490
+      ],
+      [
+        1,
+        260845
+      ]
+    ],
+    [
+      [
+        1,
+        124118
+      ],
+      [
+        3,
+        560966
+      ]
+    ],
+    [
+      [
+        1,
+        129111
+      ],
+      [
+        1,
+        281946
+      ]
+    ],
+    [
+      [
+        1,
+        134101
+      ],
+      [
+        2,
+        432788
+      ]
+    ],
+    [
+      [
+        1,
+        136397
+      ],
+      [
+        2,
+        334391
+      ]
+    ],
+    [
+      [
+        1,
+        139280
+      ],
+      [
+        1,
+        228937
+      ]
+    ],
+    [
+      [
+        1,
+        144108
+      ],
+      [
+        1,
+        300003
+      ]
+    ],
+    [
+      [
+        1,
+        144584
+      ],
+      [
+        3,
+        584282
+      ]
+    ],
+    [
+      [
+        1,
+        148452
+      ],
+      [
+        1,
+        250280
+      ]
+    ],
+    [
+      [
+        1,
+        148710
+      ],
+      [
+        2,
+        375004
+      ]
+    ],
+    [
+      [
+        1,
+        150419
+      ],
+      [
+        1,
+        228521
+      ]
+    ],
+    [
+      [
+        1,
+        172581
+      ],
+      [
+        3,
+        688880
+      ]
+    ],
+    [
+      [
+        1,
+        189070
+      ],
+      [
+        1,
+        233399
+      ]
+    ],
+    [
+      [
+        1,
+        214579
+      ],
+      [
+        3,
+        813024
+      ]
+    ],
+    [
+      [
+        1,
+        215871
+      ],
+      [
+        2,
+        443571
+      ]
+    ],
+    [
+      [
+        1,
+        221255
+      ],
+      [
+        1,
+        269555
+      ]
+    ],
+    [
+      [
+        1,
+        222608
+      ],
+      [
+        3,
+        652576
+      ]
+    ],
+    [
+      [
+        1,
+        226426
+      ],
+      [
+        5,
+        1221653
+      ]
+    ],
+    [
+      [
+        1,
+        242954
+      ],
+      [
+        1,
+        166415
+      ]
+    ],
+    [
+      [
+        1,
+        287476
+      ],
+      [
+        1,
+        119639
+      ]
+    ],
+    [
+      [
+        1,
+        385072
+      ],
+      [
+        1,
+        348661
+      ]
+    ],
+    [
+      [
+        2,
+        278740
+      ],
+      [
+        1,
+        199211
+      ]
+    ],
+    [
+      [
+        2,
+        342500
+      ],
+      [
+        2,
+        490335
+      ]
+    ],
+    [
+      [
+        3,
+        378102
+      ],
+      [
+        1,
+        351050
+      ]
+    ],
+    [
+      [
+        3,
+        595983
+      ],
+      [
+        1,
+        194682
+      ]
+    ],
+    [
+      [
+        4,
+        547610
+      ],
+      [
+        3,
+        614207
+      ]
+    ],
+    [
+      [
+        5,
+        834404
+      ],
+      [
+        3,
+        665416
+      ]
+    ]
+  ],
+  "simulatorPairs": [
+    {
+      "block": 1,
+      "seed": 101,
+      "thinking": "off",
+      "solo": {
+        "turns": 15,
+        "elapsedMs": 328864,
+        "accepted": 57,
+        "refused": 7
+      },
+      "split": {
+        "turns": 15,
+        "elapsedMs": 333663,
+        "accepted": 46,
+        "refused": 0
+      }
+    },
+    {
+      "block": 1,
+      "seed": 102,
+      "thinking": "off",
+      "solo": {
+        "turns": 15,
+        "elapsedMs": 293186,
+        "accepted": 56,
+        "refused": 1
+      },
+      "split": {
+        "turns": 15,
+        "elapsedMs": 287104,
+        "accepted": 39,
+        "refused": 1
+      }
+    },
+    {
+      "block": 2,
+      "seed": 101,
+      "thinking": "off",
+      "solo": {
+        "turns": 11,
+        "elapsedMs": 200449,
+        "accepted": 94,
+        "refused": 0
+      },
+      "split": {
+        "turns": 11,
+        "elapsedMs": 217760,
+        "accepted": 23,
+        "refused": 1
+      }
+    },
+    {
+      "block": 2,
+      "seed": 102,
+      "thinking": "off",
+      "solo": {
+        "turns": 12,
+        "elapsedMs": 241551,
+        "accepted": 82,
+        "refused": 11
+      },
+      "split": {
+        "turns": 12,
+        "elapsedMs": 305921,
+        "accepted": 28,
+        "refused": 1
+      }
+    },
+    {
+      "block": 3,
+      "seed": 103,
+      "thinking": "off",
+      "solo": {
+        "turns": 16,
+        "elapsedMs": 294278,
+        "accepted": 114,
+        "refused": 6
+      },
+      "split": {
+        "turns": 16,
+        "elapsedMs": 359048,
+        "accepted": 58,
+        "refused": 1
+      }
+    },
+    {
+      "block": 3,
+      "seed": 104,
+      "thinking": "off",
+      "solo": {
+        "turns": 19,
+        "elapsedMs": 283126,
+        "accepted": 94,
+        "refused": 6
+      },
+      "split": {
+        "turns": 19,
+        "elapsedMs": 448561,
+        "accepted": 61,
+        "refused": 2
+      }
+    },
+    {
+      "block": 4,
+      "seed": 101,
+      "thinking": "off",
+      "solo": {
+        "turns": 16,
+        "elapsedMs": 308727,
+        "accepted": 93,
+        "refused": 7
+      },
+      "split": {
+        "turns": 16,
+        "elapsedMs": 305971,
+        "accepted": 49,
+        "refused": 1
+      }
+    },
+    {
+      "block": 4,
+      "seed": 102,
+      "thinking": "off",
+      "solo": {
+        "turns": 15,
+        "elapsedMs": 245695,
+        "accepted": 54,
+        "refused": 3
+      },
+      "split": {
+        "turns": 15,
+        "elapsedMs": 483461,
+        "accepted": 78,
+        "refused": 3
+      }
+    },
+    {
+      "block": 5,
+      "seed": 105,
+      "thinking": "off",
+      "solo": {
+        "turns": 10,
+        "elapsedMs": 160394,
+        "accepted": 89,
+        "refused": 11
+      },
+      "split": {
+        "turns": 10,
+        "elapsedMs": 340723,
+        "accepted": 55,
+        "refused": 1
+      }
+    },
+    {
+      "block": 5,
+      "seed": 106,
+      "thinking": "off",
+      "solo": {
+        "turns": 11,
+        "elapsedMs": 165148,
+        "accepted": 53,
+        "refused": 1
+      },
+      "split": {
+        "turns": 11,
+        "elapsedMs": 235689,
+        "accepted": 39,
+        "refused": 1
+      }
+    },
+    {
+      "block": 6,
+      "seed": 107,
+      "thinking": "low",
+      "solo": {
+        "turns": 36,
+        "elapsedMs": 1428492,
+        "accepted": 332,
+        "refused": 1
+      },
+      "split": {
+        "turns": 36,
+        "elapsedMs": 731697,
+        "accepted": 83,
+        "refused": 7
+      }
+    }
+  ],
+  "simulatorReference": [
+    {
+      "path": "solo",
+      "executor": "medium",
+      "seed": 137,
+      "turns": 12,
+      "elapsedMs": 327475,
+      "accepted": 42,
+      "refused": 1
+    },
+    {
+      "path": "solo",
+      "executor": "medium",
+      "seed": 149,
+      "turns": 12,
+      "elapsedMs": 335288,
+      "accepted": 39,
+      "refused": 2
+    },
+    {
+      "path": "integrated",
+      "executor": "low",
+      "seed": 137,
+      "turns": 12,
+      "elapsedMs": 260694,
+      "accepted": 13,
+      "refused": 1
+    },
+    {
+      "path": "integrated",
+      "executor": "low",
+      "seed": 149,
+      "turns": 12,
+      "elapsedMs": 226311,
+      "accepted": 10,
+      "refused": 1
+    },
+    {
+      "path": "integrated",
+      "executor": "off",
+      "seed": 137,
+      "turns": 12,
+      "elapsedMs": 229734,
+      "accepted": 8,
+      "refused": 1
+    },
+    {
+      "path": "integrated",
+      "executor": "off",
+      "seed": 149,
+      "turns": 12,
+      "elapsedMs": 237285,
+      "accepted": 9,
+      "refused": 3
+    },
+    {
+      "path": "separate",
+      "executor": "low",
+      "seed": 137,
+      "turns": 12,
+      "elapsedMs": 288302,
+      "accepted": 17,
+      "refused": 4
+    },
+    {
+      "path": "separate",
+      "executor": "low",
+      "seed": 149,
+      "turns": 12,
+      "elapsedMs": 269329,
+      "accepted": 9,
+      "refused": 1
+    },
+    {
+      "path": "separate",
+      "executor": "off",
+      "seed": 137,
+      "turns": 12,
+      "elapsedMs": 266888,
+      "accepted": 11,
+      "refused": 6
+    },
+    {
+      "path": "separate",
+      "executor": "off",
+      "seed": 149,
+      "turns": 12,
+      "elapsedMs": 272236,
+      "accepted": 12,
+      "refused": 4
+    }
+  ]
+}

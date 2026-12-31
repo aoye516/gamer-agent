@@ -1,42 +1,41 @@
-# Gamer Agent · technical report
+# Gamer Agent — Measuring Execution Speed with Two Decision Systems
 
-[Read the PDF](Gamer-Agent.pdf) · [Manuscript](manuscript.md) · [Protocol](protocol.md) · [Aggregate data](../evaluation/summary.json) · [Case-level data](../evaluation/cases.jsonl)
+[Four-page paper](Gamer-Agent.pdf) · [Manuscript](manuscript.md) · [Timing data](timing.json)
 
-The public experiment contains deterministic controller decisions. It isolates observation quality and authority. The only deployment evidence is a grouped historical audit. Its raw records and game integration are private. It does not serve as a benchmark for the extracted runtime.
+We measure the time between commands, the duration of a full turn and the number of accepted commands per minute. These answer different questions. The paper concerns execution speed and planning frequency. It makes no claim about skill acquisition or transfer.
 
-## Reproduce
+## Evidence
 
-From the repository root, use Node.js 22 or newer.
+| Section | Material | Reproducible here |
+|---|---|---|
+| Live operation | 352 complete turns in one historical campaign | Aggregates, rates and stratified check |
+| Single-policy comparison | 11 paired simulator runs and a separate ten-run archive | Per-run timings, counts, ratios and plots |
+| Fixed workload | 24-slot relay with a known score | Every case, every controller and a separate calendar bound |
+
+The first two sources come from pre-extraction systems. The metrics describe those archived runs. The current public runtime executes the fixed-workload study. The live recordings, individual commands, model messages and private adapter are excluded. No new model requests were made for this report.
+
+## Check and rebuild
+
+Run from the repository root. The timing check uses Python 3.10+ and the standard library. The offline controller check uses Node.js 22+.
 
 ```sh
-npm test
-npm run demo
+python3 paper/check_timing.py
 npm run verify
-npm run evaluate
 ```
 
-The verifier generates results in memory and checks every row, an independent formula for each group, a calendar optimization certificate and the arithmetic of the field table. To regenerate the synthetic data in another location, send stdout from `node evaluation/run.mjs --jsonl` or `node evaluation/run.mjs --json` to a file. The order is deterministic. Units of analysis and exclusions appear in the protocol.
+To regenerate the PDF and its four vector figures, install [the rendering dependencies](requirements.txt) and run `python3 paper/build.py`. The typesetter uses a Times New Roman family if available in the system font directory or the directory passed through GA_FONTS. The portable fallback is ReportLab's bundled Vera family. The current [figure code](speed.py) reads the released numbers directly.
 
-- [Grid](../evaluation/grid.mjs) defines the 2,900 executions.
-- [Oracle](oracle.mjs) computes counts from the interval rounding and information partition formulas.
-- [Calendar](../evaluation/calendar.mjs) and [witnesses](../evaluation/frontier.json) provide a post-protocol comparison for all planning budgets. It is an analytical extension outside the 2,900 runs.
-- [Historical summary](../evaluation/field.json) is aggregated by turn using the [read-only SQL audit](../evaluation/audit.sql). A refusal is an action not accepted by the tool. No troop, character, strategy, account or timestamp records are included.
+## Definitions for the timing archive
 
-## Data dictionary
+- **Field.** Records use the same complete-turn inclusion rule as the [historical SQL audit](../evaluation/audit.sql). Both groups used the two-system controller. Group by the presence of at least one planner request in that turn. Total turn time includes the action and settlement phases. Mid-turn review time is included in planning and removed from the action phase. Millisecond phase totals can differ from the turn timer by up to six milliseconds per turn.
+- **Intervals.** Take the difference of adjacent logged command timestamps only when both orders were accepted in the same turn. Never bridge a refusal. Each eligible pair has unit weight. Quantiles use linear interpolation at index (n − 1)p in the sorted series. The ordered cdf counts use the thresholds in cutoffsSeconds. A gap is a measure of cadence, not a model response time. Video indexes were used to locate events, not to time individual operations.
+- **Checks.** Each matchedCountsAndTotalMs row contains the turn count and elapsed milliseconds in each arm of one stratum. Arm order is no planner, planner called. Strata share a recording run and identical attempted-command count. We retained strata with both arms and weighted each stratum equally. Workload is endogenous, so the check is descriptive.
+- **Simulator pairs.** We retained the earlier matched set. Within each pair the game build, controller revision, initial setup, game seed and planning effort agree. The seed controls the environment only. We sum elapsed turn times and accepted orders over the shorter common horizon. Each pair contributes one row to Figure 3. Block IDs distinguish configurations. The first ten pairs use off for both roles. Pair 11 uses low for the single policy and split planner, and off for execution.
+- **Separate archive.** The single-policy comparison uses two 12-turn runs. In the other two groups, each of two initial seeds was run with two execution settings. Inline confirmation combines selection and confirmation in one operation. Separate confirmation uses an additional tool. Rates divide aggregate counts by aggregate recorded minutes. Model identifiers reproduce the historical logging labels.
+- **Scope.** The timing checker validates arithmetic from grouped data. Raw observations are private. Orders can bundle different amounts of work. Model settings, tactical choices and task difficulty can all affect throughput.
 
-Every row in cases.jsonl identifies a study, policy, observation lag and environment parameters. In cargo, c is first capacity, g is extra demand and k is actual first load. In relay, home is the regular destination, s is the first emergency slot and d is duration. Lag zero means timely observation. A binary won indicates exact success. Errors count missing boxes or misrouted packets. Excess counts overdelivery. FailedReturn flags a misrouted packet in the first ordinary slot after rescue. Plans and moves count planner invocations and environment actions respectively. The summary uses sums across rows within one policy and lag group.
+## Supplementary mechanisms
 
-## Figure sources
+[Original protocol](protocol.md) · [All 2,900 controller runs](../evaluation/cases.jsonl) · [Aggregate results](../evaluation/summary.json) · [Independent formulas](oracle.mjs) · [Calendar witnesses](../evaluation/frontier.json)
 
-The PDF and SVGs are checked in. Rebuilding is optional. Use Python 3.12 with the packages in [requirements.txt](requirements.txt). The build reads the Markdown manuscript, the case summaries, the calendar certificate and the field counts. Vector graphics are drawn directly. A system Times New Roman family is used if available at the configured font path. Otherwise the build uses ReportLab's bundled Vera family. Font metrics can affect pagination. The original typesetting uses macOS system fonts.
-
-```sh
-python3 paper/build.py
-python3 docs/animate.py
-```
-
-The second command additionally runs the deterministic JavaScript examples through Node. It produces the three GIFs from their traces. Illustration timing is editorial. It does not encode model latency.
-
-## Status
-
-Technical preprint for review. No peer review or venue acceptance is implied. A venue submission requires author details, contribution and disclosure statements, appropriate permissions and venue-specific formatting. No attempt was made to measure language-model learning or wall-clock acceleration.
+The earlier two-environment protocol is preserved separately from the timing analysis. Its cargo example illustrates receipt handling. Only the relay supports the fixed-workload comparison in the paper. See [the calendar algorithm](../evaluation/calendar.mjs) for Appendix A. The 2,900 runs are deterministic controller executions, not language-model calls.

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 132" width="1020" height="264" role="img" aria-label="sequence">
+<rect width="100%" height="100%" fill="white"/>
+<text x="2" y="32" text-anchor="start" fill="#191919" font-size="10.3" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">System 2</text>
+<line x1="70" y1="29" x2="507" y2="29" stroke="#d7d7d7" stroke-width="0.7"/>
+<text x="2" y="71" text-anchor="start" fill="#191919" font-size="10.3" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">System 1</text>
+<line x1="70" y1="68" x2="507" y2="68" stroke="#d7d7d7" stroke-width="0.7"/>
+<text x="2" y="110" text-anchor="start" fill="#191919" font-size="10.3" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Game</text>
+<line x1="70" y1="107" x2="507" y2="107" stroke="#d7d7d7" stroke-width="0.7"/>
+<line x1="104" y1="30" x2="125" y2="66" stroke="#666666" stroke-width="1"/>
+<line x1="125" y1="66" x2="124.88771695742568" y2="62.00157624577506" stroke="#666666" stroke-width="1"/>
+<line x1="125" y1="66" x2="121.57477563904025" y2="63.93412534816656" stroke="#666666" stroke-width="1"/>
+<line x1="147" y1="68" x2="163" y2="106" stroke="#666666" stroke-width="1"/>
+<line x1="163" y1="106" x2="163.40521391940698" y2="102.02057772038216" stroke="#666666" stroke-width="1"/>
+<line x1="163" y1="106" x2="159.87036963042894" y2="103.50893321047818" stroke="#666666" stroke-width="1"/>
+<line x1="179" y1="107" x2="214" y2="69" stroke="#666666" stroke-width="1"/>
+<line x1="214" y1="69" x2="210.21127993327093" y2="70.28280951663308" stroke="#666666" stroke-width="1"/>
+<line x1="214" y1="69" x2="213.03239279893955" y2="72.8812029455384" stroke="#666666" stroke-width="1"/>
+<line x1="245" y1="68" x2="271" y2="106" stroke="#666666" stroke-width="1"/>
+<line x1="271" y1="106" x2="270.6004664837406" y2="102.02000339580731" stroke="#666666" stroke-width="1"/>
+<line x1="271" y1="106" x2="267.43507945783136" y2="104.18579451879786" stroke="#666666" stroke-width="1"/>
+<line x1="297" y1="107" x2="320" y2="69" stroke="#666666" stroke-width="1"/>
+<line x1="320" y1="69" x2="316.5417472475765" y2="71.0100964903097" stroke="#666666" stroke-width="1"/>
+<line x1="320" y1="69" x2="319.82293593685057" y2="72.99607911802819" stroke="#666666" stroke-width="1"/>
+<line x1="347" y1="68" x2="379" y2="30" stroke="#666666" stroke-width="1"/>
+<line x1="379" y1="30" x2="375.27199895547653" y2="31.44983040802427" stroke="#666666" stroke-width="1"/>
+<line x1="379" y1="30" x2="378.20574266060976" y2="33.9203514228733" stroke="#666666" stroke-width="1"/>
+<line x1="420" y1="29" x2="446" y2="68" stroke="#666666" stroke-width="1"/>
+<line x1="446" y1="68" x2="445.64844376489714" y2="64.01547892293688" stroke="#666666" stroke-width="1"/>
+<line x1="446" y1="68" x2="442.45719448082747" y2="66.14297844564997" stroke="#666666" stroke-width="1"/>
+<line x1="468" y1="69" x2="496" y2="107" stroke="#666666" stroke-width="1"/>
+<line x1="496" y1="107" x2="495.4615327876276" y2="103.03640906989635" stroke="#666666" stroke-width="1"/>
+<line x1="496" y1="107" x2="492.37381816019087" y2="105.31156721642871" stroke="#666666" stroke-width="1"/>
+<rect x="100.8" y="25.8" width="6.4" height="6.4" rx="3.2" fill="#16467c"/>
+<text x="104" y="20" text-anchor="middle" fill="#191919" font-size="9.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Plan</text>
+<rect x="132.8" y="64.8" width="6.4" height="6.4" rx="3.2" fill="#16467c"/>
+<text x="136" y="59" text-anchor="middle" fill="#191919" font-size="9.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Act</text>
+<rect x="167.8" y="103.8" width="6.4" height="6.4" rx="3.2" fill="#666666"/>
+<text x="171" y="124" text-anchor="middle" fill="#191919" font-size="9.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Partial load</text>
+<rect x="225.8" y="64.8" width="6.4" height="6.4" rx="3.2" fill="#16467c"/>
+<text x="229" y="59" text-anchor="middle" fill="#191919" font-size="9.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Adjust</text>
+<rect x="279.8" y="103.8" width="6.4" height="6.4" rx="3.2" fill="#666666"/>
+<text x="283" y="124" text-anchor="middle" fill="#191919" font-size="9.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">New event</text>
+<rect x="330.8" y="64.8" width="6.4" height="6.4" rx="3.2" fill="#16467c"/>
+<text x="334" y="59" text-anchor="middle" fill="#191919" font-size="9.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Ask</text>
+<rect x="393.8" y="25.8" width="6.4" height="6.4" rx="3.2" fill="#16467c"/>
+<text x="397" y="20" text-anchor="middle" fill="#191919" font-size="9.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Revise</text>
+<rect x="453.8" y="64.8" width="6.4" height="6.4" rx="3.2" fill="#16467c"/>
+<text x="457" y="59" text-anchor="middle" fill="#191919" font-size="9.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Act</text>
+<rect x="492.8" y="103.8" width="6.4" height="6.4" rx="3.2" fill="#666666"/>
+<text x="496" y="124" text-anchor="middle" fill="#191919" font-size="9.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Result</text>
+</svg>

@@ -1,15 +1,19 @@
-"""Build the eleven-page English report and its editable vector figures."""
+"""Build the four-page English report and its editable vector figures."""
 
-import os, re, reportlab
+import os
+import re
 from pathlib import Path
-from reportlab.pdfgen import canvas
+from xml.sax.saxutils import escape
+
+import reportlab
+from reportlab.lib.enums import TA_JUSTIFY
 from reportlab.lib.colors import HexColor as C
+from reportlab.lib.styles import ParagraphStyle
 from reportlab.pdfbase import pdfmetrics as pm
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.lib.styles import ParagraphStyle
+from reportlab.pdfgen import canvas
 from reportlab.platypus import Paragraph
-from xml.sax.saxutils import escape
-from figures import charts, ink, muted, rule, blue, sea, white, ice, paper
+from speed import plots
 
 here = Path(__file__).resolve().parent
 vera = Path(reportlab.__file__).parent / "fonts"
@@ -24,147 +28,147 @@ for name, file, backup in [
     f = times / (file + ".ttf")
     pm.registerFont(TTFont(name, str(f if f.exists() else vera / (backup + ".ttf"))))
 pm.registerFontFamily("Body", normal="Body", bold="Strong", italic="It", boldItalic="Strong")
+
 output = here / "Gamer-Agent.pdf"
-cv = canvas.Canvas(str(output), pagesize=(612, 792), invariant=1)
-cv.setTitle("Gamer Agent — When should an executor call the planner back?")
+W, H = 595, 842
+L, R = 77, 518
+width = R - L
+cv = canvas.Canvas(str(output), pagesize=(W, H), invariant=1)
+cv.setTitle("Gamer Agent — Measuring Execution Speed with Two Decision Systems")
 cv.setAuthor("Gamer Agent Project")
-figs = charts()
+figs = plots()
 for f in figs.values():
     f.svg()
 
 
-def text(x, top, t, s=9, font="UI", c=ink, align="left"):
-    cv.setFillColor(C(c))
-    cv.setFont(font, s)
-    {"left": cv.drawString, "right": cv.drawRightString, "center": cv.drawCentredString}[align](
-        x, 792 - top, t
+def text(x, top, t, size=11, font="Body", align="left"):
+    size = min(size, width / pm.stringWidth(t, font, 1))
+    cv.setFillColor(C("#000000"))
+    cv.setFont(font, size)
+    length = pm.stringWidth(t, font, size)
+    start = x - {"left": 0, "right": 1, "center": 0.5}[align] * length
+    if start < L - 1 or start + length > R + 1:
+        raise ValueError((t, length, start))
+    cv.drawString(start, H - top, t)
+
+
+def line(y, weight=0.7):
+    cv.setStrokeColor(C("#000000"))
+    cv.setLineWidth(weight)
+    cv.line(L, H - y, R, H - y)
+
+
+def paragraph(t, y, size, leading, draw, indent=0, justify=True):
+    t = re.sub(
+        r"arXiv:(\d{4}\.\d{5})", r'<link href="https://arxiv.org/abs/\1">arXiv:\1</link>', escape(t)
     )
-
-
-def line(y, x=51, w=510):
-    cv.setStrokeColor(C(rule))
-    cv.setLineWidth(0.55)
-    cv.line(x, 792 - y, x + w, 792 - y)
-
-
-def rect(x, t, w, h, c):
-    cv.setFillColor(C(c))
-    cv.rect(x, 792 - t - h, w, h, fill=1, stroke=0)
-
-
-def par(t, y, size, leading, kind="Body", color=ink, width=510, draw=True):
     st = ParagraphStyle(
         "body",
-        fontName=kind,
+        fontName="Body",
         fontSize=size,
         leading=leading,
-        textColor=C(color),
+        alignment=TA_JUSTIFY if justify else 0,
         splitLongWords=False,
     )
-    t = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", escape(t))
-    t = re.sub(
-        r"arXiv:(\d{4}\.\d{5})",
-        r'<link color="#3154B4" href="https://arxiv.org/abs/\1">arXiv:\1</link>',
-        t,
-    )
     p = Paragraph(t, st)
-    w, h = p.wrap(width, 1000)
+    _, h = p.wrap(width - 2 * indent, 900)
     if draw:
-        p.drawOn(cv, 51, 792 - y - h)
+        p.drawOn(cv, L + indent, H - y - h)
     return y + h
 
 
-def render(content, i, scale=1, draw=False):
-    y = 57
-    for j, b in enumerate(content):
-        if i == 0 and j < 4:
+def render(blocks, page, scale=1, draw=False):
+    y = 68 if page else 82
+    for index, b in enumerate(blocks):
+        if page == 0 and index < 4:
             if draw:
-                if j == 0:
-                    text(51, 102, "Gamer Agent", 42, "Strong")
-                if j == 1:
-                    text(51, 138, b[3:], 21.5, "Strong", blue)
-                if j == 2:
-                    text(51, 164, b[4:], 13.2, "It", muted)
-                if j == 3:
-                    text(51, 192, b, 9, "UIB", sea)
-                    line(207)
-            y = 216
+                if index == 0:
+                    line(74, 1.7)
+                    text(W / 2, 105, b[2:], 21, "Strong", "center")
+                if index == 1:
+                    text(W / 2, 128, b[3:], 16.9, "Strong", "center")
+                    line(144, 1.0)
+                if index == 2:
+                    text(W / 2, 174, b, 11.5, "Strong", "center")
+                if index == 3:
+                    text(W / 2, 218, b[4:], 12, "Strong", "center")
+            y = 231
         elif b.startswith("# "):
+            if index:
+                y += 6
             if draw:
-                text(51, y + 20, b[2:], 20, "Strong")
-            y += 33
-        elif b.startswith("## "):
-            if draw:
-                text(51, y + 13, b[3:], 13.5, "Strong", blue)
-            y += 20
+                text(L, y + 13, b[2:], 13.4, "Strong")
+            y += 22
         elif b.startswith("!["):
             f = figs[b.split("/")[-1].split(".")[0]]
+            factor = width / 510
+            y += 36 if not page else 5
             if draw:
-                f.draw(cv, 51, 792 - y - 4)
-            y += f.h + 11
-        elif b.startswith("*") and not b.startswith("**"):
-            y = par(b[1:-1], y, 9.8 * scale, 12.2 * scale, "It", muted, draw=draw) + 13 * scale
+                cv.saveState()
+                cv.translate(L, H - y)
+                cv.scale(factor, factor)
+                f.draw(cv, 0, 0)
+                cv.restoreState()
+            y += f.h * factor + 10
+        elif b.startswith("*"):
+            y = paragraph(b[1:-1], y, 10.7 * scale, 13.3 * scale, draw) + 10
         elif b.startswith("|"):
-            rows = [
-                [z.strip() for z in r.split("|")[1:-1]] for r in b.splitlines() if "---" not in r
+            table = [
+                [v.strip() for v in row.split("|")[1:-1]]
+                for row in b.splitlines()
+                if "---" not in row
             ]
-            size = 8.4 * scale
-            h = 17.2 * scale
-            for ix, row in enumerate(rows):
-                if draw:
-                    rect(51, y, 510, h, ink if ix == 0 else white if ix % 2 else paper)
-                    for k, v in enumerate(row):
-                        x = 58 if k == 0 else 554 - (len(row) - 1 - k) * (373 / (len(row) - 1))
-                        text(
-                            x,
-                            y + h * 0.69,
-                            v,
-                            size,
-                            "UIB" if ix == 0 else "UI",
-                            white if ix == 0 else ink,
-                            "left" if k == 0 else "right",
-                        )
+            h = 16.5 * scale
+            if draw:
+                line(y, 1.1)
+            for ri, values in enumerate(table):
+                size = 10.6 * scale if (times / "Times New Roman.ttf").exists() else 8.45
+                font = "Body" if ri else "Strong"
+                xlist = [L + 4, 375, 514] if len(values) == 3 else [L + 4, 279, 353, 417, 514]
+                prev = L
+                for ci, (x, t) in enumerate(zip(xlist, values)):
+                    length = pm.stringWidth(t, font, size)
+                    start = x if ci == 0 else x - length
+                    if start < prev + 2:
+                        raise ValueError(("Column overlap", t))
+                    prev = start + length
+                    if draw:
+                        text(x, y + 0.71 * h, t, size, font, "left" if ci == 0 else "right")
                 y += h
+                if ri == 0 and draw:
+                    line(y, 0.5)
             if draw:
-                line(y)
-            y += 7
-        elif b.startswith("> "):
-            a = b.splitlines()
-            if draw:
-                rect(51, y, 510, len(a) * 14 + 12, ice)
-                rect(51, y, 2, len(a) * 14 + 12, blue)
-                for k, v in enumerate(a):
-                    text(66, y + 15 + 14 * k, v[2:], 10, "UI", blue)
-            y += len(a) * 14 + 22
+                line(y, 1.05)
+            y += 8
         elif b.startswith("["):
-            y = par(b, y, 9.6 * scale, 11.5 * scale, "Body", muted, draw=draw) + 4
-        elif b.startswith("**Keywords"):
-            y = par(b, y, 10.5, 13, "Body", sea, draw=draw) + 7
+            y = paragraph(b, y, 10 * scale, 12 * scale, draw, justify=False) + 4
         else:
-            y = par(b, y, 11.8 * scale, 15.4 * scale, draw=draw) + 9 * scale
+            y = (
+                paragraph(
+                    b,
+                    y,
+                    (11.7 if not page else 11.6) * scale,
+                    (15.8 if not page else 14.7) * scale,
+                    draw,
+                    indent=11 if page == 0 else 0,
+                )
+                + 9
+            )
     return y
 
 
-pages = (here / "manuscript.md").read_text().strip().split("<!-- page -->")
-for i, raw in enumerate(pages):
+for i, raw in enumerate((here / "manuscript.md").read_text().strip().split("<!-- page -->")):
     blocks = raw.strip().split("\n\n")
-    title = blocks[0][2:].splitlines()[0]
     cv.bookmarkPage("p" + str(i))
-    cv.addOutlineEntry(title, "p" + str(i))
-    rect(51, 25, 6, 10, sea)
-    rect(59, 25, 6, 10, blue)
-    text(73, 34, "GAMER AGENT", 8.2, "UIB", ink)
-    text(561, 34, "TECHNICAL REPORT     /     PREPRINT", 7.7, "UIB", muted, "right")
-    line(44)
-    scale = 1.05
-    while render(blocks, i, scale) > 741 and scale > 0.74:
+    cv.addOutlineEntry(blocks[0][2:], "p" + str(i))
+    scale = 1.0 if (times / "Times New Roman.ttf").exists() else 0.86
+    while render(blocks, i, scale) > 759 and scale > 0.82:
         scale -= 0.01
     h = render(blocks, i, scale, True)
-    if h > 742:
+    if h > 760:
         raise ValueError((i, h))
     print("page", i + 1, "bottom", round(h), "scale", round(scale, 2))
-    line(750)
-    text(51, 766, "SEQUENTIAL DECISIONS     /     SHARED STATE", 7.3, "UIB", muted)
-    text(561, 766, f"{i + 1:02}   /   {len(pages):02}", 8, "UIB", ink, "right")
+    if i > 0:
+        text(W / 2, 793, str(i + 1), 11, "Body", "center")
     cv.showPage()
 cv.save()

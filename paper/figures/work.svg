@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 117" width="1020" height="234" role="img" aria-label="work">
+<rect width="100%" height="100%" fill="white"/>
+<line x1="148.0" y1="7" x2="148.0" y2="88" stroke="#d7d7d7" stroke-width="0.6"/>
+<text x="148.0" y="102" text-anchor="middle" fill="#666666" font-size="9.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">0</text>
+<line x1="229.0" y1="7" x2="229.0" y2="88" stroke="#d7d7d7" stroke-width="0.6"/>
+<text x="229.0" y="102" text-anchor="middle" fill="#666666" font-size="9.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">6</text>
+<line x1="310.0" y1="7" x2="310.0" y2="88" stroke="#d7d7d7" stroke-width="0.6"/>
+<text x="310.0" y="102" text-anchor="middle" fill="#666666" font-size="9.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">12</text>
+<line x1="391.0" y1="7" x2="391.0" y2="88" stroke="#d7d7d7" stroke-width="0.6"/>
+<text x="391.0" y="102" text-anchor="middle" fill="#666666" font-size="9.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">18</text>
+<line x1="472.0" y1="7" x2="472.0" y2="88" stroke="#d7d7d7" stroke-width="0.6"/>
+<text x="472.0" y="102" text-anchor="middle" fill="#666666" font-size="9.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">24</text>
+<text x="138" y="23" text-anchor="end" fill="#191919" font-size="10.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Review every slot</text>
+<rect x="148" y="12" width="324.0" height="15" rx="0" fill="#16467c"/>
+<text x="479.0" y="23" text-anchor="start" fill="#191919" font-size="10.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">24</text>
+<text x="138" y="51" text-anchor="end" fill="#191919" font-size="10.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Review on change</text>
+<rect x="148" y="40" width="40.5" height="15" rx="0" fill="#16467c"/>
+<text x="195.5" y="51" text-anchor="start" fill="#191919" font-size="10.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">3</text>
+<text x="138" y="79" text-anchor="end" fill="#191919" font-size="10.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Conditional plan</text>
+<rect x="148" y="68" width="13.5" height="15" rx="0" fill="#16467c"/>
+<text x="168.5" y="79" text-anchor="start" fill="#191919" font-size="10.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">1</text>
+<text x="310" y="116" text-anchor="middle" fill="#191919" font-size="9.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Planner calls per case</text>
+</svg>
