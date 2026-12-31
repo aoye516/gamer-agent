@@ -95,6 +95,8 @@ These are finite controller experiments. The counts measure planner invocations.
 
 This reference implementation grew out of a long-running game project. Of **352 complete turns** in one historical deployment, **87** included actions without a fresh planner call, while **47** reopened a decision during execution. The run included operator guidance and multiple software versions. Only [aggregate counts](evaluation/field.json) are included. These data motivate the design and do not evaluate this release.
 
+We also recovered [three earlier single-agent sessions](paper/README.md). For consecutive routine commands, the median gap was **18.22 s** in the earlier Harness session and **4.17 s** in the later two-system campaign. The tools changed too. The second tool call alone took 61.4% of the earlier elapsed time. [Figures 4–6](paper/Gamer-Agent.pdf) separate tool time, workload and changes over a long session.
+
 The public examples use original environments. The distribution excludes private integrations, commercial game assets, personal traces and domain-specific playbooks.
 
 - [Technical report · PDF](paper/Gamer-Agent.pdf) and [editable manuscript](paper/manuscript.md)

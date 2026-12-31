@@ -1,6 +1,7 @@
 """A small vector drawing layer emits the same primitives to SVG and PDF."""
 
-import json, math
+import json
+import math
 from pathlib import Path
 from xml.sax.saxutils import escape
 from reportlab.lib.colors import HexColor
@@ -53,17 +54,28 @@ class Chart:
         for b in (a + 0.5, a - 0.5):
             self.line(X, Y, X - 4 * math.cos(b), Y - 4 * math.sin(b), col, 1)
 
+    def triangle(self, x, y, pts, color):
+        self.ops.append(("triangle", x, y, pts, color))
+
+    def vertical(self, x, y, text, col, size=10):
+        self.ops.append(("vertical", x, y, text, size, col, "middle", False))
+
     def svg(self):
         out = [
             f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {self.h}" width="{W * 2}" height="{self.h * 2}" role="img" aria-label="{self.name}">',
             '<rect width="100%" height="100%" fill="white"/>',
         ]
         for op, x, y, *args in self.ops:
-            if op == "text":
+            if op in ("text", "vertical"):
                 t, s, c, a, b = args
+                rotate = f' transform="rotate(-90 {x} {y})"' if op == "vertical" else ""
                 out.append(
-                    f'<text x="{x}" y="{y}" text-anchor="{a}" fill="{c}" font-size="{s}" font-family="DejaVu Sans,Arial,sans-serif" font-weight="{700 if b else 400}">{escape(t)}</text>'
+                    f'<text{rotate} x="{x}" y="{y}" text-anchor="{a}" fill="{c}" font-size="{s}" font-family="DejaVu Sans,Arial,sans-serif" font-weight="{700 if b else 400}">{escape(t)}</text>'
                 )
+            elif op == "triangle":
+                pts, col = args
+                coords = " ".join(f"{u:.3f},{v:.3f}" for u, v in [(x, y), *pts])
+                out.append(f'<polygon points="{coords}" fill="{col}"/>')
             elif op == "line":
                 X, Y, c, w = args
                 out.append(
@@ -76,13 +88,27 @@ class Chart:
 
     def draw(self, cv, left, top):
         for op, x, y, *args in self.ops:
-            if op == "text":
+            if op in ("text", "vertical"):
                 t, s, c, a, b = args
                 font = "UIB" if b else "UI"
                 cv.setFillColor(HexColor(c))
                 cv.setFont(font, s)
                 dx = {"start": 0, "middle": 0.5, "end": 1}[a] * pdfmetrics.stringWidth(t, font, s)
-                cv.drawString(left + x - dx, top - y, t)
+                cv.saveState()
+                cv.translate(left + x, top - y)
+                if op == "vertical":
+                    cv.rotate(90)
+                cv.drawString(-dx, 0, t)
+                cv.restoreState()
+            elif op == "triangle":
+                pts, col = args
+                path = cv.beginPath()
+                path.moveTo(left + x, top - y)
+                for u, v in pts:
+                    path.lineTo(left + u, top - v)
+                path.close()
+                cv.setFillColor(HexColor(col))
+                cv.drawPath(path, stroke=0, fill=1)
             elif op == "line":
                 X, Y, c, w = args
                 cv.setStrokeColor(HexColor(c))
@@ -116,12 +142,12 @@ def overview():
     f.line(0, 83, W, 83)
     f.text(1, 103, "B    PLAN REVISION", 8.5, blue, bold=True)
     f.text(509, 103, "Mandate changes twice", 8.5, muted, "end")
-    for x, l, title, body, bg, c in [
+    for x, width, title, body, bg, c in [
         (0, 159, "01    Regular service", "Send to B", ice, blue),
         (175, 160, "07    Alarm raised", "Pause B, serve E", sand, amber),
         (351, 159, "10    Alarm cleared", "Resume B", ice, blue),
     ]:
-        f.rect(x, 114, l, 49, bg, 4)
+        f.rect(x, 114, width, 49, bg, 4)
         f.text(x + 12, 132, title, 8.8, c, bold=True)
         f.text(x + 12, 151, body, 10, ink)
     f.arrow(161, 139, 173, 139)
@@ -130,32 +156,9 @@ def overview():
 
 
 def architecture():
-    f = Chart("architecture", 174)
-    for x, label, head, sub, cl, bg in [
-        (0, "SYSTEM 2", "Deliberate", "Revise the mandate", blue, ice),
-        (180, "SHARED STATE", "Reconcile", "Plan + facts + receipt", ink, paper),
-        (360, "SYSTEM 1", "Execute", "Select one action", sea, aqua),
-    ]:
-        f.rect(x, 9, 150, 76, bg, 5)
-        f.text(x + 11, 26, label, 8, cl, bold=True)
-        f.text(x + 11, 48, head, 12, cl, bold=True)
-        f.text(x + 11, 68, sub, 8.5)
-    f.arrow(153, 42, 177, 42)
-    f.arrow(333, 42, 357, 42)
-    f.arrow(357, 59, 333, 59)
-    f.arrow(177, 59, 153, 59)
-    f.rect(180, 119, 330, 49, ink, 4)
-    f.text(194, 139, "Environment adapter", 10, white, bold=True)
-    f.text(194, 155, "Validate    /    commit    /    observe    /    settle", 8, white)
-    f.arrow(435, 86, 435, 116, sea)
-    f.text(443, 104, "act", 8, sea)
-    f.arrow(255, 117, 255, 87, blue)
-    f.text(262, 104, "result", 8, blue)
-    f.text(0, 111, "Reconsideration", 9, blue, bold=True)
-    f.text(0, 128, "A question interrupts execution.", 8.2)
-    f.text(0, 141, "Prior effects remain committed.", 8.2)
-    f.text(0, 154, "A new choice follows review.", 8.2)
-    return f
+    from diagrams import control
+
+    return control()
 
 
 def partial():
@@ -241,8 +244,13 @@ def windows():
 
 def scheduling():
     f = Chart("scheduling", 162)
-    X = lambda x: 42 + (x - 1) * 18
-    Y = lambda y: 125 - 0.85 * y
+
+    def X(x):
+        return 42 + (x - 1) * 18
+
+    def Y(y):
+        return 125 - 0.85 * y
+
     for y in (0, 30, 60, 90, 120):
         f.line(42, Y(y), 480, Y(y))
         f.text(31, Y(y) + 3, y, 8, muted, "end")
@@ -358,8 +366,13 @@ def charts():
 def calendar():
     data = json.loads((HERE.parent / "evaluation/frontier.json").read_text())
     f = Chart("calendar", 179)
-    X = lambda t: 40 + (t - 1) * 19.3
-    Y = lambda n: 139 - n * 0.93
+
+    def X(t):
+        return 40 + (t - 1) * 19.3
+
+    def Y(n):
+        return 139 - n * 0.93
+
     for y in [0, 30, 60, 90, 120]:
         f.line(40, Y(y), 484, Y(y), rule, 0.65)
         f.text(30, Y(y) + 3, y, 8, muted, "end")

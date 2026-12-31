@@ -1,4 +1,4 @@
-"""Build the four-page English report and its editable vector figures."""
+"""Build the five-page English report and its editable vector figures."""
 
 import os
 import re
@@ -102,7 +102,7 @@ def render(blocks, page, scale=1, draw=False):
         elif b.startswith("!["):
             f = figs[b.split("/")[-1].split(".")[0]]
             factor = width / 510
-            y += 36 if not page else 5
+            y += 16 if not page else 6
             if draw:
                 cv.saveState()
                 cv.translate(L, H - y)

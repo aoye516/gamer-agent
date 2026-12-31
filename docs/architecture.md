@@ -1,6 +1,6 @@
 # Inside Gamer Agent
 
-[English](../README.md) · [中文](../README.zh-CN.md) · [Paper, §2](../paper/Gamer-Agent.pdf)
+[English](../README.md) · [中文](../README.zh-CN.md) · [Paper, Fig. 1](../paper/Gamer-Agent.pdf)
 
 A single host owns environmental effects. Two functions read independent copies of the same current record. They can share a model, use different models, or be ordinary JavaScript. The reference runner is asynchronous but operations are strictly ordered. A slow endpoint never has to race a fast one.
 
