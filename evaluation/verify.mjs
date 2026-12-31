@@ -89,3 +89,8 @@ for (const { calls, exact, witness } of calendars) {
   assert.equal(completed, exact);
 }
 console.log('PASS   fixed-calendar optima and witnesses for all 24 budgets');
+
+const { grid } = await import('./interfaces.mjs');
+const rowsByInterface = await grid();
+assert.deepEqual(rowsByInterface, JSON.parse(read('interfaces.json')));
+console.log('PASS   45,216 ordered inputs · 3 interfaces · identical solutions and infeasibility');

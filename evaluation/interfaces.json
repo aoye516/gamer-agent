@@ -1,0 +1,380 @@
+[
+  {
+    "task": "roster",
+    "n": 2,
+    "stratum": "first",
+    "cases": 108,
+    "whole": {
+      "fields": 216,
+      "exchanges": 108,
+      "checks": 216
+    },
+    "indexed": {
+      "fields": 216,
+      "exchanges": 108,
+      "checks": 216
+    },
+    "step": {
+      "fields": 216,
+      "exchanges": 216,
+      "checks": 216
+    }
+  },
+  {
+    "task": "roster",
+    "n": 2,
+    "stratum": "later",
+    "cases": 36,
+    "whole": {
+      "fields": 144,
+      "exchanges": 72,
+      "checks": 144
+    },
+    "indexed": {
+      "fields": 144,
+      "exchanges": 72,
+      "checks": 144
+    },
+    "step": {
+      "fields": 108,
+      "exchanges": 108,
+      "checks": 108
+    }
+  },
+  {
+    "task": "roster",
+    "n": 2,
+    "stratum": "infeasible",
+    "cases": 0,
+    "whole": {
+      "fields": 0,
+      "exchanges": 0,
+      "checks": 0
+    },
+    "indexed": {
+      "fields": 0,
+      "exchanges": 0,
+      "checks": 0
+    },
+    "step": {
+      "fields": 0,
+      "exchanges": 0,
+      "checks": 0
+    }
+  },
+  {
+    "task": "roster",
+    "n": 3,
+    "stratum": "first",
+    "cases": 648,
+    "whole": {
+      "fields": 1944,
+      "exchanges": 648,
+      "checks": 1944
+    },
+    "indexed": {
+      "fields": 1944,
+      "exchanges": 648,
+      "checks": 1944
+    },
+    "step": {
+      "fields": 1944,
+      "exchanges": 1944,
+      "checks": 1944
+    }
+  },
+  {
+    "task": "roster",
+    "n": 3,
+    "stratum": "later",
+    "cases": 1032,
+    "whole": {
+      "fields": 9360,
+      "exchanges": 3120,
+      "checks": 8448
+    },
+    "indexed": {
+      "fields": 7992,
+      "exchanges": 2664,
+      "checks": 7536
+    },
+    "step": {
+      "fields": 5064,
+      "exchanges": 5064,
+      "checks": 5064
+    }
+  },
+  {
+    "task": "roster",
+    "n": 3,
+    "stratum": "infeasible",
+    "cases": 48,
+    "whole": {
+      "fields": 1152,
+      "exchanges": 384,
+      "checks": 960
+    },
+    "indexed": {
+      "fields": 864,
+      "exchanges": 288,
+      "checks": 768
+    },
+    "step": {
+      "fields": 480,
+      "exchanges": 480,
+      "checks": 480
+    }
+  },
+  {
+    "task": "roster",
+    "n": 4,
+    "stratum": "first",
+    "cases": 1944,
+    "whole": {
+      "fields": 7776,
+      "exchanges": 1944,
+      "checks": 7776
+    },
+    "indexed": {
+      "fields": 7776,
+      "exchanges": 1944,
+      "checks": 7776
+    },
+    "step": {
+      "fields": 7776,
+      "exchanges": 7776,
+      "checks": 7776
+    }
+  },
+  {
+    "task": "roster",
+    "n": 4,
+    "stratum": "later",
+    "cases": 13320,
+    "whole": {
+      "fields": 317280,
+      "exchanges": 79320,
+      "checks": 254880
+    },
+    "indexed": {
+      "fields": 210336,
+      "exchanges": 52584,
+      "checks": 188064
+    },
+    "step": {
+      "fields": 109056,
+      "exchanges": 109056,
+      "checks": 109056
+    }
+  },
+  {
+    "task": "roster",
+    "n": 4,
+    "stratum": "infeasible",
+    "cases": 5472,
+    "whole": {
+      "fields": 350208,
+      "exchanges": 87552,
+      "checks": 254976
+    },
+    "indexed": {
+      "fields": 188160,
+      "exchanges": 47040,
+      "checks": 154752
+    },
+    "step": {
+      "fields": 83136,
+      "exchanges": 83136,
+      "checks": 83136
+    }
+  },
+  {
+    "task": "pipeline",
+    "n": 2,
+    "stratum": "first",
+    "cases": 18,
+    "whole": {
+      "fields": 36,
+      "exchanges": 18,
+      "checks": 36
+    },
+    "indexed": {
+      "fields": 36,
+      "exchanges": 18,
+      "checks": 36
+    },
+    "step": {
+      "fields": 36,
+      "exchanges": 36,
+      "checks": 36
+    }
+  },
+  {
+    "task": "pipeline",
+    "n": 2,
+    "stratum": "later",
+    "cases": 50,
+    "whole": {
+      "fields": 296,
+      "exchanges": 148,
+      "checks": 248
+    },
+    "indexed": {
+      "fields": 248,
+      "exchanges": 124,
+      "checks": 224
+    },
+    "step": {
+      "fields": 182,
+      "exchanges": 182,
+      "checks": 182
+    }
+  },
+  {
+    "task": "pipeline",
+    "n": 2,
+    "stratum": "infeasible",
+    "cases": 76,
+    "whole": {
+      "fields": 608,
+      "exchanges": 304,
+      "checks": 416
+    },
+    "indexed": {
+      "fields": 416,
+      "exchanges": 208,
+      "checks": 320
+    },
+    "step": {
+      "fields": 264,
+      "exchanges": 264,
+      "checks": 264
+    }
+  },
+  {
+    "task": "pipeline",
+    "n": 3,
+    "stratum": "first",
+    "cases": 108,
+    "whole": {
+      "fields": 324,
+      "exchanges": 108,
+      "checks": 324
+    },
+    "indexed": {
+      "fields": 324,
+      "exchanges": 108,
+      "checks": 324
+    },
+    "step": {
+      "fields": 324,
+      "exchanges": 324,
+      "checks": 324
+    }
+  },
+  {
+    "task": "pipeline",
+    "n": 3,
+    "stratum": "later",
+    "cases": 644,
+    "whole": {
+      "fields": 9300,
+      "exchanges": 3100,
+      "checks": 6388
+    },
+    "indexed": {
+      "fields": 5748,
+      "exchanges": 1916,
+      "checks": 4836
+    },
+    "step": {
+      "fields": 3404,
+      "exchanges": 3404,
+      "checks": 3404
+    }
+  },
+  {
+    "task": "pipeline",
+    "n": 3,
+    "stratum": "infeasible",
+    "cases": 976,
+    "whole": {
+      "fields": 23424,
+      "exchanges": 7808,
+      "checks": 12096
+    },
+    "indexed": {
+      "fields": 9984,
+      "exchanges": 3328,
+      "checks": 6688
+    },
+    "step": {
+      "fields": 4704,
+      "exchanges": 4704,
+      "checks": 4704
+    }
+  },
+  {
+    "task": "pipeline",
+    "n": 4,
+    "stratum": "first",
+    "cases": 648,
+    "whole": {
+      "fields": 2592,
+      "exchanges": 648,
+      "checks": 2592
+    },
+    "indexed": {
+      "fields": 2592,
+      "exchanges": 648,
+      "checks": 2592
+    },
+    "step": {
+      "fields": 2592,
+      "exchanges": 2592,
+      "checks": 2592
+    }
+  },
+  {
+    "task": "pipeline",
+    "n": 4,
+    "stratum": "later",
+    "cases": 7576,
+    "whole": {
+      "fields": 255904,
+      "exchanges": 63976,
+      "checks": 142752
+    },
+    "indexed": {
+      "fields": 105696,
+      "exchanges": 26424,
+      "checks": 84160
+    },
+    "step": {
+      "fields": 52608,
+      "exchanges": 52608,
+      "checks": 52608
+    }
+  },
+  {
+    "task": "pipeline",
+    "n": 4,
+    "stratum": "infeasible",
+    "cases": 12512,
+    "whole": {
+      "fields": 800768,
+      "exchanges": 200192,
+      "checks": 331264
+    },
+    "indexed": {
+      "fields": 204032,
+      "exchanges": 51008,
+      "checks": 125696
+    },
+    "step": {
+      "fields": 76992,
+      "exchanges": 76992,
+      "checks": 76992
+    }
+  }
+]
