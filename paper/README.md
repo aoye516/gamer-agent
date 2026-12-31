@@ -20,7 +20,7 @@ The verifier generates results in memory and checks every row, an independent fo
 - [Grid](../evaluation/grid.mjs) defines the 2,900 executions.
 - [Oracle](oracle.mjs) computes counts from the interval rounding and information partition formulas.
 - [Calendar](../evaluation/calendar.mjs) and [witnesses](../evaluation/frontier.json) provide a post-protocol comparison for all planning budgets. It is an analytical extension outside the 2,900 runs.
-- [Historical summary](../evaluation/field.json) is aggregated by turn. A refusal is an action not accepted by the tool. No troop, character, strategy, account or timestamp records are included.
+- [Historical summary](../evaluation/field.json) is aggregated by turn using the [read-only SQL audit](../evaluation/audit.sql). A refusal is an action not accepted by the tool. No troop, character, strategy, account or timestamp records are included.
 
 ## Data dictionary
 

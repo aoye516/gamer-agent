@@ -51,7 +51,7 @@ A plan can contain several goals. An objective may be active, paused, achieved, 
 
 ## The view passed to both functions
 
-```js
+```text
 {
   mission,                 // durable overall outcome
   tools,                   // descriptions from the environment
