@@ -86,11 +86,14 @@ class Chart:
                 out.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{c}"/>')
         (HERE / "figures" / (self.name + ".svg")).write_text("\n".join(out + ["</svg>"]) + "\n")
 
-    def draw(self, cv, left, top):
+    def draw(self, cv, left, top, labels=None):
         for op, x, y, *args in self.ops:
             if op in ("text", "vertical"):
                 t, s, c, a, b = args
                 font = "UIB" if b else "UI"
+                if labels and t in labels:
+                    font = "HanB" if b else "Han"
+                    t = labels[t]
                 cv.setFillColor(HexColor(c))
                 cv.setFont(font, s)
                 dx = {"start": 0, "middle": 0.5, "end": 1}[a] * pdfmetrics.stringWidth(t, font, s)

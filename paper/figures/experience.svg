@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 202" width="1020" height="404" role="img" aria-label="experience">
+<rect width="100%" height="100%" fill="white"/>
+<text x="0" y="12" text-anchor="start" fill="#202B34" font-size="12" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">(a)  Best choices by task</text>
+<text x="276" y="12" text-anchor="start" fill="#202B34" font-size="12" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">(b)  Paired histories</text>
+<line x1="258" y1="1" x2="258" y2="201" stroke="#D7DEE4" stroke-width="0.7"/>
+<rect x="1.7000000000000002" y="24.7" width="6.6" height="6.6" rx="3.3" fill="#346297"/>
+<text x="13" y="31" text-anchor="start" fill="#465665" font-size="10" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Without notes</text>
+<rect x="132.7" y="24.7" width="6.6" height="6.6" rx="3.3" fill="#146C58"/>
+<text x="144" y="31" text-anchor="start" fill="#465665" font-size="10" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">With notes</text>
+<line x1="96.0" y1="43" x2="96.0" y2="180" stroke="#D7DEE4" stroke-width="0.65"/>
+<text x="96.0" y="196" text-anchor="middle" fill="#465665" font-size="9.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">0</text>
+<line x1="132.84" y1="43" x2="132.84" y2="180" stroke="#D7DEE4" stroke-width="0.65"/>
+<text x="132.84" y="196" text-anchor="middle" fill="#465665" font-size="9.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">12</text>
+<line x1="169.68" y1="43" x2="169.68" y2="180" stroke="#D7DEE4" stroke-width="0.65"/>
+<text x="169.68" y="196" text-anchor="middle" fill="#465665" font-size="9.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">24</text>
+<line x1="206.51999999999998" y1="43" x2="206.51999999999998" y2="180" stroke="#D7DEE4" stroke-width="0.65"/>
+<text x="206.51999999999998" y="196" text-anchor="middle" fill="#465665" font-size="9.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">36</text>
+<line x1="243.35999999999999" y1="43" x2="243.35999999999999" y2="180" stroke="#D7DEE4" stroke-width="0.65"/>
+<text x="243.35999999999999" y="196" text-anchor="middle" fill="#465665" font-size="9.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">48</text>
+<text x="0" y="53.4" text-anchor="start" fill="#202B34" font-size="10.2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Combat</text>
+<line x1="132.84" y1="50.0" x2="148.19" y2="50.0" stroke="#99ABA9" stroke-width="1.4"/>
+<rect x="129.44" y="46.6" width="6.8" height="6.8" rx="3.4" fill="#346297"/>
+<rect x="144.79" y="46.6" width="6.8" height="6.8" rx="3.4" fill="#146C58"/>
+<text x="0" y="70.9" text-anchor="start" fill="#202B34" font-size="10.2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Development</text>
+<line x1="145.12" y1="67.5" x2="234.15" y2="67.5" stroke="#99ABA9" stroke-width="1.4"/>
+<rect x="141.72" y="64.1" width="6.8" height="6.8" rx="3.4" fill="#346297"/>
+<rect x="230.75" y="64.1" width="6.8" height="6.8" rx="3.4" fill="#146C58"/>
+<text x="0" y="88.4" text-anchor="start" fill="#202B34" font-size="10.2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Staffing</text>
+<line x1="175.82" y1="85.0" x2="234.15" y2="85.0" stroke="#99ABA9" stroke-width="1.4"/>
+<rect x="172.42" y="81.6" width="6.8" height="6.8" rx="3.4" fill="#346297"/>
+<rect x="230.75" y="81.6" width="6.8" height="6.8" rx="3.4" fill="#146C58"/>
+<text x="0" y="105.9" text-anchor="start" fill="#202B34" font-size="10.2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Transfers</text>
+<line x1="148.19" y1="102.5" x2="234.15" y2="102.5" stroke="#99ABA9" stroke-width="1.4"/>
+<rect x="144.79" y="99.1" width="6.8" height="6.8" rx="3.4" fill="#346297"/>
+<rect x="230.75" y="99.1" width="6.8" height="6.8" rx="3.4" fill="#146C58"/>
+<text x="0" y="123.4" text-anchor="start" fill="#202B34" font-size="10.2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Exploration</text>
+<line x1="129.76999999999998" y1="120.0" x2="237.22" y2="120.0" stroke="#99ABA9" stroke-width="1.4"/>
+<rect x="126.36999999999998" y="116.6" width="6.8" height="6.8" rx="3.4" fill="#346297"/>
+<rect x="233.82" y="116.6" width="6.8" height="6.8" rx="3.4" fill="#146C58"/>
+<text x="0" y="140.9" text-anchor="start" fill="#202B34" font-size="10.2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Trading</text>
+<line x1="148.19" y1="137.5" x2="237.22" y2="137.5" stroke="#99ABA9" stroke-width="1.4"/>
+<rect x="144.79" y="134.1" width="6.8" height="6.8" rx="3.4" fill="#346297"/>
+<rect x="233.82" y="134.1" width="6.8" height="6.8" rx="3.4" fill="#146C58"/>
+<text x="0" y="158.4" text-anchor="start" fill="#202B34" font-size="10.2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Rescue</text>
+<line x1="142.05" y1="155.0" x2="212.66" y2="155.0" stroke="#99ABA9" stroke-width="1.4"/>
+<rect x="138.65" y="151.6" width="6.8" height="6.8" rx="3.4" fill="#346297"/>
+<rect x="209.26" y="151.6" width="6.8" height="6.8" rx="3.4" fill="#146C58"/>
+<text x="0" y="175.9" text-anchor="start" fill="#202B34" font-size="10.2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Delegation</text>
+<line x1="145.12" y1="172.5" x2="234.15" y2="172.5" stroke="#99ABA9" stroke-width="1.4"/>
+<rect x="141.72" y="169.1" width="6.8" height="6.8" rx="3.4" fill="#346297"/>
+<rect x="230.75" y="169.1" width="6.8" height="6.8" rx="3.4" fill="#146C58"/>
+<text x="276" y="31" text-anchor="start" fill="#465665" font-size="10.1" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Extra best choices per history (of 16)</text>
+<line x1="289.0" y1="44" x2="289.0" y2="180" stroke="#D7DEE4" stroke-width="0.7"/>
+<text x="289.0" y="196" text-anchor="middle" fill="#465665" font-size="9.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">0</text>
+<line x1="340.6" y1="44" x2="340.6" y2="180" stroke="#D7DEE4" stroke-width="0.7"/>
+<text x="340.6" y="196" text-anchor="middle" fill="#465665" font-size="9.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">4</text>
+<line x1="392.2" y1="44" x2="392.2" y2="180" stroke="#D7DEE4" stroke-width="0.7"/>
+<text x="392.2" y="196" text-anchor="middle" fill="#465665" font-size="9.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">8</text>
+<line x1="443.8" y1="44" x2="443.8" y2="180" stroke="#D7DEE4" stroke-width="0.7"/>
+<text x="443.8" y="196" text-anchor="middle" fill="#465665" font-size="9.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">12</text>
+<line x1="495.4" y1="44" x2="495.4" y2="180" stroke="#D7DEE4" stroke-width="0.7"/>
+<text x="495.4" y="196" text-anchor="middle" fill="#465665" font-size="9.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">16</text>
+<rect x="323.09999999999997" y="167.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="323.09999999999997" y="154.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="348.9" y="167.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="361.79999999999995" y="167.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="361.79999999999995" y="154.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="374.7" y="167.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="374.7" y="154.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="374.7" y="141.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="387.59999999999997" y="167.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="387.59999999999997" y="154.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="387.59999999999997" y="141.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="387.59999999999997" y="128.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="387.59999999999997" y="115.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="387.59999999999997" y="102.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="400.5" y="167.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="400.5" y="154.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="400.5" y="141.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="413.4" y="167.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="413.4" y="154.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="413.4" y="141.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="426.29999999999995" y="167.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="439.2" y="167.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="439.2" y="154.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<rect x="452.1" y="167.4" width="9.2" height="9.2" rx="4.6" fill="#146C58"/>
+<line x1="289" y1="180" x2="495.4" y2="180" stroke="#9AA8B1" stroke-width="0.7"/>
+<text x="392" y="57" text-anchor="middle" fill="#11705B" font-size="10.8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">24 gains in 24 histories</text>
+<text x="392" y="74" text-anchor="middle" fill="#465665" font-size="10.7" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Median gain of 8</text>
+</svg>

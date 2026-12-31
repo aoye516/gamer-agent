@@ -1,116 +1,150 @@
 # Gamer Agent
 
-## Measuring Execution Speed with Two Decision Systems
+## Adapting the Task to the Model
 
 Gamer Agent Project
 
 ### Abstract
 
-How often must a game agent plan before it acts? In Gamer Agent, System 2 sets objectives and System 1 acts on the latest observation and tool receipt. On a fixed 24-step task, reviewing only at transitions reduced planning calls from 24 to 3 without missing a delivery. In live game archives, the median interval between routine commands was 18.22 seconds in an earlier single-agent session and 4.17 seconds in a later two-system campaign. Tool latency accounts for much of the earlier interval. In paired simulations, fewer seconds per turn did not imply more work per minute.
+When a task gets harder, we often ask how much stronger the model must become. Can we make the task simple enough for the model we have today?
 
-![Control loop, shared record and operation checks](figures/architecture.svg)
+We adapt the task to the model while keeping the goal and acceptance test fixed. We expose missing facts, split difficult commands into small choices and reuse lessons from prior attempts. A planner sets the scope for a cheaper executor. In two finite tasks, identifying the first conflict reduced submissions with identical solutions. In a relay, planning at transitions cut planner calls from 24 to 3. In archived model trials, one interface change made 24 of 24 commands executable, yet none was optimal. In a separate study, notes improved decisions in all 24 histories at greater initial cost. We propose a test of whether these gains survive a model upgrade.
 
-*Figure 1. Gamer Agent. The short loop updates the facts and returns control to System 1. The review loop sends a reason and optional evidence to System 2 before another operation can run. Both read the current record. Only the runtime dispatches an action.*
+![Controller and developer-assisted improvement between runs](figures/adaptation.svg)
 
-<!-- page -->
-
-# 1.   When does the planner need to return?
-
-Building on tool-using agents [1] and fast and slow reasoning [2], we separate a change of action from a change of plan. System 2 records objectives, their status and measurable key results (KRs). System 1 can correct an action within this scope. A request to change scope runs no tool and returns control to System 2.
-
-![Two execution traces from the reference controller](figures/sequence.svg)
-
-*Figure 2. In the cargo task, only two of four requested boxes were loaded. System 1 ships the remaining three under the same plan. In the relay task, System 2 pauses delivery to B and later restores it. The opening destination survives both revisions.*
-
-Each proposal identifies an active objective, the current plan revision and a fresh operation ID. A stale proposal fails before dispatch. If a tool returns no definite outcome, execution stops. The reference implementation makes no guarantee about recovery after a process crash.
-
-# 2.   Holding the amount of work fixed
-
-The relay must deliver one packet in each of 24 slots. Its destination changes during one alarm. We enumerate two home destinations, 20 possible alarm starts and three durations. All three schedules below deliver every packet in all 120 cases with timely observations.
-
-![Planner and executor invocations for one relay instance](figures/work.svg)
-
-*Figure 3. One instance with an alarm in slots 7–9. Each green mark is a delivery. Orange marks are planner calls. A conditional plan delegates both transitions to System 1.*
-
-Review on change avoids 21 of 24 planner calls (87.5%). The best fixed three-call calendar succeeds in only 2 of 120 cases (Appendix A). Delaying both alarm edges by one slot defeats all three policies. These tests count planner calls. They do not time model inference.
+*Figure 1. One controller, different task adapters. A developer uses the trace to refine the interface or test a lesson, which a model can draft. The original acceptance test stays in place.*
 
 <!-- page -->
 
-# 3.   Earlier single agents and a later two-system campaign
+# 1.   What still requires a planner?
 
-In three early sessions of Romance of the Three Kingdoms IX, one conversation handled planning and tool use. We compared them with a later two-system campaign. Tools, models, game states and human interventions differed.
+System 2 sets a goal, a success criterion and the scope for action. System 1 reads the same plan and the latest receipt. A local choice may need only a classifier. If the plan is in doubt, System 1 requests review before acting [1, 2].
 
-| Live controller | Turns | Seconds / turn | Orders | Orders / min |
-|---|---:|---:|---:|---:|
-| Pi A | 54 | 295.2 | 57 | 0.21 |
-| Pi B | 3 | 1,025.6 | 24 | 0.47 |
-| Harness | 20 | 323.7 | 144 | 1.33 |
-| Two systems | 352 | 216.9 | 4,822 | 3.79 |
+![A shipment and an interrupted relay](figures/sequence.svg)
 
-*Table 1. Earlier turns span successive game dates in a single-agent session. Later turns use a runtime timer through settlement. One successful order can involve several characters.*
+*Figure 2. Top, the tool reports a partial load. The executor can correct the quantity. Bottom, the executor asks to change the destination. The planner records what was paused and when to restore it.*
 
-![Gaps for the same action families and exact count strata](figures/comparison.svg)
+## Two orders, five boxes
 
-*Figure 4. Left, median, interquartile range and 10th–90th percentiles for adjacent routine orders (91 and 2,994 pairs) and repeats of one kind (34 and 932). Right, means at nine shared order counts.*
+An order for four boxes loads only two. To deliver exactly five, subtracting the order leaves one more to send. Subtracting the load leaves three. The arithmetic is equally simple. Only the second calculation uses the fact that matters.
 
-Across six routine activities, the median gap was 4.37 times as long in Harness. Weighting 135 later turns by the order counts of the 20 Harness turns gives 193.9 versus 323.7 seconds per turn. Order count alone cannot capture difficulty.
+Across 140 combinations of capacity, contract and first load, the order ledger succeeded 28 times. Receipts and an independent manifest each succeeded 140 times. Every run used two shipments and one plan.
 
-![Mean elapsed time between routine orders and the measured tool component](figures/clock.svg)
+## One plan, 24 deliveries
 
-*Figure 5. Mean gap between routine orders. The second tool call consumed 61.4% of the earlier interval. Time to that call includes model work and any intervening reads.*
+An alarm changes the required destination for one to three slots. The opening destination appears once. All 120 schedules require one delivery in each of 24 slots.
 
-Harness logged 273 model steps for 144 orders (1.90 per order). The later controller recorded 3,149 model calls for 4,822 orders (0.65 per order). Logging boundaries differ. Neither these counts nor the shorter intervals establish an architecture-only speedup.
+![Three ways to schedule planning under the same alarm](figures/work.svg)
 
-<!-- page -->
+*Figure 3. Green marks are deliveries. Orange marks are planner calls. All three policies serve every slot with timely observations. A conditional plan authorizes the executor to switch and return.*
 
-# 4.   Did performance deteriorate during play?
-
-Harness completed 81 orders in its first ten turns and 63 in its last ten. Mean turn duration barely changed, from 322.2 to 325.2 seconds.
-
-![Context size and completed orders per minute over four successive blocks](figures/longitudinal.svg)
-
-*Figure 6. Median input per model step includes cached tokens. The two throughput panels share a scale. Each divides its own archive into four consecutive blocks.*
-
-Median input grew from 246,785 to 491,952 tokens between halves. Mean step latency rose only from 8.49 to 8.57 seconds. Throughput fell from 1.51 to 1.16 orders per minute, or 1.26 excluding one turn with a user-role message. These observations do not identify a cause.
-
-# 5.   What changes on turns without planning?
-
-Excluding 13 interruptions and one terminal record left 352 turns. System 1 handled 87 without review (1,231 accepted orders). System 2 participated in 265 (3,591 orders).
-
-![Command interval and turn duration by planner invocation](figures/pace.svg)
-
-*Figure 7. Across 4,457 within-turn gaps, medians differ by 0.01 seconds and 90th percentiles by 5.86 seconds. Timestamps come from logs. Video indexes cover 93 turns.*
-
-Turns without review averaged 4.75 orders per minute, compared with 3.55 with review. At equal attempted order counts within a run, turns without review were shorter in 26 of 31 groups. Harder turns may invite review.
+Review at transitions saves 21 calls. A fixed three-call calendar with one destination per plan covers at most two cases, since both later calls must match the alarm edges. Delaying the signal by one slot defeats all three policies. These tests use deterministic controllers.
 
 <!-- page -->
 
-# 6.   Paired comparisons in simulation
+# 2.   Make the next decision smaller
 
-Each pair shared a model, game seed, opening, instructions, revision and planning effort. The split executor used no extra reasoning. We compared only turns reached by both agents.
+Each shift offers two workers. No worker may serve twice. If the first two shifts both select A, changing the last two cannot help. An interface can expose this fact without telling the agent whom to choose.
 
-![Time per turn and throughput ratios for eleven matched pairs](figures/pairs.svg)
+![One assignment using three different validation protocols](figures/prefix.svg)
 
-*Figure 8. Split relative to single policy, using the logged model deepseek-v4.1-flash. Green marks indicate shorter turns. Planning effort was off for pairs 1–10 and low for pair 11. No pair delivered more accepted orders per minute under split control.*
+*Figure 4. The menus are in shift order. Red marks a rejected proposal. All three searches return ACBD. A conflict at shift two rules out four assignments beginning with AA, three still untried.*
 
-Only three pairs had faster split turns. Over 36 turns in pair 11, the split policy averaged 20.32 seconds and kept one city (83 orders). The single policy averaged 39.68 seconds and kept two (332 orders).
+Now connect data converters from type 0 to type 1. Each stage offers two of four binary type mappings. A type mismatch also invalidates every continuation. The task changes, but the search and the meaning of a conflict carry over.
 
-| Controller | Turns | Seconds / turn | Orders | Orders / min |
-|---|---:|---:|---:|---:|
-| Single policy | 24 | 27.62 | 81 | 7.33 |
-| Split, inline confirmation | 48 | 19.88 | 40 | 2.52 |
-| Split, separate confirmation | 48 | 22.85 | 49 | 2.68 |
+## What changes when the tool replies differently?
 
-*Table 2. Ten 12-turn gpt-6-luna runs. Medium planning, split execution pooled over low and off.*
+A fixed proposer tries the left option first and backtracks. Whole submits a complete assignment for a yes or no answer. Indexed also receives the first failing position. Step checks one choice at a time and retains verified prefixes. One field is one binary choice. One query is one exchange with the checker.
 
-A stronger test would hold tools fixed, time both agents to one objective and count failures.
+![Mean proposed fields and queries under identical search order](figures/tradeoff.svg)
 
-# Appendix A.   The best fixed schedule
+*Figure 5. Means over all solvable four-step inputs, 15,264 schedules and 8,224 converter chains. Each task has 12 ordered pairs per step. All option orders are included. The two columns use different scales.*
 
-With a constant destination per plan, exact service requires a review on both edges of an alarm. Three calls leave two reviews after opening, covering just one of 60 intervals and both home destinations. Choosing slots 1, 2 and 3 attains the bound.
+At depths two to four, all methods agreed with an independent enumerator on 45,216 inputs, including infeasible ones. Indexed skips only failed trials under any fixed option order. The argument holds if a stronger model supplies a better order. The gain vanishes when the first proposal succeeds.
+
+Step proposes fewer fields on average, yet a first-try success at depth four takes four exchanges instead of one. Counting fields alone misses the cost of communication. Neither count measures model inference.
+
+<!-- page -->
+
+# 3.   A valid command can still be a poor choice
+
+In an archived simulator study, DeepSeek V4.1 Flash selected one of two abilities for each of five people. Each of eight cases ran with no notes, chronological notes and grouped notes. The first format requested five symbols in order. A follow-up froze the cases and notes and requested a left or right choice keyed by person.
+
+Only 1 of 24 original orders was executable. All 24 revised orders were executable. None reached the best mean score among 32 combinations replayed on 8,192 common seeds. The new format preserved individual choices but left their interactions hard to judge.
+
+## Can experience improve the choice itself?
+
+A separate experiment generated 24 histories of 532 actions each. A high-effort reviewer read a history before seeing any questions. A fresh low-effort executor using the same model received the notes and answered two new questions in each of eight areas. We count choices that attained the best available reward. Missing answers score zero.
+
+![Optimal actions in eight areas and paired gains from chronological notes](figures/experience.svg)
+
+*Figure 6. Chronological review versus no notes. Left, each area has 48 questions. Right, each dot is a history with 16 paired questions. With notes, 208 choices became optimal and 11 ceased to be optimal.*
+
+| Review method | Best / 384 | Valid / 384 | Tokens / batch |
+|---|---:|---:|---:|
+| No notes | 130 | 384 | 9,122 |
+| One chronological review | 327 | 384 | 26,149 |
+| One grouped review | 292 | 336 | 27,072 |
+| Eight separate reviews | 268 | 320 | 36,806 |
+
+*Table 1. Input and output tokens include review and one execution batch. The request also included a separately graded joint question. Seven truncated responses remain in the results.*
+
+The original comparison was separate versus grouped review. The difference was −6.25 percentage points, with a paired 95% bootstrap interval of [−24.48, 11.72]. The exploratory chronological comparison against no notes gained 51.30 points [45.05, 57.55]. At first use it cost 1,919 tokens per best choice, against 1,684 without notes. Reuse would have to repay the extra work.
+
+<!-- page -->
+
+# 4.   Does the agent finish useful work sooner?
+
+We recovered three early single-agent sessions and a later two-system campaign in Romance of the Three Kingdoms IX. We use the early session with the most accepted orders for the detailed comparison. The later controller handled 87 of 352 complete turns without planning again, issuing 1,231 accepted orders on those turns.
+
+![Routine command intervals and observed turns at equal order counts](figures/comparison.svg)
+
+*Figure 7. Earlier Harness and later campaign. Left, medians, quartiles and 10th–90th percentiles for routine pairs and same-kind repeats. Right, mean turn times at shared order counts.*
+
+The median gap between routine commands fell from 18.22 to 4.17 seconds. The second tool call alone took 61.4% of the earlier aggregate interval. Tools, models, game states and human guidance changed. This comparison describes operation in the field.
+
+![Split control divided by a single policy in eleven paired simulations](figures/pairs.svg)
+
+*Figure 8. Eleven simulator pairs shared a model, seed, opening and revision within each pair. Only three split runs had shorter turns. None issued more accepted orders per minute.*
+
+In pair 11 the split controller used 20.32 seconds per turn against 39.68 for the single policy, yet issued only 83 orders against 332 over 36 turns. A short turn can hide omitted work. The relevant test is time to the same verified outcome, counting failures.
+
+<!-- page -->
+
+# 5.   What survives a change of model or task?
+
+A receipt records what happened, even for a model that rarely makes mistakes. Whether it saves work depends on the model and task [2–4]. We test the portability of one kind of experience and propose a separate test for model upgrades.
+
+## Changing the reader
+
+In 32 transfers we verified that both readers received identical notes for each writer and case. Neither model was designated stronger.
+
+| Writer and past battles | DeepSeek reader | GLM reader |
+|---|---:|---:|
+| No notes | 0 best, 8 valid | 0 best, 3 valid |
+| DeepSeek, 10 | 2 best, 8 valid | 1 best, 5 valid |
+| GLM, 10 | 3 best, 8 valid | 1 best, 5 valid |
+| DeepSeek, 30 | 3 best, 8 valid | 1 best, 6 valid |
+| GLM, 30 | 2 best, 8 valid | 1 best, 5 valid |
+
+*Table 2. Eight orders per cell. DeepSeek V4.1 Flash and GLM-5.3 used high effort to review grouped records and low effort to act. The same eight simulated cases recur. Invalid orders count as failures.*
+
+We also tested one scheduling note on six other tasks, three times each. With reasoning off, two gains and two regressions left success at 12 of 18. Low effort rose from 17 to 18. A reusable method need not yield a portable lesson.
+
+## A test for future models
+
+![Within-model comparisons before and after an upgrade](figures/upgrade.svg)
+
+*Figure 9. Proposed test. A through D denote costs. A positive difference in both rows would show that the change retains value at both model levels.*
+
+Choose a stronger model on independent tasks. Freeze both interfaces. Count preparation, failures and execution. Also test harder tasks at fixed cost. The central question is whether a better model can spend the saved effort on decisions that still require judgment.
 
 # References
 
-[1] Yao et al. ReAct: Synergizing Reasoning and Acting in Language Models. arXiv:2210.03629, 2022.
+[1] Lin et al. SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks. arXiv:2305.17390, 2023.
 
-[2] Lin et al. SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks. arXiv:2305.17390, 2023.
+[2] Yang et al. SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering. arXiv:2405.15793, 2024.
+
+[3] Wang et al. Voyager: An Open-Ended Embodied Agent with Large Language Models. arXiv:2305.16291, 2023.
+
+[4] Hu et al. Beyond the Model: Demystifying Harness Effects in Software Engineering Agents. arXiv:2609.32459, 2026.

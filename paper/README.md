@@ -1,30 +1,45 @@
-# Gamer Agent — Measuring Execution Speed with Two Decision Systems
+# Gamer Agent — Adapting the Task to the Model
 
-[Five-page paper](Gamer-Agent.pdf) · [Manuscript](manuscript.md) · [Timing data](timing.json) · [Earlier live baselines](historical.json)
+[English paper](Gamer-Agent.pdf) · [中文论文](Gamer-Agent.zh-CN.pdf) · [Manuscript](manuscript.md) · [中文原稿](manuscript.zh-CN.md) · [Methods and proposed upgrade study](method.md)
 
-We measure the time between commands, the duration of a full turn and the number of accepted commands per minute. These answer different questions. The paper concerns execution speed and planning frequency. It makes no claim about skill acquisition or transfer.
+Can a tool make a complex decision easier without lowering the standard for success? The main paper separates interface design, experience, planning frequency and field performance. Model upgrades are a hypothesis for a future paired test.
 
-## Evidence
+## Evidence and scope
 
-| Section | Material | Reproducible here |
+| Main paper | Material | What can be checked here |
 |---|---|---|
-| Earlier live agents | Two Pi sessions and one Harness session in the same game | Aggregate timing, model steps and order counts |
-| Live operation | 352 complete turns in one historical campaign | Aggregates, rates and stratified check |
-| Single-policy comparison | 11 paired simulator runs and a separate ten-run archive | Per-run timings, counts, ratios and plots |
-| Fixed workload | 24-slot relay with a known score | Every case, every controller and a separate calendar bound |
+| §1 Controller | [Cargo and relay](protocol.md) | Replay the examples and recompute 2,900 runs |
+| §2 Interface | [Search across two tasks](../evaluation/interfaces.mjs) | Run 135,648 episodes against independent final predicates |
+| §3 Commands and notes | [Anonymous model scorecards](scorecards.json) | Recompute validity, reward counts, token use and paired intervals |
+| §4 Delivery speed | [Timing supplement](Timing-Report.pdf) | Compare three earlier single-agent sessions, a later deployment and paired simulations |
+| §5 Change of model or task | [Transfer cases](method.md) | Regroup logged outcomes by reader and effort. The four-cell upgrade study is proposed |
 
-The historical sources come from pre-extraction systems. The metrics describe those archived runs. The current public runtime executes the fixed-workload study. The live recordings, individual commands, model messages and private adapter are excluded. No new model requests were made for this report.
+The historical sources predate the public release. No model requests were made to prepare this report. The published scorecards omit raw messages, personal data, recordings and private adapters. They support arithmetic checks. Only the deterministic mechanisms can be rerun end to end here.
 
 ## Check and rebuild
 
-Run from the repository root. The timing check uses Python 3.10+ and the standard library. The offline controller check uses Node.js 22+.
+Run from the repository root with Node.js 22+ and Python 3.10+.
 
 ```sh
-python3 paper/check_timing.py
+npm test
+npm run demo
 npm run verify
+node evaluation/interfaces.mjs --runtime
+python3 paper/check_evidence.py
+python3 paper/check_timing.py
 ```
 
-To regenerate the PDF and its eight vector figures, install [the rendering dependencies](requirements.txt) and run `python3 paper/build.py`. The typesetter uses a Times New Roman family if available in the system font directory or the directory passed through GA_FONTS. The portable fallback is ReportLab's bundled Vera family. The [measurement plots](speed.py) read the released numbers directly. The [architecture and control diagrams](diagrams.py) depict the runtime and example traces. Run `node docs/traces.mjs` to inspect the two example traces in Figure 2.
+The checks need no model access. The fast verifier enumerates all menus through the search protocol. The longer command uses the same proposer and checker through the public runtime. The [scorecard definitions](method.md) specify which costs, missing responses and repeated cases are included.
+
+To regenerate the English paper, timing report and vector figures, install [the rendering dependencies](requirements.txt) and run `python3 paper/build.py`. The typesetter uses Times New Roman in the system font directory or GA_FONTS if present. The portable fallback is ReportLab's Vera family. Figures are drawn by [adaptation.py](adaptation.py), [diagrams.py](diagrams.py) and [speed.py](speed.py). Run `node docs/traces.mjs` for Figure 2.
+
+To also render the Chinese edition, install `fonttools==4.61.1` and set GA_CJK to a local [Noto Serif SC variable TTF](https://github.com/google/fonts/tree/main/ofl/notoserifsc). Run the same build. The checked-in edition uses source font SHA-256 `050080d9255a86808f2945bffac582b31ef32bc36411ce29563b4961670c66f9`. The typesetter subsets the font and uses the [Chinese figure labels](labels.zh-CN.json). No build step downloads a font.
+
+## Timing supplement
+
+[Measuring Execution Speed with Two Decision Systems](Timing-Report.pdf) · [Editable report](timing-report.md) · [Timing data](timing.json) · [Earlier live baselines](historical.json)
+
+The figure and table numbers in the following sections refer to the five-page timing supplement.
 
 ## Reconstructing the earlier live baselines
 

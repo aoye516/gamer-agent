@@ -1,4 +1,4 @@
-"""Build the five-page English report and its editable vector figures."""
+"""Build the main paper, the timing supplement and their vector figures."""
 
 import os
 import re
@@ -14,6 +14,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 from reportlab.platypus import Paragraph
 from speed import plots
+from adaptation import additions
 
 here = Path(__file__).resolve().parent
 vera = Path(reportlab.__file__).parent / "fonts"
@@ -29,19 +30,16 @@ for name, file, backup in [
     pm.registerFont(TTFont(name, str(f if f.exists() else vera / (backup + ".ttf"))))
 pm.registerFontFamily("Body", normal="Body", bold="Strong", italic="It", boldItalic="Strong")
 
-output = here / "Gamer-Agent.pdf"
 W, H = 595, 842
 L, R = 77, 518
 width = R - L
-cv = canvas.Canvas(str(output), pagesize=(W, H), invariant=1)
-cv.setTitle("Gamer Agent — Measuring Execution Speed with Two Decision Systems")
-cv.setAuthor("Gamer Agent Project")
-figs = plots()
-for f in figs.values():
-    f.svg()
+labels = None
+figs = {**plots(), **additions()}
 
 
 def text(x, top, t, size=11, font="Body", align="left"):
+    if labels and not t.isascii():
+        font = "HanB" if font == "Strong" else "Han"
     size = min(size, width / pm.stringWidth(t, font, 1))
     cv.setFillColor(C("#000000"))
     cv.setFont(font, size)
@@ -62,11 +60,13 @@ def paragraph(t, y, size, leading, draw, indent=0, justify=True):
     t = re.sub(
         r"arXiv:(\d{4}\.\d{5})", r'<link href="https://arxiv.org/abs/\1">arXiv:\1</link>', escape(t)
     )
+    han = bool(labels) and not t.startswith("[")
     st = ParagraphStyle(
         "body",
-        fontName="Body",
+        fontName="Han" if han else "Body",
+        wordWrap="CJK" if han else None,
         fontSize=size,
-        leading=leading,
+        leading=leading * 1.13 if han else leading,
         alignment=TA_JUSTIFY if justify else 0,
         splitLongWords=False,
     )
@@ -99,6 +99,10 @@ def render(blocks, page, scale=1, draw=False):
             if draw:
                 text(L, y + 13, b[2:], 13.4, "Strong")
             y += 22
+        elif b.startswith("## "):
+            if draw:
+                text(L, y + 12, b[3:], 12.1, "Strong")
+            y += 19
         elif b.startswith("!["):
             f = figs[b.split("/")[-1].split(".")[0]]
             factor = width / 510
@@ -107,7 +111,7 @@ def render(blocks, page, scale=1, draw=False):
                 cv.saveState()
                 cv.translate(L, H - y)
                 cv.scale(factor, factor)
-                f.draw(cv, 0, 0)
+                f.draw(cv, 0, 0, labels)
                 cv.restoreState()
             y += f.h * factor + 10
         elif b.startswith("*"):
@@ -124,7 +128,13 @@ def render(blocks, page, scale=1, draw=False):
             for ri, values in enumerate(table):
                 size = 10.6 * scale if (times / "Times New Roman.ttf").exists() else 8.45
                 font = "Body" if ri else "Strong"
-                xlist = [L + 4, 375, 514] if len(values) == 3 else [L + 4, 279, 353, 417, 514]
+                if labels:
+                    font = "Han" if ri else "HanB"
+                xlist = {
+                    3: [L + 4, 375, 514],
+                    4: [L + 4, 288, 405, 514],
+                    5: [L + 4, 279, 353, 417, 514],
+                }[len(values)]
                 prev = L
                 for ci, (x, t) in enumerate(zip(xlist, values)):
                     length = pm.stringWidth(t, font, size)
@@ -157,18 +167,38 @@ def render(blocks, page, scale=1, draw=False):
     return y
 
 
-for i, raw in enumerate((here / "manuscript.md").read_text().strip().split("<!-- page -->")):
-    blocks = raw.strip().split("\n\n")
-    cv.bookmarkPage("p" + str(i))
-    cv.addOutlineEntry(blocks[0][2:], "p" + str(i))
-    scale = 1.0 if (times / "Times New Roman.ttf").exists() else 0.86
-    while render(blocks, i, scale) > 759 and scale > 0.82:
-        scale -= 0.01
-    h = render(blocks, i, scale, True)
-    if h > 760:
-        raise ValueError((i, h))
-    print("page", i + 1, "bottom", round(h), "scale", round(scale, 2))
-    if i > 0:
-        text(W / 2, 793, str(i + 1), 11, "Body", "center")
-    cv.showPage()
-cv.save()
+def build(source, destination):
+    global cv
+    body = (here / source).read_text().strip()
+    title, subtitle = body.split("\n\n")[:2]
+    cv = canvas.Canvas(str(here / destination), pagesize=(W, H), invariant=1)
+    cv.setTitle(title[2:] + " — " + subtitle[3:])
+    cv.setAuthor("Gamer Agent Project")
+    print(destination)
+    for i, raw in enumerate(body.split("<!-- page -->")):
+        blocks = raw.strip().split("\n\n")
+        cv.bookmarkPage("p" + str(i))
+        cv.addOutlineEntry(blocks[0][2:], "p" + str(i))
+        scale = 1.0 if (times / "Times New Roman.ttf").exists() else 0.86
+        while render(blocks, i, scale) > 759 and scale > 0.82:
+            scale -= 0.01
+        h = render(blocks, i, scale, True)
+        if h > 760:
+            raise ValueError((i, h))
+        print("page", i + 1, "bottom", round(h), "scale", round(scale, 2))
+        if i > 0:
+            text(W / 2, 793, str(i + 1), 11, "Body", "center")
+        cv.showPage()
+    cv.save()
+
+
+if __name__ == "__main__":
+    for figure in figs.values():
+        figure.svg()
+    build("manuscript.md", "Gamer-Agent.pdf")
+    build("timing-report.md", "Timing-Report.pdf")
+    if os.getenv("GA_CJK"):
+        from zh_fonts import register
+
+        labels = register(os.environ["GA_CJK"])
+        build("manuscript.zh-CN.md", "Gamer-Agent.zh-CN.pdf")

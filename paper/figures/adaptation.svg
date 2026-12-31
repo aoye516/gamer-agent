@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 333" width="1020" height="666" role="img" aria-label="adaptation">
+<rect width="100%" height="100%" fill="white"/>
+<text x="0" y="12" text-anchor="start" fill="#202B34" font-size="12.3" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">(a)  One controller</text>
+<line x1="413" y1="48" x2="413" y2="28" stroke="#A45A18" stroke-width="1.1"/>
+<line x1="413" y1="28" x2="80" y2="28" stroke="#A45A18" stroke-width="1.1"/>
+<line x1="80" y1="28" x2="80" y2="47" stroke="#A45A18" stroke-width="1.1"/>
+<polygon points="80.000,47.000 77.650,42.000 82.350,42.000" fill="#A45A18"/>
+<rect x="150" y="19.5" width="192" height="16" rx="0" fill="#FFFFFF"/>
+<text x="246" y="31" text-anchor="middle" fill="#A45A18" font-size="10.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Request a change of plan</text>
+<rect x="10" y="48" width="138" height="42" rx="3.4" fill="#A45A18"/>
+<rect x="10.88" y="48.88" width="136.24" height="40.24" rx="2.7" fill="#FDE4C0"/>
+<text x="79.0" y="65.944" text-anchor="middle" fill="#202B34" font-size="11.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">System 2</text>
+<text x="79.0" y="79.0" text-anchor="middle" fill="#202B34" font-size="10.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Set goal and scope</text>
+<rect x="180" y="48" width="138" height="42" rx="3.4" fill="#346297"/>
+<rect x="180.88" y="48.88" width="136.24" height="40.24" rx="2.7" fill="#DCEBFA"/>
+<text x="249.0" y="65.944" text-anchor="middle" fill="#202B34" font-size="11.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Shared record</text>
+<text x="249.0" y="79.0" text-anchor="middle" fill="#202B34" font-size="10.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Plan, facts, receipt</text>
+<rect x="350" y="48" width="138" height="42" rx="3.4" fill="#146C58"/>
+<rect x="350.88" y="48.88" width="136.24" height="40.24" rx="2.7" fill="#CDEEE1"/>
+<text x="419.0" y="65.944" text-anchor="middle" fill="#202B34" font-size="11.6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">System 1</text>
+<text x="419.0" y="79.0" text-anchor="middle" fill="#202B34" font-size="10.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Choose the next step</text>
+<line x1="148" y1="69" x2="179" y2="69" stroke="#202B34" stroke-width="1.1"/>
+<polygon points="179.000,69.000 174.000,71.350 174.000,66.650" fill="#202B34"/>
+<line x1="318" y1="69" x2="349" y2="69" stroke="#202B34" stroke-width="1.1"/>
+<polygon points="349.000,69.000 344.000,71.350 344.000,66.650" fill="#202B34"/>
+<line x1="418" y1="90" x2="418" y2="118" stroke="#146C58" stroke-width="1.1"/>
+<polygon points="418.000,118.000 415.650,113.000 420.350,113.000" fill="#146C58"/>
+<text x="425" y="108" text-anchor="start" fill="#146C58" font-size="10.1" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Action</text>
+<line x1="250" y1="119" x2="250" y2="91" stroke="#346297" stroke-width="1.1"/>
+<polygon points="250.000,91.000 252.350,96.000 247.650,96.000" fill="#346297"/>
+<text x="257" y="108" text-anchor="start" fill="#346297" font-size="10.1" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Evidence</text>
+<rect x="180" y="119" width="308" height="42" rx="3.4" fill="#515D6D"/>
+<rect x="180.88" y="119.88" width="306.24" height="40.24" rx="2.7" fill="#F0F2F5"/>
+<text x="334.0" y="136.91" text-anchor="middle" fill="#202B34" font-size="11.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Task adapter</text>
+<text x="334.0" y="150.0" text-anchor="middle" fill="#202B34" font-size="10.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Expose facts, check inputs, report effects</text>
+<rect x="10" y="119" width="138" height="42" rx="3.4" fill="#68538E"/>
+<rect x="10.88" y="119.88" width="136.24" height="40.24" rx="2.7" fill="#EBE5F5"/>
+<text x="79.0" y="136.91" text-anchor="middle" fill="#202B34" font-size="11.5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Episode trace</text>
+<text x="79.0" y="150.0" text-anchor="middle" fill="#202B34" font-size="10.2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Actions and outcomes</text>
+<line x1="180" y1="140" x2="149" y2="140" stroke="#202B34" stroke-width="1.1"/>
+<polygon points="149.000,140.000 154.000,137.650 154.000,142.350" fill="#202B34"/>
+<line x1="0.0" y1="177.0" x2="2.8000000000000003" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="5.0" y1="177.0" x2="7.800000000000001" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="10.0" y1="177.0" x2="12.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="15.0" y1="177.0" x2="17.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="20.0" y1="177.0" x2="22.800000000000004" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="25.0" y1="177.0" x2="27.800000000000004" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="30.0" y1="177.0" x2="32.800000000000004" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="35.0" y1="177.0" x2="37.800000000000004" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="40.0" y1="177.0" x2="42.800000000000004" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="45.0" y1="177.0" x2="47.800000000000004" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="50.0" y1="177.0" x2="52.800000000000004" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="55.0" y1="177.0" x2="57.800000000000004" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="60.0" y1="177.0" x2="62.800000000000004" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="65.0" y1="177.0" x2="67.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="70.0" y1="177.0" x2="72.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="75.0" y1="177.0" x2="77.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="80.0" y1="177.0" x2="82.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="85.0" y1="177.0" x2="87.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="90.0" y1="177.0" x2="92.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="95.0" y1="177.0" x2="97.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="100.0" y1="177.0" x2="102.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="105.0" y1="177.0" x2="107.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="110.0" y1="177.0" x2="112.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="115.0" y1="177.0" x2="117.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="120.0" y1="177.0" x2="122.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="125.0" y1="177.0" x2="127.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="130.0" y1="177.0" x2="132.79999999999998" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="135.0" y1="177.0" x2="137.79999999999998" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="140.0" y1="177.0" x2="142.79999999999998" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="145.0" y1="177.0" x2="147.79999999999998" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="150.0" y1="177.0" x2="152.79999999999998" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="155.0" y1="177.0" x2="157.79999999999998" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="160.0" y1="177.0" x2="162.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="165.0" y1="177.0" x2="167.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="170.0" y1="177.0" x2="172.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="175.0" y1="177.0" x2="177.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="180.0" y1="177.0" x2="182.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="185.0" y1="177.0" x2="187.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="190.0" y1="177.0" x2="192.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="195.0" y1="177.0" x2="197.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="200.0" y1="177.0" x2="202.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="205.0" y1="177.0" x2="207.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="210.0" y1="177.0" x2="212.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="215.0" y1="177.0" x2="217.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="220.0" y1="177.0" x2="222.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="225.0" y1="177.0" x2="227.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="230.0" y1="177.0" x2="232.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="235.0" y1="177.0" x2="237.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="240.0" y1="177.0" x2="242.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="245.0" y1="177.0" x2="247.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="250.0" y1="177.0" x2="252.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="255.0" y1="177.0" x2="257.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="260.0" y1="177.0" x2="262.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="265.0" y1="177.0" x2="267.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="270.0" y1="177.0" x2="272.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="275.0" y1="177.0" x2="277.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="280.0" y1="177.0" x2="282.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="285.0" y1="177.0" x2="287.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="290.0" y1="177.0" x2="292.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="295.0" y1="177.0" x2="297.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="300.0" y1="177.0" x2="302.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="305.0" y1="177.0" x2="307.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="310.0" y1="177.0" x2="312.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="315.0" y1="177.0" x2="317.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="320.0" y1="177.0" x2="322.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="325.0" y1="177.0" x2="327.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="330.0" y1="177.0" x2="332.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="335.0" y1="177.0" x2="337.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="340.0" y1="177.0" x2="342.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="345.0" y1="177.0" x2="347.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="350.0" y1="177.0" x2="352.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="355.0" y1="177.0" x2="357.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="360.0" y1="177.0" x2="362.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="365.0" y1="177.0" x2="367.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="370.0" y1="177.0" x2="372.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="375.0" y1="177.0" x2="377.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="380.0" y1="177.0" x2="382.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="385.0" y1="177.0" x2="387.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="390.0" y1="177.0" x2="392.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="395.0" y1="177.0" x2="397.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="400.0" y1="177.0" x2="402.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="405.0" y1="177.0" x2="407.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="410.0" y1="177.0" x2="412.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="415.0" y1="177.0" x2="417.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="420.0" y1="177.0" x2="422.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="425.0" y1="177.0" x2="427.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="430.0" y1="177.0" x2="432.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="435.0" y1="177.0" x2="437.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="440.0" y1="177.0" x2="442.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="445.0" y1="177.0" x2="447.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="450.0" y1="177.0" x2="452.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="455.0" y1="177.0" x2="457.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="460.0" y1="177.0" x2="462.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="465.0" y1="177.0" x2="467.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="470.0" y1="177.0" x2="472.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="475.0" y1="177.0" x2="477.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="480.0" y1="177.0" x2="482.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="485.0" y1="177.0" x2="487.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="490.0" y1="177.0" x2="492.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="495.0" y1="177.0" x2="497.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="500.0" y1="177.0" x2="502.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="505.0" y1="177.0" x2="507.8" y2="177.0" stroke="#9AA8B1" stroke-width="0.8"/>
+<line x1="79" y1="161" x2="79" y2="209" stroke="#68538E" stroke-width="1.1"/>
+<polygon points="79.000,209.000 76.650,204.000 81.350,204.000" fill="#68538E"/>
+<text x="99" y="197" text-anchor="start" fill="#202B34" font-size="12.2" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">(b)  Between runs, with a developer</text>
+<rect x="10" y="210" width="138" height="40" rx="3.4" fill="#68538E"/>
+<rect x="10.88" y="210.88" width="136.24" height="38.24" rx="2.7" fill="#EBE5F5"/>
+<text x="79.0" y="226.74" text-anchor="middle" fill="#202B34" font-size="11.0" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Locate a failure</text>
+<text x="79.0" y="240.0" text-anchor="middle" fill="#202B34" font-size="10.1" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Which step failed?</text>
+<rect x="180" y="210" width="138" height="40" rx="3.4" fill="#68538E"/>
+<rect x="180.88" y="210.88" width="136.24" height="38.24" rx="2.7" fill="#EBE5F5"/>
+<text x="249.0" y="226.74" text-anchor="middle" fill="#202B34" font-size="11.0" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Revise one input</text>
+<text x="249.0" y="240.0" text-anchor="middle" fill="#202B34" font-size="10.1" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Tool, fact or lesson</text>
+<rect x="350" y="210" width="138" height="40" rx="3.4" fill="#68538E"/>
+<rect x="350.88" y="210.88" width="136.24" height="38.24" rx="2.7" fill="#EBE5F5"/>
+<text x="419.0" y="226.74" text-anchor="middle" fill="#202B34" font-size="11.0" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Retest</text>
+<text x="419.0" y="240.0" text-anchor="middle" fill="#202B34" font-size="10.1" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Same goal and grader</text>
+<line x1="148" y1="230" x2="179" y2="230" stroke="#68538E" stroke-width="1.1"/>
+<polygon points="179.000,230.000 174.000,232.350 174.000,227.650" fill="#68538E"/>
+<line x1="318" y1="230" x2="349" y2="230" stroke="#68538E" stroke-width="1.1"/>
+<polygon points="349.000,230.000 344.000,232.350 344.000,227.650" fill="#68538E"/>
+<line x1="488" y1="230" x2="501" y2="230" stroke="#68538E" stroke-width="1.1"/>
+<line x1="501" y1="230" x2="501" y2="140" stroke="#68538E" stroke-width="1.1"/>
+<line x1="501" y1="140" x2="489" y2="140" stroke="#68538E" stroke-width="1.1"/>
+<polygon points="489.000,140.000 494.000,137.650 494.000,142.350" fill="#68538E"/>
+<text x="10" y="274" text-anchor="start" fill="#465665" font-size="10.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Task</text>
+<text x="134" y="274" text-anchor="start" fill="#465665" font-size="10.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">What the tool reports</text>
+<text x="339" y="274" text-anchor="start" fill="#465665" font-size="10.4" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700">Fixed acceptance test</text>
+<line x1="8" y1="280" x2="501" y2="280" stroke="#9AA8B1" stroke-width="0.75"/>
+<text x="10" y="298" text-anchor="start" fill="#202B34" font-size="10.7" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Staff scheduling</text>
+<text x="134" y="298" text-anchor="start" fill="#202B34" font-size="10.7" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">First conflicting shift</text>
+<text x="339" y="298" text-anchor="start" fill="#202B34" font-size="10.7" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Cover shifts without repeats</text>
+<text x="10" y="320" text-anchor="start" fill="#202B34" font-size="10.7" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Data conversion</text>
+<text x="134" y="320" text-anchor="start" fill="#202B34" font-size="10.7" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">First incompatible type</text>
+<text x="339" y="320" text-anchor="start" fill="#202B34" font-size="10.7" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400">Return the requested type</text>
+</svg>
